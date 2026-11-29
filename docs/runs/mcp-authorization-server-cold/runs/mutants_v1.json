@@ -1,0 +1,159 @@
+{
+ "baseline": {
+  "authorization-server-metadata": "SUCCESS",
+  "authorization-server-metadata-cimd": "WARNING",
+  "authorization-code-grant[public]": "SUCCESS",
+  "authorization-code-grant[confidential]": "FAILURE"
+ },
+ "mutants": [
+  {
+   "mutant": "PKCE code_verifier not checked against the challenge",
+   "changed": {},
+   "caught": false
+  },
+  {
+   "mutant": "code_verifier not required",
+   "changed": {},
+   "caught": false
+  },
+  {
+   "mutant": "code_challenge not required at the authorization endpoint",
+   "changed": {},
+   "caught": false
+  },
+  {
+   "mutant": "plain code_challenge_method accepted",
+   "changed": {},
+   "caught": false
+  },
+  {
+   "mutant": "authorization code reusable",
+   "changed": {},
+   "caught": false
+  },
+  {
+   "mutant": "authorization code not bound to the client",
+   "changed": {},
+   "caught": false
+  },
+  {
+   "mutant": "authorization code never expires",
+   "changed": {},
+   "caught": false
+  },
+  {
+   "mutant": "redirect_uri not checked at the authorization endpoint",
+   "changed": {},
+   "caught": false
+  },
+  {
+   "mutant": "redirect_uri matched by prefix",
+   "changed": {},
+   "caught": false
+  },
+  {
+   "mutant": "redirect_uri in the token request not compared",
+   "changed": {},
+   "caught": false
+  },
+  {
+   "mutant": "unknown client_id redirects with an error instead of stopping",
+   "changed": {},
+   "caught": false
+  },
+  {
+   "mutant": "repeated parameters accepted",
+   "changed": {},
+   "caught": false
+  },
+  {
+   "mutant": "confidential client accepted without authentication",
+   "changed": {
+    "authorization-code-grant[confidential]": [
+     "FAILURE",
+     "SUCCESS"
+    ]
+   },
+   "caught": true
+  },
+  {
+   "mutant": "wrong client_secret accepted",
+   "changed": {},
+   "caught": false
+  },
+  {
+   "mutant": "state not returned",
+   "changed": {
+    "authorization-code-grant[public]": [
+     "SUCCESS",
+     "FAILURE"
+    ]
+   },
+   "caught": true
+  },
+  {
+   "mutant": "iss differs from the metadata issuer",
+   "changed": {
+    "authorization-code-grant[public]": [
+     "SUCCESS",
+     "FAILURE"
+    ]
+   },
+   "caught": true
+  },
+  {
+   "mutant": "Cache-Control: no-store missing",
+   "changed": {
+    "authorization-code-grant[public]": [
+     "SUCCESS",
+     "FAILURE"
+    ]
+   },
+   "caught": true
+  },
+  {
+   "mutant": "S256 missing from code_challenge_methods_supported",
+   "changed": {
+    "authorization-server-metadata": [
+     "SUCCESS",
+     "FAILURE"
+    ]
+   },
+   "caught": true
+  },
+  {
+   "mutant": "OpenID discovery document without code_challenge_methods_supported",
+   "changed": {},
+   "caught": false
+  },
+  {
+   "mutant": "issuer with a trailing slash",
+   "changed": {
+    "authorization-server-metadata": [
+     "SUCCESS",
+     "FAILURE"
+    ],
+    "authorization-code-grant[public]": [
+     "SUCCESS",
+     "FAILURE"
+    ]
+   },
+   "caught": true
+  },
+  {
+   "mutant": "token_type missing",
+   "changed": {
+    "authorization-code-grant[public]": [
+     "SUCCESS",
+     "FAILURE"
+    ]
+   },
+   "caught": true
+  },
+  {
+   "mutant": "token endpoint accepts a JSON body",
+   "changed": {},
+   "caught": false
+  }
+ ]
+}

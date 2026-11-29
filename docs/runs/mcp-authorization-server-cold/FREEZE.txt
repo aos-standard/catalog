@@ -1,0 +1,16 @@
+AS v1 frozen 2026-11-29T01:40:30Z, before the checks of authorization-server-metadata.ts and authorization-code-grant.ts were read
+7d1e05ff5ae9ecc3532df54645003aa579b254c3cdc6f17ef078b54601ab3e02  reader/mcp_as_v1.py
+8308fca0919039ca8f154715833f6d35eda161fac3525700cd4b457045a5fbd5  reader/smoke.py
+Read before the freeze: MCP authorization 2025-11-25 (headings; 'Authorization Server Metadata Discovery', 'Authorization Flow Steps', 'Resource Parameter Implementation', 'Authorization Code Protection', 'Open Redirection'); draft-ietf-oauth-v2-1-13 sections 2.2-2.4, 3.1-3.2.4, 4.1-4.1.3; spec-references.ts; src/runner/authorization-server.ts; the settings example.
+Interface exposure: a grep of authorization-code-grant.ts for its interaction setup showed: a pre-registered client (options.clientId, optional clientSecret), a loopback redirect URI with a port, an optional resource parameter, a callback server, the token-endpoint auth choice (none if no secret or if 'none' is advertised, else client_secret_post or basic), and one check description line ('The URI in the authorization response MUST match the redirect_uri parameter in the authorization request').
+Not read: RFC 8414, RFC 8707, RFC 7591, the scenario test files, dpop.ts (DPoP is a later run).
+e1f836d53c18ed12a1473a8381cd1032ef1df3f723804d3fbf5ac2f9a47fcf91  ./conformance/AGENTS.md
+ecf49f8991ef905938e7ba0126b53da64d5accadad80f91faeadd6bf411ced8c  ./conformance/src/runner/authorization-server.ts
+b0a1fd149f1bff7198d9e96ea0bb8cc90b228143a01ec6bb8edb55e4a216af59  ./conformance/src/scenarios/authorization-server/auth/spec-references.ts
+3b2a59c063b0cb2b61933e1d507ad42cfe16218a8f33445e88fa0e6a147e4b5d  ./conformance/src/scenarios/authorization-server/authorization-code-grant.ts
+3fda4c799ba278295380ba2cf002587da79f95245e4e83b8d3a65e1e349288c8  ./conformance/src/scenarios/authorization-server/authorization-server-metadata.ts
+f1d2ab94991e507f3f3fe4b32b817e542677ec986be2efb3a5db8230ff23f050  ./conformance/src/scenarios/authorization-server/dpop.ts
+e94b631797479a45988826fee1b489756c04dacff563c2bfb10a44ecbf60e249  ./rfc/draft-dpop-main.md
+2f58987e3f37ba7f971aa9557d820fc16dab3195059810349af11be73306daeb  ./rfc/draft-ietf-oauth-v2-1-13.md
+8361d0dd9d7072d9d93cace82afe4d1d562d0a6e456f48f2bcf0ef3a922907c6  ./spec/authorization-2025-11-25.mdx
+be9ec1352b604378d38c52a3fa1b7d6116926167ec1818dcfd0a93b5932814e4  ./spec/dpop-extension.mdx

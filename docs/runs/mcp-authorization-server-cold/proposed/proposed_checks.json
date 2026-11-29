@@ -1,0 +1,50 @@
+[
+ {
+  "proposal": "code reused after a successful exchange is invalid_grant",
+  "rule_removed": "authorization code reusable",
+  "why": "OAuth 2.1 4.1.3: the AS MUST return an access token only once for a given code. Repeats the scenario's own token request; no second browser step.",
+  "frozen_passes": true,
+  "mutant_fails": true,
+  "isolates": true
+ },
+ {
+  "proposal": "code_verifier that does not match the challenge is invalid_grant",
+  "rule_removed": "PKCE code_verifier not checked against the challenge",
+  "why": "OAuth 2.1 4.1.3: verify code_verifier against code_challenge. Needs a second authorization (one more browser step).",
+  "frozen_passes": true,
+  "mutant_fails": true,
+  "isolates": true
+ },
+ {
+  "proposal": "unregistered redirect_uri is not redirected to",
+  "rule_removed": "redirect_uri not checked at the authorization endpoint",
+  "why": "OAuth 2.1 2.3.1 and 4.1.2.1, MCP Open Redirection: exact match; MUST NOT redirect to an invalid redirect URI. One GET, before any login.",
+  "frozen_passes": true,
+  "mutant_fails": true,
+  "isolates": true
+ },
+ {
+  "proposal": "authorization request without code_challenge gets no code",
+  "rule_removed": "code_challenge not required at the authorization endpoint",
+  "why": "OAuth 2.1 4.1.2.1: an AS MUST reject requests without code_challenge from public clients.",
+  "frozen_passes": true,
+  "mutant_fails": true,
+  "isolates": true
+ },
+ {
+  "proposal": "OpenID discovery document, if served, advertises S256",
+  "rule_removed": "OpenID discovery document without code_challenge_methods_supported",
+  "why": "MCP 2025-11-25: AS providing OpenID Connect Discovery MUST include code_challenge_methods_supported. The scenario reads only the first well-known URL that answers.",
+  "frozen_passes": true,
+  "mutant_fails": true,
+  "isolates": true
+ },
+ {
+  "proposal": "wrong client_secret is invalid_client",
+  "rule_removed": "wrong client_secret accepted",
+  "why": "OAuth 2.1 3.2.1 and 3.2.4: authenticate the client when authentication is included; failure is invalid_client. No browser step (client authentication precedes the grant).",
+  "frozen_passes": true,
+  "mutant_fails": true,
+  "isolates": true
+ }
+]

@@ -1,0 +1,18 @@
+{
+ "authorization-server-metadata": [
+  "SUCCESS",
+  ""
+ ],
+ "authorization-server-metadata-cimd": [
+  "WARNING",
+  ""
+ ],
+ "authorization-code-grant[public]": [
+  "SUCCESS",
+  ""
+ ],
+ "authorization-code-grant[confidential]": [
+  "FAILURE",
+  "Invalid status code: 400"
+ ]
+}
