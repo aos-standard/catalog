@@ -48,6 +48,12 @@ It lists both of this catalog's cold readers (33 of 33 at `089d8f9`, and 27 of 3
 author)") next to Flyingmiata-droid's blind reader, APAF-1 and TruceHQ, and every row was rerun with the branch's runner.
 It is **proposed** in PR #316, not merged.
 
+**Also after the measurement (added 2026-11-30):** the did:atp run is cited in a W3C AI KR Community Group draft. UC-05 in
+[`trust/trustusecases.md`](https://github.com/w3c-cg/aikr/blob/f8761d560f558369e195705b06684180d7b083a7/trust/trustusecases.md)
+says "an independent implementer reproduced 11 of 11" and points to atp#8, without giving a name. In
+[aikr#51](https://github.com/w3c-cg/aikr/issues/51), zambodotdev graded that claim "verified" after checking the record and
+its pin, not by a re-run. It is a Community Group draft, not a W3C standard, and not an endorsement.
+
 "Reply after our last post" counts any human comment after our last comment, or after our opening post when the
 thread is ours. It does not say the reply was addressed to us. Each row's record has the details.
 
