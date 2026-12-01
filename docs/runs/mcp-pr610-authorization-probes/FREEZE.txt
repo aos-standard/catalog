@@ -1,0 +1,8 @@
+Extra removals frozen 2026-12-01T10:15:23Z, before any code or test file of conformance#610 (head 25c0430e) was read.
+7d1e05ff5ae9ecc3532df54645003aa579b254c3cdc6f17ef078b54601ab3e02  reader/mcp_as_v1.py
+00ffd05d306d887038c443570a4c723652976fa1ee788e8b7e38c077583389ad  reader/extra_removals.py
+0ada68def0dd78e95368a82d183f80d59ba495598bce33ea2d94a74b5d0acb4e  reader/smoke_extra.py
+d72d72e6a1dad0995bfc437d1e7098e7145f136de86fb8f62990f92333330617  reader/mutants.py
+a8739e1e51c0aa4b1252a21670dd2ed55bf52612b3f52381ad47891c0193ff10  reader/scenarios.py
+Read before this freeze: the pull request body, its file list, and the #578 comments. The body names the three checks, what each probe changes, and the pass conditions.
+Written after the code was read: reader/probes610.py and reader/run610.py. Written after the first run was also seen: reader/followup610.py. The pull request's test files were not read.

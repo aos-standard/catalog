@@ -1,0 +1,5 @@
+modelcontextprotocol/conformance pull request #610, head 25c0430eb083b32230bfb27b93f24e13dcc6dbc1, base main 96a6f9478b7f2e125cf0360a213383cf57533893, fetched through the contents API on 2026-12-01 (not copied here):
+3f1cc6e74cf6b8a6f0113778cc997a453fa5dc53342a82848d13fdb349490e30  authorization-endpoint-probes.ts
+400f3c0500912cf9345ebf92f214e5181d770788ba59d3ad8de9e15f75ee7969  authorization-code-grant.ts
+c956033b267611a26d95e5c20d92c95b4f6ac5a6dc31bf5800b7bd3af882be02  untestable.ts
+Also read: the #610 change to authorization-code-grant.ts, the #602 change to the same file, and draft-ietf-oauth-v2-1-13 sections 4.1.1, 4.1.2.1, 4.1.3 and the code injection text (pinned in ../mcp-authorization-server-cold/upstream_pins.txt).

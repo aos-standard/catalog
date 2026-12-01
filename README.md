@@ -12,8 +12,9 @@ One case followed end to end, from an outside reader to a project's `v1.0.0` sec
 
 | run | target | result |
 |---|---|---|
+| [`mcp-pr610-authorization-probes`](docs/runs/mcp-pr610-authorization-probes/) | MCP conformance draft PR #610 (`25c0430`): three authorization-endpoint checks | violations reported for 2 of the earlier 22 rule removals and 8 of 9 extra; a public client without PKCE can still pass |
 | [`mcp-dpop-authorization-server-cold`](docs/runs/mcp-dpop-authorization-server-cold/) | MCP conformance authorization-server DPoP scenario at `96a6f94`, alone and with open PR #525 (`ff169cc`) | of 24 rule removals, 18 change no check on main and 13 with #525; 10 proposed checks |
-| [`mcp-authorization-server-cold`](docs/runs/mcp-authorization-server-cold/) | MCP conformance authorization-server scenarios (metadata, authorization code grant) at `96a6f94` | 15 of 22 rule removals pass every check; 6 proposed checks |
+| [`mcp-authorization-server-cold`](docs/runs/mcp-authorization-server-cold/) | MCP conformance authorization-server scenarios (metadata, authorization code grant) at `96a6f94` | 15 of 22 rule removals pass every check; 6 proposed checks ([one corrected](docs/runs/mcp-authorization-server-cold/CORRECTION_20261201.md)) |
 | [`biscuit-samples-cold`](docs/runs/biscuit-samples-cold/) | Eclipse Biscuit v3 sample tokens and expected authorizations at `b3d3fe2` | 45/50 (revocation ids 50/50); 15 unpinned rules, 6 proposed samples |
 | [`authzen-certification-cold`](docs/runs/authzen-certification-cold/) | OpenID Foundation AuthZEN Authorization API 1.0 certification scenario at `aab761f` | 53/55 (both failures are cases open PR #793 changes); 3 gaps, 5 proposed cases |
 | [`wimse-http-signature-cold`](docs/runs/wimse-http-signature-cold/) | IETF WIMSE HTTP signature test vectors (draft-miao-wimse-http-signature-test-vectors-00; seed corpus of ITU-T FG-TIDA themes#66) | 26/26 applicable of 29; 10 proposed negative vectors |
