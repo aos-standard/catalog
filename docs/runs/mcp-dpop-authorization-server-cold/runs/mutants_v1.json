@@ -1,0 +1,484 @@
+[
+ {
+  "mutant": "signature not verified",
+  "rule": "4.3 (6)",
+  "result": {
+   "main": "passes",
+   "main, nonce": "passes",
+   "+525": "caught",
+   "+525, nonce": "warning"
+  },
+  "checks": {
+   "main": {},
+   "main, nonce": {},
+   "+525": {
+    "525:tampered-signature": "FAILURE"
+   },
+   "+525, nonce": {
+    "525:tampered-signature": "WARNING"
+   }
+  }
+ },
+ {
+  "mutant": "typ not checked",
+  "rule": "4.3 (4)",
+  "result": {
+   "main": "passes",
+   "main, nonce": "passes",
+   "+525": "passes",
+   "+525, nonce": "passes"
+  },
+  "checks": {
+   "main": {},
+   "main, nonce": {},
+   "+525": {},
+   "+525, nonce": {}
+  }
+ },
+ {
+  "mutant": "private key in jwk accepted",
+  "rule": "4.3 (7)",
+  "result": {
+   "main": "passes",
+   "main, nonce": "passes",
+   "+525": "passes",
+   "+525, nonce": "passes"
+  },
+  "checks": {
+   "main": {},
+   "main, nonce": {},
+   "+525": {},
+   "+525, nonce": {}
+  }
+ },
+ {
+  "mutant": "htm not checked",
+  "rule": "4.3 (8)",
+  "result": {
+   "main": "passes",
+   "main, nonce": "passes",
+   "+525": "passes",
+   "+525, nonce": "passes"
+  },
+  "checks": {
+   "main": {},
+   "main, nonce": {},
+   "+525": {},
+   "+525, nonce": {}
+  }
+ },
+ {
+  "mutant": "htu not checked",
+  "rule": "4.3 (9)",
+  "result": {
+   "main": "passes",
+   "main, nonce": "passes",
+   "+525": "caught",
+   "+525, nonce": "warning"
+  },
+  "checks": {
+   "main": {},
+   "main, nonce": {},
+   "+525": {
+    "525:wrong-htu": "FAILURE"
+   },
+   "+525, nonce": {
+    "525:wrong-htu": "WARNING"
+   }
+  }
+ },
+ {
+  "mutant": "htu: only the path compared",
+  "rule": "4.3 (9)",
+  "result": {
+   "main": "passes",
+   "main, nonce": "passes",
+   "+525": "passes",
+   "+525, nonce": "passes"
+  },
+  "checks": {
+   "main": {},
+   "main, nonce": {},
+   "+525": {},
+   "+525, nonce": {}
+  }
+ },
+ {
+  "mutant": "htu: only the host compared",
+  "rule": "4.3 (9)",
+  "result": {
+   "main": "passes",
+   "main, nonce": "passes",
+   "+525": "passes",
+   "+525, nonce": "passes"
+  },
+  "checks": {
+   "main": {},
+   "main, nonce": {},
+   "+525": {},
+   "+525, nonce": {}
+  }
+ },
+ {
+  "mutant": "iat missing accepted",
+  "rule": "4.3 (3)",
+  "result": {
+   "main": "passes",
+   "main, nonce": "passes",
+   "+525": "passes",
+   "+525, nonce": "passes"
+  },
+  "checks": {
+   "main": {},
+   "main, nonce": {},
+   "+525": {},
+   "+525, nonce": {}
+  }
+ },
+ {
+  "mutant": "old iat accepted",
+  "rule": "4.3 (11)",
+  "result": {
+   "main": "passes",
+   "main, nonce": "passes",
+   "+525": "passes",
+   "+525, nonce": "passes"
+  },
+  "checks": {
+   "main": {},
+   "main, nonce": {},
+   "+525": {},
+   "+525, nonce": {}
+  }
+ },
+ {
+  "mutant": "future iat accepted",
+  "rule": "4.3 (11)",
+  "result": {
+   "main": "passes",
+   "main, nonce": "passes",
+   "+525": "passes",
+   "+525, nonce": "passes"
+  },
+  "checks": {
+   "main": {},
+   "main, nonce": {},
+   "+525": {},
+   "+525, nonce": {}
+  }
+ },
+ {
+  "mutant": "jti missing accepted",
+  "rule": "4.3 (3)",
+  "result": {
+   "main": "passes",
+   "main, nonce": "passes",
+   "+525": "passes",
+   "+525, nonce": "passes"
+  },
+  "checks": {
+   "main": {},
+   "main, nonce": {},
+   "+525": {},
+   "+525, nonce": {}
+  }
+ },
+ {
+  "mutant": "more than one DPoP header accepted",
+  "rule": "4.3 (1)",
+  "result": {
+   "main": "passes",
+   "main, nonce": "passes",
+   "+525": "passes",
+   "+525, nonce": "passes"
+  },
+  "checks": {
+   "main": {},
+   "main, nonce": {},
+   "+525": {},
+   "+525, nonce": {}
+  }
+ },
+ {
+  "mutant": "a bad proof falls back to a Bearer token",
+  "rule": "5",
+  "result": {
+   "main": "passes",
+   "main, nonce": "passes",
+   "+525": "caught",
+   "+525, nonce": "caught"
+  },
+  "checks": {
+   "main": {},
+   "main, nonce": {},
+   "+525": {
+    "525:tampered-signature": "FAILURE",
+    "525:wrong-htu": "FAILURE"
+   },
+   "+525, nonce": {
+    "525:tampered-signature": "FAILURE",
+    "525:wrong-htu": "FAILURE"
+   }
+  }
+ },
+ {
+  "mutant": "wrong error code for a bad proof",
+  "rule": "5",
+  "result": {
+   "main": "passes",
+   "main, nonce": "passes",
+   "+525": "warning",
+   "+525, nonce": "warning"
+  },
+  "checks": {
+   "main": {},
+   "main, nonce": {},
+   "+525": {
+    "525:tampered-signature": "WARNING",
+    "525:wrong-htu": "WARNING"
+   },
+   "+525, nonce": {
+    "525:tampered-signature": "WARNING",
+    "525:wrong-htu": "WARNING"
+   }
+  }
+ },
+ {
+  "mutant": "token_type Bearer for a bound token",
+  "rule": "5",
+  "result": {
+   "main": "caught",
+   "main, nonce": "caught",
+   "+525": "caught",
+   "+525, nonce": "caught"
+  },
+  "checks": {
+   "main": {
+    "token-binding": "FAILURE"
+   },
+   "main, nonce": {
+    "token-binding": "FAILURE"
+   },
+   "+525": {
+    "token-binding": "FAILURE",
+    "525:invalid-proof": "FAILURE (not testable)"
+   },
+   "+525, nonce": {
+    "token-binding": "FAILURE",
+    "525:invalid-proof": "FAILURE (not testable)"
+   }
+  }
+ },
+ {
+  "mutant": "cnf.jkt missing",
+  "rule": "6.1",
+  "result": {
+   "main": "caught",
+   "main, nonce": "caught",
+   "+525": "caught",
+   "+525, nonce": "caught"
+  },
+  "checks": {
+   "main": {
+    "token-binding": "FAILURE"
+   },
+   "main, nonce": {
+    "token-binding": "FAILURE"
+   },
+   "+525": {
+    "token-binding": "FAILURE",
+    "525:invalid-proof": "FAILURE (not testable)"
+   },
+   "+525, nonce": {
+    "token-binding": "FAILURE",
+    "525:invalid-proof": "FAILURE (not testable)"
+   }
+  }
+ },
+ {
+  "mutant": "cnf.jkt over the whole jwk",
+  "rule": "6.1",
+  "result": {
+   "main": "caught",
+   "main, nonce": "caught",
+   "+525": "caught",
+   "+525, nonce": "caught"
+  },
+  "checks": {
+   "main": {
+    "token-binding": "FAILURE"
+   },
+   "main, nonce": {
+    "token-binding": "FAILURE"
+   },
+   "+525": {
+    "token-binding": "FAILURE",
+    "525:invalid-proof": "FAILURE (not testable)"
+   },
+   "+525, nonce": {
+    "token-binding": "FAILURE",
+    "525:invalid-proof": "FAILURE (not testable)"
+   }
+  }
+ },
+ {
+  "mutant": "metadata field missing",
+  "rule": "5.1",
+  "result": {
+   "main": "skipped",
+   "main, nonce": "skipped",
+   "+525": "skipped",
+   "+525, nonce": "skipped"
+  },
+  "checks": {
+   "main": {
+    "metadata-alg-values": "SKIPPED",
+    "no-none-alg": "SKIPPED",
+    "token-binding": "SKIPPED"
+   },
+   "main, nonce": {
+    "metadata-alg-values": "SKIPPED",
+    "no-none-alg": "SKIPPED",
+    "token-binding": "SKIPPED"
+   },
+   "+525": {
+    "metadata-alg-values": "SKIPPED",
+    "no-none-alg": "SKIPPED",
+    "token-binding": "SKIPPED"
+   },
+   "+525, nonce": {
+    "metadata-alg-values": "SKIPPED",
+    "no-none-alg": "SKIPPED",
+    "token-binding": "SKIPPED"
+   }
+  }
+ },
+ {
+  "mutant": "metadata lists none",
+  "rule": "ext., 11.6",
+  "result": {
+   "main": "caught",
+   "main, nonce": "caught",
+   "+525": "caught",
+   "+525, nonce": "caught"
+  },
+  "checks": {
+   "main": {
+    "no-none-alg": "FAILURE"
+   },
+   "main, nonce": {
+    "no-none-alg": "FAILURE"
+   },
+   "+525": {
+    "no-none-alg": "FAILURE"
+   },
+   "+525, nonce": {
+    "no-none-alg": "FAILURE"
+   }
+  }
+ },
+ {
+  "mutant": "dpop_jkt not enforced",
+  "rule": "10",
+  "result": {
+   "main": "passes",
+   "main, nonce": "passes",
+   "+525": "passes",
+   "+525, nonce": "passes"
+  },
+  "checks": {
+   "main": {},
+   "main, nonce": {},
+   "+525": {},
+   "+525, nonce": {}
+  }
+ },
+ {
+  "mutant": "refresh token not bound to the key",
+  "rule": "5",
+  "result": {
+   "main": "passes",
+   "main, nonce": "passes",
+   "+525": "passes",
+   "+525, nonce": "passes"
+  },
+  "checks": {
+   "main": {},
+   "main, nonce": {},
+   "+525": {},
+   "+525, nonce": {}
+  }
+ },
+ {
+  "mutant": "dpop_bound_access_tokens not enforced",
+  "rule": "5.2",
+  "result": {
+   "main": "passes",
+   "main, nonce": "passes",
+   "+525": "passes",
+   "+525, nonce": "passes"
+  },
+  "checks": {
+   "main": {},
+   "main, nonce": {},
+   "+525": {},
+   "+525, nonce": {}
+  }
+ },
+ {
+  "mutant": "unknown nonce accepted",
+  "rule": "8, 4.3 (10)",
+  "result": {
+   "main": "passes",
+   "main, nonce": "passes",
+   "+525": "passes",
+   "+525, nonce": "caught"
+  },
+  "checks": {
+   "main": {},
+   "main, nonce": {},
+   "+525": {},
+   "+525, nonce": {
+    "525:wrong-nonce": "FAILURE"
+   }
+  }
+ },
+ {
+  "mutant": "use_dpop_nonce without a DPoP-Nonce header",
+  "rule": "8",
+  "result": {
+   "main": "passes",
+   "main, nonce": "skipped",
+   "+525": "passes",
+   "+525, nonce": "caught"
+  },
+  "checks": {
+   "main": {},
+   "main, nonce": {
+    "token-binding": "SKIPPED"
+   },
+   "+525": {},
+   "+525, nonce": {
+    "token-binding": "SKIPPED",
+    "525:nonce-header": "FAILURE",
+    "525:invalid-proof": "FAILURE (not testable)"
+   }
+  }
+ },
+ {
+  "mutant": "required nonce not enforced",
+  "rule": "8 (set-up)",
+  "result": {
+   "main": "passes",
+   "main, nonce": "passes",
+   "+525": "passes",
+   "+525, nonce": "passes"
+  },
+  "checks": {
+   "main": {},
+   "main, nonce": {},
+   "+525": {},
+   "+525, nonce": {}
+  }
+ }
+]

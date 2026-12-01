@@ -1,0 +1,190 @@
+{
+ "proposed": [
+  {
+   "case": "wrong-typ",
+   "rule": "4.3 (4), 11.5",
+   "without": "typ not checked",
+   "frozen": [
+    "SUCCESS",
+    "SUCCESS"
+   ],
+   "mutant": [
+    "FAILURE",
+    "FAILURE"
+   ],
+   "isolates": true
+  },
+  {
+   "case": "private-key-in-jwk",
+   "rule": "4.3 (7)",
+   "without": "private key in jwk accepted",
+   "frozen": [
+    "SUCCESS",
+    "SUCCESS"
+   ],
+   "mutant": [
+    "FAILURE",
+    "FAILURE"
+   ],
+   "isolates": true
+  },
+  {
+   "case": "wrong-htm",
+   "rule": "4.3 (8)",
+   "without": "htm not checked",
+   "frozen": [
+    "SUCCESS",
+    "SUCCESS"
+   ],
+   "mutant": [
+    "FAILURE",
+    "FAILURE"
+   ],
+   "isolates": true
+  },
+  {
+   "case": "htu-same-host-other-path",
+   "rule": "4.3 (9)",
+   "without": "htu: only the host compared",
+   "frozen": [
+    "SUCCESS",
+    "SUCCESS"
+   ],
+   "mutant": [
+    "FAILURE",
+    "FAILURE"
+   ],
+   "isolates": true
+  },
+  {
+   "case": "htu-other-host-same-path",
+   "rule": "4.3 (9)",
+   "without": "htu: only the path compared",
+   "frozen": [
+    "SUCCESS",
+    "SUCCESS"
+   ],
+   "mutant": [
+    "FAILURE",
+    "FAILURE"
+   ],
+   "isolates": true
+  },
+  {
+   "case": "missing-jti",
+   "rule": "4.3 (3)",
+   "without": "jti missing accepted",
+   "frozen": [
+    "SUCCESS",
+    "SUCCESS"
+   ],
+   "mutant": [
+    "FAILURE",
+    "FAILURE"
+   ],
+   "isolates": true
+  },
+  {
+   "case": "missing-iat",
+   "rule": "4.3 (3)",
+   "without": "iat missing accepted",
+   "frozen": [
+    "SUCCESS",
+    "SUCCESS"
+   ],
+   "mutant": [
+    "FAILURE",
+    "FAILURE"
+   ],
+   "isolates": true
+  },
+  {
+   "case": "iat-one-day-old (no nonce in use)",
+   "rule": "4.3 (11), 11.1",
+   "without": "old iat accepted",
+   "frozen": [
+    "SUCCESS"
+   ],
+   "mutant": [
+    "FAILURE"
+   ],
+   "isolates": true
+  },
+  {
+   "case": "iat-one-day-ahead (no nonce in use)",
+   "rule": "4.3 (11), 11.1",
+   "without": "future iat accepted",
+   "frozen": [
+    "SUCCESS"
+   ],
+   "mutant": [
+    "FAILURE"
+   ],
+   "isolates": true
+  },
+  {
+   "case": "two-dpop-headers",
+   "rule": "4.3 (1)",
+   "without": "more than one DPoP header accepted",
+   "frozen": [
+    "SUCCESS",
+    "SUCCESS"
+   ],
+   "mutant": [
+    "FAILURE",
+    "FAILURE"
+   ],
+   "isolates": true
+  }
+ ],
+ "pr525_nonce": [
+  {
+   "server": "frozen AS (conforming)",
+   "probe": "tampered-signature",
+   "no nonce (as at ff169cc)": "SUCCESS",
+   "with the server's nonce": "SUCCESS"
+  },
+  {
+   "server": "frozen AS (conforming)",
+   "probe": "wrong-htu",
+   "no nonce (as at ff169cc)": "SUCCESS",
+   "with the server's nonce": "SUCCESS"
+  },
+  {
+   "server": "nonce-first AS (conforming)",
+   "probe": "tampered-signature",
+   "no nonce (as at ff169cc)": "WARNING",
+   "with the server's nonce": "SUCCESS"
+  },
+  {
+   "server": "nonce-first AS (conforming)",
+   "probe": "wrong-htu",
+   "no nonce (as at ff169cc)": "WARNING",
+   "with the server's nonce": "SUCCESS"
+  },
+  {
+   "server": "AS without signature check",
+   "probe": "tampered-signature",
+   "no nonce (as at ff169cc)": "WARNING",
+   "with the server's nonce": "FAILURE"
+  },
+  {
+   "server": "AS without signature check",
+   "probe": "wrong-htu",
+   "no nonce (as at ff169cc)": "SUCCESS",
+   "with the server's nonce": "SUCCESS"
+  },
+  {
+   "server": "AS without htu check",
+   "probe": "tampered-signature",
+   "no nonce (as at ff169cc)": "SUCCESS",
+   "with the server's nonce": "SUCCESS"
+  },
+  {
+   "server": "AS without htu check",
+   "probe": "wrong-htu",
+   "no nonce (as at ff169cc)": "WARNING",
+   "with the server's nonce": "FAILURE"
+  }
+ ]
+}

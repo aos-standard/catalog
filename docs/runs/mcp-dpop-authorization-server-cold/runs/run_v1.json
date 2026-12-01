@@ -1,0 +1,29 @@
+{
+ "main": {
+  "metadata-alg-values": "SUCCESS",
+  "no-none-alg": "SUCCESS",
+  "token-binding": "SUCCESS"
+ },
+ "main+525": {
+  "metadata-alg-values": "SUCCESS",
+  "no-none-alg": "SUCCESS",
+  "token-binding": "SUCCESS",
+  "525:tampered-signature": "SUCCESS",
+  "525:wrong-htu": "SUCCESS"
+ },
+ "main nonce-required": {
+  "metadata-alg-values": "SUCCESS",
+  "no-none-alg": "SUCCESS",
+  "token-binding": "SUCCESS"
+ },
+ "main+525 nonce-required": {
+  "metadata-alg-values": "SUCCESS",
+  "no-none-alg": "SUCCESS",
+  "token-binding": "SUCCESS",
+  "525:nonce-header": "SUCCESS",
+  "525:nonce-retry": "SUCCESS",
+  "525:tampered-signature": "SUCCESS",
+  "525:wrong-htu": "SUCCESS",
+  "525:wrong-nonce": "SUCCESS"
+ }
+}

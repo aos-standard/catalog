@@ -12,6 +12,7 @@ One case followed end to end, from an outside reader to a project's `v1.0.0` sec
 
 | run | target | result |
 |---|---|---|
+| [`mcp-dpop-authorization-server-cold`](docs/runs/mcp-dpop-authorization-server-cold/) | MCP conformance authorization-server DPoP scenario at `96a6f94`, alone and with open PR #525 (`ff169cc`) | of 24 rule removals, 18 change no check on main and 13 with #525; 10 proposed checks |
 | [`mcp-authorization-server-cold`](docs/runs/mcp-authorization-server-cold/) | MCP conformance authorization-server scenarios (metadata, authorization code grant) at `96a6f94` | 15 of 22 rule removals pass every check; 6 proposed checks |
 | [`biscuit-samples-cold`](docs/runs/biscuit-samples-cold/) | Eclipse Biscuit v3 sample tokens and expected authorizations at `b3d3fe2` | 45/50 (revocation ids 50/50); 15 unpinned rules, 6 proposed samples |
 | [`authzen-certification-cold`](docs/runs/authzen-certification-cold/) | OpenID Foundation AuthZEN Authorization API 1.0 certification scenario at `aab761f` | 53/55 (both failures are cases open PR #793 changes); 3 gaps, 5 proposed cases |

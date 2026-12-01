@@ -1,0 +1,8 @@
+modelcontextprotocol/conformance main at 96a6f9478b7f2e125cf0360a213383cf57533893 and PR #525 head ff169cc4808e1c9f2412ab0edd318e87f3692db1, fetched through the contents API (not copied here). dpop.ts and the two specification texts were fetched at 2026-11-29T01:37:52Z. The helpers, sep-1932.yaml and PR #525 were fetched after the freeze, on 2026-12-01 (UTC). dpop.ts was first opened at 2026-12-01T00:05:52Z.
+f1d2ab94991e507f3f3fe4b32b817e542677ec986be2efb3a5db8230ff23f050  conformance/src/scenarios/authorization-server/dpop.ts
+be9ec1352b604378d38c52a3fa1b7d6116926167ec1818dcfd0a93b5932814e4  spec/dpop-extension.mdx
+e94b631797479a45988826fee1b489756c04dacff563c2bfb10a44ecbf60e249  rfc/draft-dpop-main.md
+037bb0ebd005729b07fe8f33f254547b304746a414572c9cf2ba54ba06e798fa  dpopToken.ts
+3137a53ada945098f9dbc0274ebbb5ec8fba6eba50e6f818b7696d4bfb0af528  dpopProof.ts
+4f14be81a20973c9dded0ba6e5697f98670263531f5f3bdedb25f73a2f65c14f  sep-1932.yaml
+997593e267c275c95c2eea70c744aee46db99c62d3c1000b6405ef0d1525210e  dpop_pr525_ff169cc.ts

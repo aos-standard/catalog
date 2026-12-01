@@ -1,0 +1,18 @@
+AS v1 frozen 2026-12-01T00:05:52Z, before any line of the checks in src/scenarios/authorization-server/dpop.ts was read
+f40a3daf084040218b17f739501c37698d0a45fc8f9b37807b96884376440a06  reader/mcp_dpop_as_v1.py
+77363d6d1c1dbfb78d3763a2106318b857d50cacb0c6ac30fe764212efebe970  reader/client.py
+e056e91dee261bc10bf998138e377e1af4b7abdf5961ad4148cc5f6a463cbc2e  reader/smoke.py
+80ad6c33d14604a451f5f5de2cd532c8e4ff73a7abcf716dac323efbbf20fc59  build_as.py
+Target: modelcontextprotocol/conformance main at 96a6f9478b7f2e125cf0360a213383cf57533893 (fetched 2026-11-29T01:37:52Z; main was still at this commit at 2026-12-01T00:04:07Z)
+Base: mcp_as_v1.py, sha256 7d1e05ff5ae9ecc3532df54645003aa579b254c3cdc6f17ef078b54601ab3e02, frozen 2026-11-29T01:40:30Z in mcp-authorization-server-cold. Its author later read the metadata and authorization-code-grant scenarios and transcribed them; the base code was kept unchanged except for the hooks DPoP needs.
+Read before the freeze: the whole MCP DPoP extension text (dpop-extension.mdx); in the source of draft-ietf-oauth-dpop-16 (draft-dpop-main.md; the RFC 9449 text itself was not fetched): sections 4-6.2, 8, 10, the start of 11 through part of 11.2, and 11.5-11.10. Not read: the rest, including 7 and 9 (resource servers).
+Exposure before the freeze (nothing else about the DPoP scenario was looked at on purpose):
+ - comments on PR #602: the dpop scenario exchanges a code at the token endpoint; results called '3/3, token binding SUCCESS'; before the fix, confidential clients sent the code exchange without credentials and dpop skipped the token check; a test file dpop-token-auth.test.ts (public, basic and post clients).
+ - titles only of DPoP PRs #395 (and issue #369), #400, #523 (client check for dpop_jkt), #524 (refresh token binding), #528 (error codes), #529 (discovery signals), and issues #549 (dpop_jkt enforcement untested), #551 (refresh-binding check unreachable for real clients), #566 (fixtures fail auth/dpop-server-validation at the default spec version).
+ - the titles of #549, #524 and #551 name dpop_jkt and refresh binding; both are also in the text (sections 10 and 5), and both are implemented.
+ - dpop.ts had been fetched on 2026-11-29 and only hashed. spec-references.ts and authorization-code-grant.ts had been read for the earlier run.
+Readings the text leaves open: D1-D12 in the source.
+Upstream inputs:
+be9ec1352b604378d38c52a3fa1b7d6116926167ec1818dcfd0a93b5932814e4  spec/dpop-extension.mdx
+e94b631797479a45988826fee1b489756c04dacff563c2bfb10a44ecbf60e249  rfc/draft-dpop-main.md
+f1d2ab94991e507f3f3fe4b32b817e542677ec986be2efb3a5db8230ff23f050  conformance/src/scenarios/authorization-server/dpop.ts
