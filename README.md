@@ -47,7 +47,7 @@ Each line links to the other project's own file or record, pinned to a commit.
 | maximusrufus/agentic-commerce-protocol (ACP SEP #303) | §7.4a requirement 5, the time-anchor fields, credited to nmatt1 and Tetsurohhori | [`rfcs/rfc.dispute_resolution.md`](https://github.com/maximusrufus/agentic-commerce-protocol/blob/4c05598/rfcs/rfc.dispute_resolution.md) (agentic-commerce-protocol#316) |
 | CNSLabs/x402-acceptance-record | probes behind its header, timestamp-form and completeness-input rules | [`NOTICE.md`](https://github.com/CNSLabs/x402-acceptance-record/blob/ad53b54/NOTICE.md) |
 | probityai/agent-evidence-vectors | `anchors_verify.py` vendored for its anchor-stream vectors | [`vectors-anchor-stream/README.md`](https://github.com/probityai/agent-evidence-vectors/blob/afe537e/vectors-anchor-stream/README.md) |
-| LembaGang/receipt-verify | a vector citing the binding rule from modelcontextprotocol#3004 | [`n25-boundary-prefix-only-no-position.json`](https://github.com/LembaGang/receipt-verify/blob/6434245/fixtures/tersign-evidence-record-conformance/1075ca65b4495212cf49a891e63e07f2cf48acf8/vectors/n25-boundary-prefix-only-no-position.json) |
+| tersignhq/evidence-record-conformance | vectors `n25` and `n26` (written by tersign), from the modelcontextprotocol#3004 thread: the fork shown against our anchor verifier, and the downgrade we found in our own fix | [`CONTRIBUTORS.md`](https://github.com/tersignhq/evidence-record-conformance/blob/2e9a63b3b9542e74228a3d6e18b7dc4cbb7e9adc/CONTRIBUTORS.md) |
 
 Being listed by another project is not an endorsement by it, and agreement between two readers is not a
 certification.
