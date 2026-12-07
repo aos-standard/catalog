@@ -12,6 +12,7 @@ One case followed end to end, from an outside reader to a project's `v1.0.0` sec
 
 | run | target | result |
 |---|---|---|
+| [`a2a-tck-cold`](docs/runs/a2a-tck-cold/) | A2A TCK (a2a-tck `5e6f37c`), JSON-RPC checks transcribed and run against a server written from the v1.0.1 text | 78 PASS / 11 SKIP on the frozen server; 5 of 19 rule removals caught (5 ListTasks removals held for a separate report); schema has no `required` or `oneOf` |
 | [`mcp-pr610-authorization-probes`](docs/runs/mcp-pr610-authorization-probes/) | MCP conformance draft PR #610 (`25c0430`): three authorization-endpoint checks | violations reported for 2 of the earlier 22 rule removals and 8 of 9 extra; a public client without PKCE can still pass |
 | [`mcp-dpop-authorization-server-cold`](docs/runs/mcp-dpop-authorization-server-cold/) | MCP conformance authorization-server DPoP scenario at `96a6f94`, alone and with open PR #525 (`ff169cc`) | of 24 rule removals, 18 change no check on main and 13 with #525; 10 proposed checks |
 | [`mcp-authorization-server-cold`](docs/runs/mcp-authorization-server-cold/) | MCP conformance authorization-server scenarios (metadata, authorization code grant) at `96a6f94` | 15 of 22 rule removals pass every check; 6 proposed checks ([one corrected](docs/runs/mcp-authorization-server-cold/CORRECTION_20261201.md)) |

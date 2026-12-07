@@ -1,0 +1,7 @@
+e1de277454f9b14340ad141e2ff007ca14070e7623716e8fd512a45878cc9b9f  SUT_REQUIREMENTS.md
+e195bf96ab630c69797851970203e1b2b6b19528f2e9803b7d904b91a5104016  a2a.proto
+46115d3d1d11c276971ff176918aca28ea5c2f08a8265412a68e8b9b6bd4635a  core_operations.feature
+627ccfe6ffb1be2c56811c3dcc18780deb419f41cdc98248095c939b2d9dc9cb  specification.md
+8b1512b27b96f22a5c52667cadc1bc01d62d382098305ce4ce1f73608b8d6b1c  streaming.feature
+fetched 2026-12-03T12:25:43Z: A2A 3303592588e388e62e0f69f701af531d2f4e3991 (docs/specification.md, specification/a2a.proto); a2a-tck 5e6f37c2 (docs/SUT_REQUIREMENTS.md, scenarios/*.feature)
+fetched 2026-12-03T23:37:03Z: a2a-tck 5e6f37c2 specification/a2a.json sha256 ba4b702b5edbdcbfe972c272484eb38e1fcd72af3c0b7eaa114b50e97455d8dd (data only, after freeze)

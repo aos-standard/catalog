@@ -1,0 +1,1078 @@
+{
+ "sut": "a2a_sut_v1.py",
+ "session": "a5697ce0",
+ "report": {
+  "asis": [
+   {
+    "check": "generic:CORE-SEND-001",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "generic:CORE-SEND-003",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "generic:CORE-STREAM-001",
+    "level": "MUST",
+    "outcome": "SKIP",
+    "detail": "capability not declared: ['streaming']"
+   },
+   {
+    "check": "generic:CORE-STREAM-002",
+    "level": "MUST",
+    "outcome": "SKIP",
+    "detail": "capability not declared: ['streaming']"
+   },
+   {
+    "check": "generic:CORE-STREAM-003",
+    "level": "MUST",
+    "outcome": "SKIP",
+    "detail": "capability not declared: ['streaming']"
+   },
+   {
+    "check": "generic:CORE-GET-002",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "generic:CORE-LIST-001",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "generic:CORE-LIST-002",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "generic:CORE-LIST-003",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "generic:CORE-LIST-004",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "generic:CORE-LIST-005",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "generic:CORE-CANCEL-003",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "generic:CORE-EXECUTION-MODE-001",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "generic:CORE-EXECUTION-MODE-002",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "generic:CORE-MULTI-001",
+    "level": "MAY",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "generic:CORE-MULTI-001a",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "generic:CORE-MULTI-002",
+    "level": "MAY",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "generic:CORE-MULTI-002a",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "generic:CORE-MULTI-003",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "generic:CORE-MULTI-004",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "lifecycle:CORE-GET-001",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "lifecycle:CORE-CANCEL-001",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "lifecycle:CORE-CANCEL-002",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "lifecycle:CORE-SEND-002",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "lifecycle:CORE-MULTI-005",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "lifecycle:CORE-MULTI-006",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "history:CORE-HIST-001",
+    "level": "SHOULD",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "history:CORE-HIST-002",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "history:CORE-HIST-003",
+    "level": "SHOULD",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "history:CORE-HIST-004",
+    "level": "MAY",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "history:CORE-HIST-005",
+    "level": "SHOULD",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "history:CORE-HIST-006",
+    "level": "SHOULD",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "errors:CORE-ERR-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "errors:CORE-ERR-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "errors:CORE-CAP-001",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "errors:CORE-CAP-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "errors:CORE-CAP-004",
+    "level": "MUST",
+    "outcome": "SKIP",
+    "detail": "Agent card does not declare urn:a2a:tck:required-extension as required"
+   },
+   {
+    "check": "errors:CORE-CAP-003",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "errors:CARD-EXT-002",
+    "level": "MUST",
+    "outcome": "SKIP",
+    "detail": "Agent does not declare extendedAgentCard capability"
+   },
+   {
+    "check": "errors:CARD-EXT-001",
+    "level": "MUST",
+    "outcome": "SKIP",
+    "detail": "Agent does not declare extendedAgentCard capability"
+   },
+   {
+    "check": "errors:VER-SERVER-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "errors:VER-SERVER-003",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "errors:JSONRPC-ERR-001",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "errors:JSONRPC-ERR-002",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "errors:JSONRPC-SSE-002",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "errors:JSONRPC-ERR-003",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "error_codes:SSE-002/task_not_found",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "error_codes:SSE-002/not_cancelable",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "error_codes:SSE-002/push",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "error_codes:SSE-002/unsupported",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "error_codes:SSE-002/content_type",
+    "level": "MUST",
+    "outcome": "SKIP",
+    "detail": "HTTP 415 instead of a JSON-RPC error"
+   },
+   {
+    "check": "error_codes:SSE-002/version",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "error_codes:range/GetTask",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "error_codes:range/CancelTask",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "error_codes:range/version",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "error_info:JSONRPC-ERR-001",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "error_info:JSONRPC-ERR-003",
+    "level": "SHOULD",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "data_model:DM-TASK-001",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "data_model:DM-TASK-002",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "data_model:DM-MSG-001",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "data_model:DM-MSG-002",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "data_model:DM-PART-001",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "data_model:DM-ART-001",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "data_model:DM-STATUS-001",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "data_model:DM-SERIAL-004",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "data_model:DM-SERIAL-001",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "data_model:DM-SERIAL-002",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "data_model:DM-SERIAL-003",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "data_model:DM-SERIAL-005",
+    "level": "SHOULD",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "artifacts:DM-ART-001/text",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "artifacts:DM-ART-001/file",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "artifacts:DM-ART-001/file-url",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "artifacts:DM-ART-001/data",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "artifacts:DM-MSG-001/message",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "transport:JSONRPC-FMT-001",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "transport:JSONRPC-FMT-002",
+    "level": "MUST",
+    "outcome": "ERROR",
+    "detail": "HTTP 404, body not JSON (b'')"
+   },
+   {
+    "check": "transport:JSONRPC-SVC-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "transport:JSONRPC-SVC-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "card:CARD-DISC-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "card:CARD-STRUCT-001/schema",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "card:CARD-STRUCT-001/required",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "card:CARD-PROTO-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "card:CARD-PROTO-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "card:BIND-FIELD-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "card:BIND-CUSTOM-001",
+    "level": "SHOULD",
+    "outcome": "SKIP",
+    "detail": "no custom binding"
+   },
+   {
+    "check": "cache:CARD-CACHE-001/present",
+    "level": "SHOULD",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "cache:CARD-CACHE-001/max-age",
+    "level": "SHOULD",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "cache:CARD-CACHE-002",
+    "level": "SHOULD",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "cache:CARD-CACHE-003",
+    "level": "MAY",
+    "outcome": "SKIP",
+    "detail": ""
+   }
+  ],
+  "fixed": [
+   {
+    "check": "generic:CORE-SEND-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "generic:CORE-SEND-003",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "generic:CORE-STREAM-001",
+    "level": "MUST",
+    "outcome": "SKIP",
+    "detail": "capability not declared: ['streaming']"
+   },
+   {
+    "check": "generic:CORE-STREAM-002",
+    "level": "MUST",
+    "outcome": "SKIP",
+    "detail": "capability not declared: ['streaming']"
+   },
+   {
+    "check": "generic:CORE-STREAM-003",
+    "level": "MUST",
+    "outcome": "SKIP",
+    "detail": "capability not declared: ['streaming']"
+   },
+   {
+    "check": "generic:CORE-GET-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "generic:CORE-LIST-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "generic:CORE-LIST-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "generic:CORE-LIST-003",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "generic:CORE-LIST-004",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "generic:CORE-LIST-005",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "generic:CORE-CANCEL-003",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "generic:CORE-EXECUTION-MODE-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "generic:CORE-EXECUTION-MODE-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "generic:CORE-MULTI-001",
+    "level": "MAY",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "generic:CORE-MULTI-001a",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "generic:CORE-MULTI-002",
+    "level": "MAY",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "generic:CORE-MULTI-002a",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "generic:CORE-MULTI-003",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "generic:CORE-MULTI-004",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "lifecycle:CORE-GET-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "lifecycle:CORE-CANCEL-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "lifecycle:CORE-CANCEL-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "lifecycle:CORE-SEND-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "lifecycle:CORE-MULTI-005",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "lifecycle:CORE-MULTI-006",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "history:CORE-HIST-001",
+    "level": "SHOULD",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "history:CORE-HIST-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "history:CORE-HIST-003",
+    "level": "SHOULD",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "history:CORE-HIST-004",
+    "level": "MAY",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "history:CORE-HIST-005",
+    "level": "SHOULD",
+    "outcome": "SKIP",
+    "detail": "Follow-up send_message failed: This operation is not supported"
+   },
+   {
+    "check": "history:CORE-HIST-006",
+    "level": "SHOULD",
+    "outcome": "SKIP",
+    "detail": "Follow-up send_message failed: This operation is not supported"
+   },
+   {
+    "check": "errors:CORE-ERR-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "errors:CORE-ERR-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "errors:CORE-CAP-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "errors:CORE-CAP-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "errors:CORE-CAP-004",
+    "level": "MUST",
+    "outcome": "SKIP",
+    "detail": "Agent card does not declare urn:a2a:tck:required-extension as required"
+   },
+   {
+    "check": "errors:CORE-CAP-003",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "errors:CARD-EXT-002",
+    "level": "MUST",
+    "outcome": "SKIP",
+    "detail": "Agent does not declare extendedAgentCard capability"
+   },
+   {
+    "check": "errors:CARD-EXT-001",
+    "level": "MUST",
+    "outcome": "SKIP",
+    "detail": "Agent does not declare extendedAgentCard capability"
+   },
+   {
+    "check": "errors:VER-SERVER-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "errors:VER-SERVER-003",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "errors:JSONRPC-ERR-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "errors:JSONRPC-ERR-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "errors:JSONRPC-SSE-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "errors:JSONRPC-ERR-003",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "error_codes:SSE-002/task_not_found",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "error_codes:SSE-002/not_cancelable",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "error_codes:SSE-002/push",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "error_codes:SSE-002/unsupported",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "error_codes:SSE-002/content_type",
+    "level": "MUST",
+    "outcome": "SKIP",
+    "detail": "HTTP 415 instead of a JSON-RPC error"
+   },
+   {
+    "check": "error_codes:SSE-002/version",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "error_codes:range/GetTask",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "error_codes:range/CancelTask",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "error_codes:range/version",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "error_info:JSONRPC-ERR-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "error_info:JSONRPC-ERR-003",
+    "level": "SHOULD",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "data_model:DM-TASK-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "data_model:DM-TASK-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "data_model:DM-MSG-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "data_model:DM-MSG-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "data_model:DM-PART-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "data_model:DM-ART-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "data_model:DM-STATUS-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "data_model:DM-SERIAL-004",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "data_model:DM-SERIAL-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "data_model:DM-SERIAL-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "data_model:DM-SERIAL-003",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "data_model:DM-SERIAL-005",
+    "level": "SHOULD",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "artifacts:DM-ART-001/text",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "artifacts:DM-ART-001/file",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "artifacts:DM-ART-001/file-url",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "artifacts:DM-ART-001/data",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "artifacts:DM-MSG-001/message",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "transport:JSONRPC-FMT-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "transport:JSONRPC-FMT-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "transport:JSONRPC-SVC-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": "checks the TCK's own method list, not the SUT"
+   },
+   {
+    "check": "transport:JSONRPC-SVC-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "card:CARD-DISC-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "card:CARD-STRUCT-001/schema",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "card:CARD-STRUCT-001/required",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "card:CARD-PROTO-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "card:CARD-PROTO-002",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "card:BIND-FIELD-001",
+    "level": "MUST",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "card:BIND-CUSTOM-001",
+    "level": "SHOULD",
+    "outcome": "SKIP",
+    "detail": "no custom binding"
+   },
+   {
+    "check": "cache:CARD-CACHE-001/present",
+    "level": "SHOULD",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "cache:CARD-CACHE-001/max-age",
+    "level": "SHOULD",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "cache:CARD-CACHE-002",
+    "level": "SHOULD",
+    "outcome": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "cache:CARD-CACHE-003",
+    "level": "MAY",
+    "outcome": "SKIP",
+    "detail": ""
+   }
+  ]
+ }
+}

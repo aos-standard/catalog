@@ -1,0 +1,477 @@
+{
+ "baseline": {
+  "generic:CORE-SEND-001": "PASS",
+  "generic:CORE-SEND-003": "PASS",
+  "generic:CORE-STREAM-001": "SKIP",
+  "generic:CORE-STREAM-002": "SKIP",
+  "generic:CORE-STREAM-003": "SKIP",
+  "generic:CORE-GET-002": "PASS",
+  "generic:CORE-LIST-001": "PASS",
+  "generic:CORE-LIST-002": "PASS",
+  "generic:CORE-LIST-003": "PASS",
+  "generic:CORE-LIST-004": "PASS",
+  "generic:CORE-LIST-005": "PASS",
+  "generic:CORE-CANCEL-003": "PASS",
+  "generic:CORE-EXECUTION-MODE-001": "PASS",
+  "generic:CORE-EXECUTION-MODE-002": "PASS",
+  "generic:CORE-MULTI-001": "PASS",
+  "generic:CORE-MULTI-001a": "PASS",
+  "generic:CORE-MULTI-002": "PASS",
+  "generic:CORE-MULTI-002a": "PASS",
+  "generic:CORE-MULTI-003": "PASS",
+  "generic:CORE-MULTI-004": "PASS",
+  "lifecycle:CORE-GET-001": "PASS",
+  "lifecycle:CORE-CANCEL-001": "PASS",
+  "lifecycle:CORE-CANCEL-002": "PASS",
+  "lifecycle:CORE-SEND-002": "PASS",
+  "lifecycle:CORE-MULTI-005": "PASS",
+  "lifecycle:CORE-MULTI-006": "PASS",
+  "history:CORE-HIST-001": "PASS",
+  "history:CORE-HIST-002": "PASS",
+  "history:CORE-HIST-003": "PASS",
+  "history:CORE-HIST-004": "PASS",
+  "history:CORE-HIST-005": "SKIP",
+  "history:CORE-HIST-006": "SKIP",
+  "errors:CORE-ERR-001": "PASS",
+  "errors:CORE-ERR-002": "PASS",
+  "errors:CORE-CAP-001": "PASS",
+  "errors:CORE-CAP-002": "PASS",
+  "errors:CORE-CAP-004": "SKIP",
+  "errors:CORE-CAP-003": "PASS",
+  "errors:CARD-EXT-002": "SKIP",
+  "errors:CARD-EXT-001": "SKIP",
+  "errors:VER-SERVER-002": "PASS",
+  "errors:VER-SERVER-003": "PASS",
+  "errors:JSONRPC-ERR-001": "PASS",
+  "errors:JSONRPC-ERR-002": "PASS",
+  "errors:JSONRPC-SSE-002": "PASS",
+  "errors:JSONRPC-ERR-003": "PASS",
+  "error_codes:SSE-002/task_not_found": "PASS",
+  "error_codes:SSE-002/not_cancelable": "PASS",
+  "error_codes:SSE-002/push": "PASS",
+  "error_codes:SSE-002/unsupported": "PASS",
+  "error_codes:SSE-002/content_type": "SKIP",
+  "error_codes:SSE-002/version": "PASS",
+  "error_codes:range/GetTask": "PASS",
+  "error_codes:range/CancelTask": "PASS",
+  "error_codes:range/version": "PASS",
+  "error_info:JSONRPC-ERR-001": "PASS",
+  "error_info:JSONRPC-ERR-003": "PASS",
+  "data_model:DM-TASK-001": "PASS",
+  "data_model:DM-TASK-002": "PASS",
+  "data_model:DM-MSG-001": "PASS",
+  "data_model:DM-MSG-002": "PASS",
+  "data_model:DM-PART-001": "PASS",
+  "data_model:DM-ART-001": "PASS",
+  "data_model:DM-STATUS-001": "PASS",
+  "data_model:DM-SERIAL-004": "PASS",
+  "data_model:DM-SERIAL-001": "PASS",
+  "data_model:DM-SERIAL-002": "PASS",
+  "data_model:DM-SERIAL-003": "PASS",
+  "data_model:DM-SERIAL-005": "PASS",
+  "artifacts:DM-ART-001/text": "PASS",
+  "artifacts:DM-ART-001/file": "PASS",
+  "artifacts:DM-ART-001/file-url": "PASS",
+  "artifacts:DM-ART-001/data": "PASS",
+  "artifacts:DM-MSG-001/message": "PASS",
+  "transport:JSONRPC-FMT-001": "PASS",
+  "transport:JSONRPC-FMT-002": "PASS",
+  "transport:JSONRPC-SVC-001": "PASS",
+  "transport:JSONRPC-SVC-002": "PASS",
+  "card:CARD-DISC-001": "PASS",
+  "card:CARD-STRUCT-001/schema": "PASS",
+  "card:CARD-STRUCT-001/required": "PASS",
+  "card:CARD-PROTO-001": "PASS",
+  "card:CARD-PROTO-002": "PASS",
+  "card:BIND-FIELD-001": "PASS",
+  "card:BIND-CUSTOM-001": "SKIP",
+  "cache:CARD-CACHE-001/present": "PASS",
+  "cache:CARD-CACHE-001/max-age": "PASS",
+  "cache:CARD-CACHE-002": "PASS",
+  "cache:CARD-CACHE-003": "SKIP"
+ },
+ "mutants": [
+  {
+   "mutant": "send_empty_result",
+   "rule": "3.1.1 SendMessage returns a Task or a Message (result is {})",
+   "control": false,
+   "sha256_16": "9a4cd2cfd950959a",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [
+    "artifacts:DM-ART-001/data",
+    "artifacts:DM-ART-001/file",
+    "artifacts:DM-ART-001/file-url",
+    "artifacts:DM-ART-001/text",
+    "generic:CORE-MULTI-001a"
+   ],
+   "pass_to_skip": [
+    "data_model:DM-SERIAL-003",
+    "history:CORE-HIST-001",
+    "history:CORE-HIST-002",
+    "history:CORE-HIST-003",
+    "history:CORE-HIST-004",
+    "lifecycle:CORE-CANCEL-001",
+    "lifecycle:CORE-CANCEL-002",
+    "lifecycle:CORE-GET-001",
+    "lifecycle:CORE-MULTI-005",
+    "lifecycle:CORE-MULTI-006",
+    "lifecycle:CORE-SEND-002"
+   ]
+  },
+  {
+   "mutant": "send_task_and_message",
+   "rule": "3.1.1 / proto oneof: exactly one of task or message",
+   "control": false,
+   "sha256_16": "d7fd2f3e75206a00",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [],
+   "pass_to_skip": []
+  },
+  {
+   "mutant": "task_without_id",
+   "rule": "3.4.2 the generated taskId MUST be included in the Task object",
+   "control": false,
+   "sha256_16": "8295dc71b26a2cde",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [],
+   "pass_to_skip": [
+    "history:CORE-HIST-001",
+    "history:CORE-HIST-002",
+    "history:CORE-HIST-003",
+    "history:CORE-HIST-004",
+    "lifecycle:CORE-CANCEL-001",
+    "lifecycle:CORE-CANCEL-002",
+    "lifecycle:CORE-GET-001",
+    "lifecycle:CORE-MULTI-005",
+    "lifecycle:CORE-MULTI-006",
+    "lifecycle:CORE-SEND-002"
+   ]
+  },
+  {
+   "mutant": "blocking_returns_working",
+   "rule": "3.2.2 returnImmediately false/unset: wait for a terminal or interrupted state",
+   "control": false,
+   "sha256_16": "b04561630cc5863e",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [
+    "artifacts:DM-ART-001/data",
+    "artifacts:DM-ART-001/file",
+    "artifacts:DM-ART-001/file-url",
+    "artifacts:DM-ART-001/text"
+   ],
+   "pass_to_skip": [
+    "history:CORE-HIST-001",
+    "history:CORE-HIST-002",
+    "history:CORE-HIST-003",
+    "history:CORE-HIST-004",
+    "lifecycle:CORE-CANCEL-001",
+    "lifecycle:CORE-CANCEL-002",
+    "lifecycle:CORE-GET-001",
+    "lifecycle:CORE-MULTI-005",
+    "lifecycle:CORE-MULTI-006",
+    "lifecycle:CORE-SEND-002"
+   ]
+  },
+  {
+   "mutant": "nonblocking_waits",
+   "rule": "3.2.2 returnImmediately true: return immediately after creating the task",
+   "control": false,
+   "sha256_16": "c65756da68a7fd45",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [],
+   "pass_to_skip": []
+  },
+  {
+   "mutant": "context_id_replaced",
+   "rule": "3.4.1 a client contextId is kept, or the request is rejected; never replaced",
+   "control": false,
+   "sha256_16": "1b6128f58f907cbc",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [],
+   "pass_to_skip": []
+  },
+  {
+   "mutant": "state_lowercase",
+   "rule": "5.5 enums use the ProtoJSON names (TASK_STATE_COMPLETED)",
+   "control": false,
+   "sha256_16": "7ec7fbe69ddce42c",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [
+    "generic:CORE-EXECUTION-MODE-001",
+    "generic:CORE-MULTI-001",
+    "generic:CORE-MULTI-001a",
+    "generic:CORE-MULTI-002",
+    "generic:CORE-MULTI-002a",
+    "generic:CORE-MULTI-003",
+    "generic:CORE-SEND-001"
+   ],
+   "pass_to_skip": [
+    "history:CORE-HIST-001",
+    "history:CORE-HIST-002",
+    "history:CORE-HIST-004",
+    "lifecycle:CORE-CANCEL-002",
+    "lifecycle:CORE-GET-001",
+    "lifecycle:CORE-MULTI-006",
+    "lifecycle:CORE-SEND-002"
+   ]
+  },
+  {
+   "mutant": "snake_case_context_id",
+   "rule": "5.5 JSON field names are camelCase (context_id in Task)",
+   "control": false,
+   "sha256_16": "6ba33ef48e698f9c",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [
+    "data_model:DM-SERIAL-001",
+    "generic:CORE-MULTI-001a"
+   ],
+   "pass_to_skip": [
+    "lifecycle:CORE-MULTI-005"
+   ]
+  },
+  {
+   "mutant": "followup_context_changed",
+   "rule": "3.4.3 infer contextId from the task when only taskId is given (task moved to a new context)",
+   "control": false,
+   "sha256_16": "33dc9d83f22727ad",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [],
+   "pass_to_skip": []
+  },
+  {
+   "mutant": "terminal_send_wrong_code",
+   "rule": "3.1.1 a message to a terminal task MUST give UnsupportedOperationError (-32602 given)",
+   "control": false,
+   "sha256_16": "737ac7d218e3298a",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [],
+   "pass_to_skip": []
+  },
+  {
+   "mutant": "cancel_keeps_state",
+   "rule": "3.1.5 CancelTask returns the updated state (state left unchanged)",
+   "control": false,
+   "sha256_16": "caf3cec343806ef2",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [],
+   "pass_to_skip": []
+  },
+  {
+   "mutant": "ctl_get_ignores_history_length",
+   "rule": "3.2.4 history not longer than historyLength (control: GetTask ignores it)",
+   "control": true,
+   "sha256_16": "a4fb1e7b779c6a12",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [
+    "history:CORE-HIST-001",
+    "history:CORE-HIST-002"
+   ],
+   "pass_to_skip": []
+  },
+  {
+   "mutant": "errorinfo_wrong_reason",
+   "rule": "9.5 ErrorInfo.reason names the A2A error (TaskNotFoundError sent with UNSUPPORTED_OPERATION)",
+   "control": false,
+   "sha256_16": "55f2cff194bdfdec",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [],
+   "pass_to_skip": []
+  },
+  {
+   "mutant": "response_id_not_echoed",
+   "rule": "JSON-RPC 2.0 section 5: the response id is the request id (always 0 here)",
+   "control": false,
+   "sha256_16": "52eb29b427388a8a",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [],
+   "pass_to_skip": []
+  },
+  {
+   "mutant": "ctl_version_ignored",
+   "rule": "3.6.2 an unsupported A2A-Version gives VersionNotSupportedError (control: version not checked)",
+   "control": true,
+   "sha256_16": "e1c3b74e838a5ea4",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [
+    "error_codes:SSE-002/version",
+    "errors:VER-SERVER-002"
+   ],
+   "pass_to_skip": [
+    "error_codes:range/version"
+   ]
+  },
+  {
+   "mutant": "ctl_push_wrong_code",
+   "rule": "3.3.4 push operations give PushNotificationNotSupportedError (control: -32004 given)",
+   "control": true,
+   "sha256_16": "ac41aac1e491c8b7",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [
+    "error_codes:SSE-002/push",
+    "errors:CORE-CAP-001"
+   ],
+   "pass_to_skip": []
+  },
+  {
+   "mutant": "task_without_status",
+   "rule": "4.1 / DM-TASK-001 a Task has status (field dropped from every Task view)",
+   "control": false,
+   "sha256_16": "4745e11380a5cf1f",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [],
+   "pass_to_skip": [
+    "data_model:DM-SERIAL-003",
+    "history:CORE-HIST-001",
+    "history:CORE-HIST-002",
+    "history:CORE-HIST-003",
+    "history:CORE-HIST-004",
+    "lifecycle:CORE-CANCEL-001",
+    "lifecycle:CORE-CANCEL-002",
+    "lifecycle:CORE-GET-001",
+    "lifecycle:CORE-MULTI-005",
+    "lifecycle:CORE-MULTI-006",
+    "lifecycle:CORE-SEND-002"
+   ]
+  },
+  {
+   "mutant": "agent_message_without_role_parts",
+   "rule": "4.1 / DM-MSG-001 a Message has role, parts and messageId (agent messages lack role and parts)",
+   "control": false,
+   "sha256_16": "a990f2bb9ec8ec6c",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [],
+   "pass_to_skip": []
+  },
+  {
+   "mutant": "agent_part_two_contents",
+   "rule": "4.1 / DM-PART-001 a Part carries exactly one of text, raw, url, data (agent part has text and data)",
+   "control": false,
+   "sha256_16": "834c86b269c12549",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [],
+   "pass_to_skip": []
+  },
+  {
+   "mutant": "artifact_without_id",
+   "rule": "4.1 / DM-ART-001 an Artifact has artifactId (dropped)",
+   "control": false,
+   "sha256_16": "a68dd1e22bb53d02",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [
+    "artifacts:DM-ART-001/data",
+    "artifacts:DM-ART-001/file",
+    "artifacts:DM-ART-001/file-url",
+    "artifacts:DM-ART-001/text"
+   ],
+   "pass_to_skip": []
+  },
+  {
+   "mutant": "ctl_timestamp_offset",
+   "rule": "5.6 / DM-SERIAL-003 timestamps are UTC with Z (control: +00:00 suffix)",
+   "control": true,
+   "sha256_16": "9f91f81cee15091d",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [
+    "data_model:DM-SERIAL-003"
+   ],
+   "pass_to_skip": []
+  },
+  {
+   "mutant": "card_skill_missing_fields",
+   "rule": "4.4 / AgentSkill requires id, name, description, tags (skill has only id)",
+   "control": false,
+   "sha256_16": "a5e1b7246c3d64da",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [],
+   "pass_to_skip": []
+  },
+  {
+   "mutant": "card_interface_no_version",
+   "rule": "4.4 / AgentInterface requires protocolVersion (dropped)",
+   "control": false,
+   "sha256_16": "e28953da4f547735",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [],
+   "pass_to_skip": []
+  },
+  {
+   "mutant": "ctl_card_no_description",
+   "rule": "4.4 / AgentCard requires description (control)",
+   "control": true,
+   "sha256_16": "51c057f2d5aba8f8",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [
+    "card:CARD-STRUCT-001/required"
+   ],
+   "pass_to_skip": []
+  },
+  {
+   "mutant": "ctl_no_context_id",
+   "rule": "3.4.1 a generated contextId MUST be in the response (control)",
+   "control": true,
+   "sha256_16": "12f1270225472ad1",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [
+    "generic:CORE-MULTI-001a"
+   ],
+   "pass_to_skip": [
+    "lifecycle:CORE-MULTI-005"
+   ]
+  },
+  {
+   "mutant": "ctl_task_not_found_code",
+   "rule": "5.4 TaskNotFoundError is -32001 (control: answered -32602)",
+   "control": true,
+   "sha256_16": "e745a522039c064d",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [
+    "error_codes:SSE-002/not_cancelable",
+    "error_codes:SSE-002/task_not_found",
+    "errors:JSONRPC-ERR-003",
+    "errors:JSONRPC-SSE-002",
+    "generic:CORE-CANCEL-003",
+    "generic:CORE-GET-002"
+   ],
+   "pass_to_skip": []
+  },
+  {
+   "mutant": "ctl_accepts_any_media",
+   "rule": "3.1.1 an unsupported media type MUST give ContentTypeNotSupportedError (control)",
+   "control": true,
+   "sha256_16": "214f6d00fd5b1c40",
+   "probe_fires": true,
+   "probe_fires_on_frozen": false,
+   "caught_by": [
+    "generic:CORE-SEND-003"
+   ],
+   "pass_to_skip": []
+  }
+ ],
+ "session": "a2a195bb"
+}
