@@ -50,6 +50,8 @@ Each line links to the other project's own file or record, pinned to a commit.
 | CNSLabs/x402-acceptance-record | probes behind its header, timestamp-form and completeness-input rules | [`NOTICE.md`](https://github.com/CNSLabs/x402-acceptance-record/blob/ad53b54/NOTICE.md) |
 | probityai/agent-evidence-vectors | `anchors_verify.py` vendored for its anchor-stream vectors | [`vectors-anchor-stream/README.md`](https://github.com/probityai/agent-evidence-vectors/blob/afe537e/vectors-anchor-stream/README.md) |
 | tersignhq/evidence-record-conformance | vectors `n25` and `n26` (written by tersign), from the modelcontextprotocol#3004 thread: the fork shown against our anchor verifier, and the downgrade we found in our own fix | [`CONTRIBUTORS.md`](https://github.com/tersignhq/evidence-record-conformance/blob/2e9a63b3b9542e74228a3d6e18b7dc4cbb7e9adc/CONTRIBUTORS.md) |
+| TKCollective/tanilo-receipt-spec | our reruns of its checker on three platforms, named in the rev9 fixture README; the same result is named in the authors' IETF Internet-Draft, §10 Open Issues item 1 | [`evidence-pinning-fixture-README-rev9.md`](https://github.com/TKCollective/tanilo-receipt-spec/blob/3a3a8a1a86ba353446b25121b52c0f6e171afc38/fixtures/evidence-pinning-fixture-README-rev9.md) · [draft-krausz-verification-state-04 §10](https://datatracker.ietf.org/doc/html/draft-krausz-verification-state-04#section-10) |
+| holistis/x402-run-index | our x402 tsc#4 runs, as 14 rows in its index of suite runs (no result column; each row links the comment) | [`INDEX.md`](https://github.com/holistis/x402-run-index/blob/1b3bf507e64a419b9ca0fcde28fb2a5d5154ba7e/INDEX.md#L17) |
 
 Being listed by another project is not an endorsement by it, and agreement between two readers is not a
 certification.
