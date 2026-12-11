@@ -1,0 +1,7 @@
+Written 2026-12-11T10:25:12Z, before scoring, after reading: the CHANGELOG [Unreleased] entries, the RFC-001 and anti-replay diffs since rc.5, the #325 commit message, the vector ids, and that the 95 vectors shared with the #306 pin are byte-for-byte unchanged (compared as whole objects; their expected values were not displayed).
+Upstream pin: edisonduran/agent-did main e58c1622fa1579e92d47022a5d92a7045ea9299a (v1.0.0 candidate; no v1.0.0 tag yet). Only http-verification-vectors.json and wire-freeze.json differ from rc.5 among the fixtures.
+Reader: rerun-rc5-76b4f73 reader/agent_did_http_v2.py unchanged (sha256 01ab9074...), frozen 2026-11-22T14:28:30Z on the rc.5 text. Runner: pr306 run_v3.py (steps support).
+Expected:
+- the 95 vectors from #306: identical to the pr306 run (1 verdict difference on reject-url-non-canonical-ipv4-literal from the reader's rc.5 reading; 2 reason differences).
+- accept-additional-ml-dsa-signature and -first: accept. The reader filters labels to tag="agent-did" and accepts on any valid Agent-DID label (its R6), so the web-bot-auth label is ignored whether first or second. Risk: the 2420-byte Byte Sequence in Signature might trip the reader's RFC 8941 parser.
+- accept-url-ipv6-host: accept, if the reader's normalized-form check allows a canonical bracketed IPv6 host. Not sure: the rc.5 run saw IPv6 only in reject vectors.

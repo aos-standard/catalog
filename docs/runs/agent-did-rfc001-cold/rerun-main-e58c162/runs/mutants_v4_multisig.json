@@ -1,0 +1,61 @@
+{
+ "reader_sha256": "bb104211af0f1de75175e713adc1479416ccf654ca943aad987df044b5117399",
+ "baseline_fixture_differs": [
+  "reject-keyid-not-in-document",
+  "reject-url-non-canonical-ipv4",
+  "reject-url-non-canonical-ipv4-literal"
+ ],
+ "baseline_with_proposed_differs": [
+  "reject-keyid-not-in-document",
+  "reject-url-non-canonical-ipv4",
+  "reject-url-non-canonical-ipv4-literal"
+ ],
+ "proposed_agree_with_reader": [
+  "proposed-accept-second-agent-did-label-valid",
+  "proposed-reject-additional-ml-dsa-first-agent-did-invalid",
+  "proposed-reject-two-agent-did-labels-first-reason"
+ ],
+ "mutants": [
+  {
+   "mutant": "only the first Agent-DID label is checked",
+   "caught_by_fixture": [],
+   "caught_by_proposed": [
+    "proposed-accept-second-agent-did-label-valid"
+   ]
+  },
+  {
+   "mutant": "the reason is the last Agent-DID label's, not the first",
+   "caught_by_fixture": [],
+   "caught_by_proposed": [
+    "proposed-reject-two-agent-did-labels-first-reason"
+   ]
+  },
+  {
+   "mutant": "the reason is tag_mismatch when the first label is not an Agent-DID signature",
+   "caught_by_fixture": [],
+   "caught_by_proposed": [
+    "proposed-reject-additional-ml-dsa-first-agent-did-invalid"
+   ]
+  },
+  {
+   "mutant": "a label of another profile makes the request fail",
+   "caught_by_fixture": [
+    "accept-additional-ml-dsa-signature",
+    "accept-additional-ml-dsa-signature-first"
+   ],
+   "caught_by_proposed": [
+    "proposed-reject-additional-ml-dsa-first-agent-did-invalid"
+   ]
+  },
+  {
+   "mutant": "only the first label of Signature-Input is considered",
+   "caught_by_fixture": [
+    "accept-additional-ml-dsa-signature-first"
+   ],
+   "caught_by_proposed": [
+    "proposed-accept-second-agent-did-label-valid",
+    "proposed-reject-additional-ml-dsa-first-agent-did-invalid"
+   ]
+  }
+ ]
+}

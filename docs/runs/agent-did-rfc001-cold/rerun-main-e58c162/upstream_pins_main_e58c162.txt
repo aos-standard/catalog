@@ -1,0 +1,18 @@
+edisonduran/agent-did at e58c1622fa1579e92d47022a5d92a7045ea9299a (main, 2026-12-11; the v1.0.0 candidate, no v1.0.0 tag yet), fetched through the contents API on 2026-12-11 (Apache-2.0; not copied here)
+
+Fetched; inputs read through split_http_v3.py, expected values sealed until scoring:
+1ca1244e9485c3fe35b187976c01d6fbdb6c1e4828418146b6b6a3095a5e790c  fixtures/http-verification-vectors.json
+
+Fetched and compared by hash only (identical to the rc.5 pin except wire-freeze.json):
+05eb1980b055e59fab5381cc8598b200d51d10b5037814c709a1786c2204aa64  fixtures/interop-vectors.json
+65636f1e47bc7e9a557ce934a5bc737a4492148de19a957b188794647009f156  fixtures/jcs-vectors.json
+30e59bb7b2c02563bfafa31a954522b046a316c2d300265bdbbed9747342d9d6  fixtures/metadata-commitment-vectors.json
+5fc2d83d2a1872e1063169b6d234946ac644ab06e5c3dfc040414472937758df  fixtures/canonical-document-reference.json
+f90b9c815b7c4aa313a1760240197d7a9e5a6fd8aae132b1a1fcba6bc85df3b5  fixtures/wire-freeze.json
+
+Read before scoring (text only):
+52ba21d4ca9aaf81339d7d11d5ad0dd64eca4bc53e2b44add36707bf99284f96  docs/RFC-001-Agent-DID-Specification.md
+51dac1680502723df2f37207c7455ba6810f4b1d5e6390ce920bdaaa84192fcb  docs/Anti-Replay-HTTP-Signatures.md
+ea2d0b23507ac3084614d234ebc07435c6946d8da116660731dd760d1f14dcdf  docs/RFC-001-CHANGELOG.md
+
+Seen before scoring: the CHANGELOG [Unreleased] entries, the RFC-001 and anti-replay diffs since rc.5, the #325 and #307 commit messages (#307's was read after scoring), the vector ids. Not opened: sdk/, sdk-python/, scripts/, tests.
