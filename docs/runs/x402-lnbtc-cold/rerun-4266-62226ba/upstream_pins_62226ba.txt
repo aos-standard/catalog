@@ -1,0 +1,5 @@
+# kychee-com/x402 62226baa7aada064826b19dfb02fa70d88908c07, head of x402-foundation/x402 PR #4266 on 2026-12-15
+d0600f1ba9040a08d01842f141cadf508cb9acb70b00ba3b98bb7d39fcb9414e  62226ba/README.md
+02999ccebc0fdea590fc0e5b909db6be5905a8ae5c7624c510bdac0bcd3f27d3  62226ba/exact_lnbtc.json
+ca2f15de5da384bef362f5ed298cbc3408a18f3d60439536086241423d1be050  62226ba/scheme_exact_lnbtc.md
+# exact_lnbtc.json and scheme_exact_lnbtc.md are byte for byte the same as at dc77b23; only README.md changed

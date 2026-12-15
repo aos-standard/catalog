@@ -1,0 +1,14 @@
+--- reader/lnbtc_binding_v3.py
++++ reader/lnbtc_binding_v3.py
+@@ -321,7 +321,10 @@
+             for hop in xf_proto.split(","):
+                 if not re.match(r"^[A-Za-z][A-Za-z0-9+.\-]*$", hop.strip(" \t")):
+                     raise Reject("X-Forwarded-Proto hop is not a scheme token")
+-        if hops and (f_host, f_port) not in hops:
++        xf = field_value(lines, 'x-forwarded-host')
++        first = split_authority(xf.split(',')[0].strip(' \t')) if xf is not None else None
++        if first is not None: first = (first[0], first[1] if first[1] is not None else DEFAULT_PORT[f_scheme])
++        if hops and (f_host, f_port) not in (hops if first is None else [first]):
+             raise Reject("url authority is not one of the authority hops")
+     else:
+         r_host, r_port = split_authority(req_auth)
