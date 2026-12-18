@@ -44,8 +44,11 @@ The prediction was 1 / 31 / 3 and 9 / 22 / 4, test by test.
 | --- | ---: | ---: |
 | The suite, HTTPS configuration | 10 of 33 | 23 |
 | Variant: `ensure_fulfillment_ready` gated on the capability, as in `credential_response_test` | 20 of 33 | 13 |
+| Variant: conformance PR #212 (head `48c61cf`) transcribed | 20 of 33 | 13 |
 
-The variant is not the suite. I added it after the score (`--gate_fulfillment 1`, `runs/variant_gated_https.json`) to see what the 21 blocked tests check once they can run. Under it the reader scores 29 PASS / 2 FAIL / 4 SKIP. The two failures are the credential echo and `test_update_checkout`, which tests fulfillment itself and would need its own capability gate.
+The variants are not the suite. I added it after the score (`--gate_fulfillment 1`, `runs/variant_gated_https.json`) to see what the 21 blocked tests check once they can run. Under it the reader scores 29 PASS / 2 FAIL / 4 SKIP. The two failures are the credential echo and `test_update_checkout`, which tests fulfillment itself and would need its own capability gate.
+
+**PR #212.** The second variant transcribes the changes PR #212 (`48c61cf`, base `71c6aef`, the same commit as the score) makes to `shopping/base.py`, `credential_response_test.py` and `lifecycle_test.py` (`--pr212 1`, `runs/variant_pr212_https.json`, `runs/mutants_pr212_summary.txt`). Under it the reader scores 30 PASS / 1 FAIL / 4 SKIP. The one failure is the credential echo. `test_update_checkout` now runs its line-item and buyer checks and passes. It catches the same 20 mutants as the simple gate; `update_drops_buyer` is now caught by `test_update_checkout` as well. Under the suite defaults (`http` profile) the variant still scores 1 / 31 / 3 (`runs/variant_pr212_default.json`), because of the profile URL, not fulfillment.
 
 Caught only under the variant (10):
 

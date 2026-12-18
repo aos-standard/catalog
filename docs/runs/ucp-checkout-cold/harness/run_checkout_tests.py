@@ -9,7 +9,7 @@ error_messages, explains, placed_order, completion_problem, refusal_problem, uns
 SDK model construction (checkout.Checkout(**data)) is transcribed as a check of the schema-required members.
 
 Usage: python3 -I -B run_checkout_tests.py <reader_dir> <fixtures_dir> <out.json> [--agent_profile_url URL]
-       [--mutant NAME] [--suite_dir DIR] [--gate_fulfillment 1]
+       [--mutant NAME] [--suite_dir DIR] [--gate_fulfillment 1] [--pr212 1]
 """
 import copy
 import csv
@@ -32,6 +32,9 @@ AGENT_URL = opts.get("--agent_profile_url", "http://localhost:8285/profiles/agen
 # VARIANT, not the suite: --gate_fulfillment 1 calls ensure_fulfillment_ready only when the server advertises
 # dev.ucp.shopping.fulfillment, as credential_response_test already does. Added after the single score.
 GATE = opts.get("--gate_fulfillment") == "1"
+# VARIANT: --pr212 1 transcribes conformance PR #212 (head 48c61cf, base 71c6aef) in shopping/base.py,
+# credential_response_test.py and lifecycle_test.py. Added after the single score.
+PR212 = opts.get("--pr212") == "1"
 SUITE_DIR = Path(opts.get("--suite_dir", Path(__file__).resolve().parent.parent / "conformance"))
 PROFILE_PATH, LEGACY_PROFILE_PATH = "/profiles/agent.json", "/profiles/shopping-agent.json"
 UNSUPPORTED_PATH, UNSUPPORTED_VERSION = "/profiles/agent-unsupported-version.json", "2099-01-01"
@@ -234,6 +237,9 @@ class T:
     def supports_capability(self, name):
         return name in self.caps()
 
+    def advertises_fulfillment(self):  # PR #212
+        return self.server_profile is None or self.supports_capability("dev.ucp.shopping.fulfillment")
+
     # shopping/base.py
     def get_test_destination(self):
         dest = dict(FIXCFG.get("shipping_locations", {}).get("domestic_destination", {}) or {})
@@ -258,7 +264,9 @@ class T:
         v = FIX["valid_item"]["expected_price"]
         return int(round(v * 100)) if isinstance(v, (int, float)) else int(v)
 
-    def create_checkout_payload(self, quantity=1, item_id=None, buyer=None, include_fulfillment=True, context=None):
+    def create_checkout_payload(self, quantity=1, item_id=None, buyer=None, include_fulfillment=None, context=None):
+        if include_fulfillment is None:
+            include_fulfillment = self.advertises_fulfillment() if PR212 else True
         item_id = item_id or self.get_test_sku()
         handlers = [{"id": "google_pay", "name": "google.pay", "version": self.ucp_version,
                      "spec": "https://example.com/spec", "config_schema": "https://example.com/schema",
@@ -292,6 +300,8 @@ class T:
 
     def create_checkout_session(self, quantity=1, item_id=None, buyer=None, select_fulfillment=True, headers=None,
                                 context=None):
+        if PR212:
+            select_fulfillment = select_fulfillment and self.advertises_fulfillment()
         payload = self.create_checkout_payload(quantity, item_id, buyer, select_fulfillment, context)
         h = self.get_headers()
         if headers:
@@ -307,6 +317,8 @@ class T:
         r = self.get(f"/checkout-sessions/{checkout_id}")
         self.assert_status(r, 200)
         data = self.checkout_from(r, "Get Checkout")
+        if PR212 and not self.advertises_fulfillment():
+            return data
 
         def is_ready(d):
             if not d.get("fulfillment") or not d["fulfillment"].get("methods"):
@@ -534,17 +546,24 @@ def lifecycle__test_update_checkout(t):
              "phone_number": "+15555555556"}
     dest = {"id": "dest_2", "address_country": "US", "postal_code": "90210", "address_locality": "Beverly Hills",
             "address_region": "CA", "street_address": "456 Elm St"}
-    em = obj["fulfillment"]["methods"][0]
-    eg = em["groups"][0]
-    mu = {"id": em["id"], "type": "shipping", "destinations": [dest], "selected_destination_id": "dest_2",
-          "line_item_ids": [x["id"] for x in obj["line_items"]],
-          "groups": [{"id": eg["id"], "selected_option_id": eg["selected_option_id"],
-                      "line_item_ids": eg["line_item_ids"]}]}
+    fu = None
+    if not PR212 or t.advertises_fulfillment():
+        em = obj["fulfillment"]["methods"][0]
+        eg = em["groups"][0]
+        mu = {"id": em["id"], "type": "shipping", "destinations": [dest], "selected_destination_id": "dest_2",
+              "line_item_ids": [x["id"] for x in obj["line_items"]],
+              "groups": [{"id": eg["id"], "selected_option_id": eg["selected_option_id"],
+                          "line_item_ids": eg["line_item_ids"]}]}
+        fu = {"methods": [mu]}
     r = t.put(f"/checkout-sessions/{obj['id']}", t.checkout_update_payload(obj, line_items=[li], buyer=buyer,
-                                                                            fulfillment={"methods": [mu]}))
+                                                                            fulfillment=fu))
     t.assert_status(r, 200)
     j = r.json()
     t.check((j.get("buyer") or {}).get("email") == buyer["email"], "buyer email")
+    t.check((j.get("buyer") or {}).get("first_name") == "Jane", "buyer first_name")
+    t.check((j.get("buyer") or {}).get("last_name") == "Doe", "buyer last_name")
+    if PR212 and not t.advertises_fulfillment():
+        return
     fr = j.get("fulfillment", {})
     t.check(fr, "Fulfillment missing in response")
     t.check(fr.get("methods", [{}])[0].get("selected_destination_id") == "dest_2", "selected_destination_id")
@@ -752,7 +771,7 @@ def credential_response__test_checkout_responses_do_not_echo_credentials(t):
         return body
     created = t.create_checkout_session(buyer=T.DEFAULT_BUYER, select_fulfillment=False)
     cid = created["id"]
-    if t.server_profile is None or t.supports_capability("dev.ucp.shopping.fulfillment"):
+    if t.advertises_fulfillment():  # identical before and after PR #212
         created = t.ensure_fulfillment_ready(cid)
     t.ensure_buyer(created)
     settled = t.settle_completion(cid, read(t.attempt_complete_checkout(cid, get_valid_payment_payload())), read)
@@ -1018,6 +1037,6 @@ def run(mutant=None):
 if __name__ == "__main__":
     res = run(opts.get("--mutant"))
     counts = {k: sum(1 for r in res.values() if r["outcome"] == k) for k in ("PASS", "FAIL", "SKIP")}
-    json.dump({"agent_profile_url": AGENT_URL, "gate_fulfillment_variant": GATE, "mutant": opts.get("--mutant"), "counts": counts, "tests": res},
+    json.dump({"agent_profile_url": AGENT_URL, "gate_fulfillment_variant": GATE, "pr212_variant": PR212, "mutant": opts.get("--mutant"), "counts": counts, "tests": res},
               open(out_path, "w"), indent=1, sort_keys=True)
     print(len(res), counts)
