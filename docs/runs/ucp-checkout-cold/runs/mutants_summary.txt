@@ -1,0 +1,34 @@
+Mutants caught by the suite (HTTPS profile): 10 of 33
+  CAUGHT adopts_caller_continue_url [('field_ownership__test_create_does_not_adopt_caller_supplied_omit_members', 'PASS', 'FAIL'), ('field_ownership__test_create_does_not_persist_caller_supplied_omit_members', 'PASS', 'FAIL')]
+  CAUGHT adopts_caller_order [('field_ownership__test_create_does_not_adopt_caller_supplied_omit_members', 'PASS', 'FAIL'), ('field_ownership__test_create_does_not_persist_caller_supplied_omit_members', 'PASS', 'FAIL')]
+  CAUGHT idempotency_no_conflict [('idempotency__test_idempotency_create', 'PASS', 'FAIL')]
+  CAUGHT idempotency_reexecutes [('idempotency__test_idempotency_create', 'PASS', 'FAIL')]
+  CAUGHT total_not_sum [('business_logic__test_totals_calculation_on_create', 'PASS', 'FAIL'), ('business_logic__test_totals_recalculation_on_update', 'PASS', 'FAIL')]
+  CAUGHT two_total_entries [('business_logic__test_totals_calculation_on_create', 'PASS', 'FAIL'), ('business_logic__test_totals_recalculation_on_update', 'PASS', 'FAIL')]
+  CAUGHT update_drops_buyer [('business_logic__test_buyer_info_persistence', 'PASS', 'FAIL')]
+  CAUGHT update_ignores_quantity [('business_logic__test_totals_recalculation_on_update', 'PASS', 'FAIL')]
+  CAUGHT version_not_echoed [('protocol__test_version_negotiation', 'PASS', 'FAIL')]
+  CAUGHT version_unsupported_accepted [('protocol__test_version_negotiation', 'PASS', 'FAIL')]
+  survives all_unavailable_returns_resource
+  survives cancel_completed_allowed
+  survives cancel_does_not_cancel
+  survives caps_include_cart
+  survives cart_id_falls_back_inline
+  survives cart_not_authoritative
+  survives complete_canceled_places_order
+  survives completed_mutable
+  survives completed_without_order
+  survives continue_url_http
+  survives conversion_not_idempotent
+  survives escalation_no_buyer_message
+  survives escalation_no_continue_url
+  survives in_progress_with_order
+  survives line_total_ignores_quantity
+  survives negative_fee
+  survives neither_source_accepted
+  survives second_complete_new_order
+  survives two_subtotal_entries
+  survives unrecognized_claim_blocks
+  survives unverified_claim_completes
+  survives update_canceled_applies
+  survives update_in_progress_applies

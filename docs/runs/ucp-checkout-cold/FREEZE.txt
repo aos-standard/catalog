@@ -1,0 +1,48 @@
+UCP checkout cold run — reader v1 frozen 2026-12-18T13:42:20Z
+
+Target: Universal-Commerce-Protocol/conformance, checkout scope (shopping/checkout/). Spec: Universal-Commerce-Protocol/ucp at 85acc4d13a26a8edc97178cf6e1cf04eddfcddc2 (same commit as the cart run).
+
+Frozen files
+1563c6242502a39cfb6a704634c651aa29786ee942c5ebe1c1a6adeeb206a88b  reader/ucp_checkout_business_v1.py
+17e8406fb702d939f4685fa80dd52eb8675ca7b781098ea77c0d00fdf9551550  selfcheck/spec_examples.py
+7bc5555432eb17e7769666cf1d8d26cf10e839d6f78209fc9080b242d11331fd  reader/ucp_cart_business_v1.py   (the frozen cart reader, unchanged; same hash as ../ucp_cart_cold/FREEZE.txt)
+
+What was read before this freeze (all from ucp 85acc4d; byte hashes in PINS.txt)
+- docs/specification/shopping/checkout/index.md: Overview, Payments, Fulfillment (opening), Quantity and sale basis (opening; the rest was read for the cart run), Checkout Status Lifecycle, Status Values, Actions, Accepted completion, Error Handling (whole), Eligibility Verification at Completion, Warning Presentation (opening), Continue URL, Scopes, Guidelines, Operations (Create, Get, Update, Complete, Cancel), Transport Bindings
+- docs/specification/shopping/checkout/rest.md: Base URL, Content Types, Transport Security, Operations, Create Checkout example, Complete Checkout example (request and the first part of the response), HTTP Headers, Status Codes, Error Responses, Business Outcomes
+- docs/specification/shopping/cart/index.md: Cart-to-Checkout Conversion (the whole page was read for the cart run)
+- docs/specification/overview/index.md: Error Handling (Response Discrimination, Error Codes, continue_url), Response Capability Selection, the Actions paragraph on idempotency, and the sections read for the cart run
+- docs/specification/signatures.md: Replay Protection
+- source/schemas: shopping/checkout.json, shopping/types/{buyer,order_confirmation}.json, common/types/{payment,payment_instrument,link,context}.json, ucp.json (response_checkout_schema), and those read for the cart run
+
+Exposure: what of the conformance suite was already read, during the cart run (2026-12-18), before this reader was written
+- framework/ (base_test, agent_profile_server, constants, decorators, discovery, outcomes, requirements, versions, content_digest), conftest.py, shopping/base.py
+- shopping/cart/ tests and shopping/rest/json_bodies_test.py
+- requirements/catalog: the cart entries (shopping/cart/index.json, embedded.json) and the top-level catalog files
+- shopping/fixtures/README.md and the flower_shop fixture files (products, inventory, test_fixtures, conformance_input, addresses, customers, discounts)
+- The file names under shopping/checkout/ (directory listing only)
+
+What was NOT read before this freeze
+- The content of any file under conformance shopping/checkout/ (tests), and the requirements catalog entries for checkout.
+- Any UCP implementation (python-sdk, js-sdk, samples).
+
+Pre-freeze check: selfcheck/spec_examples.py uses only examples and MUST rules from the specification text: 22/22.
+
+Scope: core Checkout over REST (create, get, update, complete, cancel) and cart_id conversion. Not modelled, and not advertised by this Business: the fulfillment, discount, AP2, buyer consent extensions; Actions; signatures; MCP, A2A and embedded bindings.
+
+Reading choices (the text leaves them to the Business; marked CHOICE in the code)
+- Buyer email is required before ready_for_complete (the REST create example's "missing" message at $.buyer.email). A checkout with no line items is incomplete.
+- Partial stock: quantity adjusted to what is available, warning quantity_adjusted (the REST Business Outcomes example). No stock: out_of_stock recoverable, line not created (as the cart reader).
+- Recoverable errors keep the checkout incomplete even when a requires_* error is also present; requires_* errors alone give requires_escalation.
+- Recognized eligibility claims that are unverified keep the checkout incomplete; Complete then returns eligibility_invalid (recoverable) with a path to each claim. Unrecognized claims: warning eligibility_not_accepted, not blocking.
+- cart_id without the Cart capability negotiated, and a create with neither line_items nor cart_id: 400 invalid_request, nothing created. Unknown cart_id: error response not_found.
+- Idempotent conversion: an existing checkout for the cart in incomplete, requires_escalation or ready_for_complete is returned with 200.
+- Update, Complete or Cancel not permitted by the status (completed, canceled; Complete during complete_in_progress): 200 with the current checkout unchanged and an error message invalid_status (unrecoverable). Update during complete_in_progress: same, severity recoverable (a MUST).
+- Complete with no selected instrument from an advertised handler: payment_failed (recoverable) at $.payment, status incomplete.
+- Completion is synchronous by default (completed + order); with async_complete, complete_in_progress and the next Get places the order.
+- No tax and no fulfillment: total equals subtotal. Line rounding as the cart reader (half-up).
+- Response ucp.capabilities lists only dev.ucp.shopping.checkout; ucp.payment_handlers always present; continue_url on non-terminal statuses only; expires_at creation + 6 hours.
+- Idempotency-Key stored per (checkout operation, checkout id, key); same body -> cached response; different body -> 409.
+- Update is a full replacement: omitted buyer, context, payment are cleared. Updates are reflected back to a linked cart.
+
+Next (after this freeze): read the conformance checkout tests and catalog entries, write the prediction, transcribe the tests that apply without running their code, score once, then one-rule mutants with liveness checks.

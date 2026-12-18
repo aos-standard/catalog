@@ -1,0 +1,123 @@
+{
+ "agent_profile_url": "https://platform.example/profiles/agent.json",
+ "counts": {
+  "FAIL": 2,
+  "PASS": 29,
+  "SKIP": 4
+ },
+ "gate_fulfillment_variant": true,
+ "mutant": "line_total_ignores_quantity",
+ "tests": {
+  "business_logic__test_buyer_consent": {
+   "outcome": "SKIP",
+   "why": "capability: dev.ucp.shopping.buyer_consent"
+  },
+  "business_logic__test_buyer_info_persistence": {
+   "outcome": "PASS"
+  },
+  "business_logic__test_totals_calculation_on_create": {
+   "outcome": "PASS"
+  },
+  "business_logic__test_totals_recalculation_on_update": {
+   "outcome": "PASS"
+  },
+  "buyer_consent__test_unadvertised_consent_entries_are_ignored": {
+   "outcome": "SKIP",
+   "why": "capability: dev.ucp.shopping.buyer_consent"
+  },
+  "credential_response__test_checkout_responses_do_not_echo_credentials": {
+   "outcome": "FAIL",
+   "why": "Complete Checkout exposes payment.instruments[0].credential"
+  },
+  "eligibility__test_unrecognized_eligibility_claim_does_not_block_the_checkout": {
+   "outcome": "PASS"
+  },
+  "escalation__test_requires_escalation_carries_continue_url_and_buyer_message": {
+   "outcome": "SKIP",
+   "why": "no requires_escalation: [('create', 'incomplete'), ('get', 'incomplete'), ('complete', 'incomplete'), ('get after complete', 'incomplete')]"
+  },
+  "field_ownership__test_create_does_not_adopt_caller_supplied_omit_members": {
+   "outcome": "PASS"
+  },
+  "field_ownership__test_create_does_not_persist_caller_supplied_omit_members": {
+   "outcome": "PASS"
+  },
+  "field_ownership__test_create_without_omit_members_is_unaffected": {
+   "outcome": "PASS"
+  },
+  "idempotency__test_idempotency_cancel": {
+   "outcome": "PASS"
+  },
+  "idempotency__test_idempotency_complete": {
+   "outcome": "PASS"
+  },
+  "idempotency__test_idempotency_create": {
+   "outcome": "PASS"
+  },
+  "idempotency__test_idempotency_update": {
+   "outcome": "PASS"
+  },
+  "lifecycle__test_cancel_checkout": {
+   "outcome": "PASS"
+  },
+  "lifecycle__test_cannot_cancel_completed_checkout": {
+   "outcome": "PASS"
+  },
+  "lifecycle__test_cannot_complete_canceled_checkout": {
+   "outcome": "PASS"
+  },
+  "lifecycle__test_cannot_update_canceled_checkout": {
+   "outcome": "PASS"
+  },
+  "lifecycle__test_cannot_update_completed_checkout": {
+   "outcome": "PASS"
+  },
+  "lifecycle__test_complete_checkout": {
+   "outcome": "PASS"
+  },
+  "lifecycle__test_complete_is_idempotent": {
+   "outcome": "PASS"
+  },
+  "lifecycle__test_create_checkout": {
+   "outcome": "PASS"
+  },
+  "lifecycle__test_get_checkout": {
+   "outcome": "PASS"
+  },
+  "lifecycle__test_get_checkout_after_lost_complete_response": {
+   "outcome": "PASS"
+  },
+  "lifecycle__test_ready_for_complete_has_no_outstanding_action": {
+   "outcome": "PASS"
+  },
+  "lifecycle__test_repeated_cancel": {
+   "outcome": "PASS"
+  },
+  "lifecycle__test_update_checkout": {
+   "outcome": "FAIL",
+   "why": "KeyError: 'fulfillment' (lifecycle__test_update_checkout)"
+  },
+  "protocol__test_shopping_service_advertisement": {
+   "outcome": "PASS"
+  },
+  "protocol__test_version_negotiation": {
+   "outcome": "PASS"
+  },
+  "totals__test_additive_entries_non_negative": {
+   "outcome": "PASS"
+  },
+  "totals__test_discount_entry_is_negative": {
+   "outcome": "SKIP",
+   "why": "capability: dev.ucp.shopping.discount"
+  },
+  "totals__test_entries_have_type_and_amount": {
+   "outcome": "PASS"
+  },
+  "totals__test_single_subtotal_entry": {
+   "outcome": "PASS"
+  },
+  "totals__test_single_total_entry": {
+   "outcome": "PASS"
+  }
+ }
+}

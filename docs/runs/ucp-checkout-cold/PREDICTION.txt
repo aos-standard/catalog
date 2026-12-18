@@ -1,0 +1,34 @@
+Prediction for reader v1, written 2026-12-18T13:49:21Z after reading the checkout tests and before transcribing or running anything.
+
+35 tests in shopping/checkout/ (lifecycle 13, business_logic 4, buyer_consent 1, credential_response 1, eligibility 1,
+escalation 1, field_ownership 3, idempotency 4, protocol 2, totals 5).
+
+Adapter (decided now, before running): catalog from products.csv and inventory.csv; the Business's payment handler
+instance id is the fixture's handler_id (mock_payment_handler); version 2026-08-25. Nothing else is tuned.
+
+A. Suite defaults (agent profile http://localhost:8285/profiles/agent.json): 1 PASS / 31 FAIL / 3 SKIP.
+   Every request with a UCP-Agent is refused with 400 invalid_profile_url (the reader follows Fetching rule 1, as in
+   the cart run). PASS: test_shopping_service_advertisement (discovery only). SKIP: test_buyer_consent,
+   buyer_consent_test, test_discount_entry_is_negative (capabilities not advertised).
+
+B. HTTPS agent profile: 9 PASS / 22 FAIL / 4 SKIP.
+   PASS: test_totals_calculation_on_create, test_totals_recalculation_on_update, test_buyer_info_persistence,
+         the three field_ownership tests, test_idempotency_create, test_shopping_service_advertisement,
+         test_version_negotiation.
+   SKIP: test_buyer_consent, buyer_consent_test (no buyer_consent capability), test_discount_entry_is_negative (no
+         discount capability), test_requires_escalation_carries_continue_url_and_buyer_message (this Business does not
+         escalate on that path).
+   FAIL, expected cause:
+   - 21 tests that create the checkout through create_checkout_session() with fulfillment selection on (all 13
+     lifecycle tests, idempotency update/complete/cancel, eligibility, totals single_subtotal / single_total /
+     entries_have_type_and_amount / additive_entries_non_negative): ensure_fulfillment_ready reads
+     checkout["fulfillment"]["methods"][0] without checking that the fulfillment extension was negotiated. This
+     Business does not offer the extension ("Fulfillment is optional in the checkout object"), so those tests stop
+     there, before reaching what they test.
+   - test_checkout_responses_do_not_echo_credentials: the reader stores the Complete request's payment and returns it,
+     credential included. The overview rule (Businesses MUST NOT echo credentials) was not read before the freeze. A
+     real defect in the reader.
+   That is 22.
+
+Correction 2026-12-18T13:49:29Z, before any transcription or run: the first draft (04e146e) counted the fulfillment group as 20 and
+spoke of an unknown 22nd failure; the list it gives has 21 tests, so the prediction is 21 + 1 = 22 with no unknown.
