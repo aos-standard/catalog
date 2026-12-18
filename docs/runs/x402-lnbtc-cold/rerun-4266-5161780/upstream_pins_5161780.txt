@@ -1,0 +1,5 @@
+# kychee-com/x402 5161780258d818656caef70e57dbeb3484642700, head of x402-foundation/x402 PR #4266 on 2026-12-18
+d0600f1ba9040a08d01842f141cadf508cb9acb70b00ba3b98bb7d39fcb9414e  5161780/README.md
+d3f288d00fdc69465d8711f63ca2fd5b6a739ca8be929ac0f0eaafdfc844a05c  5161780/exact_lnbtc.json
+ca2f15de5da384bef362f5ed298cbc3408a18f3d60439536086241423d1be050  5161780/scheme_exact_lnbtc.md
+# README.md and scheme_exact_lnbtc.md are byte for byte the same as at 62226ba; exact_lnbtc.json adds one http_server_adapter case, forwarded-host-later-hop
