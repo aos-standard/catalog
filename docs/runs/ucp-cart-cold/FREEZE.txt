@@ -1,0 +1,38 @@
+UCP cart cold run — reader v1 frozen 2026-12-18T13:17:35Z
+
+Target: Universal-Commerce-Protocol/conformance, cart scope (shopping/cart/). Spec: Universal-Commerce-Protocol/ucp at 85acc4d13a26a8edc97178cf6e1cf04eddfcddc2.
+
+Frozen files
+7bc5555432eb17e7769666cf1d8d26cf10e839d6f78209fc9080b242d11331fd  reader/ucp_cart_business_v1.py
+8f584114378d442928bcf6caa26f9d4ef0ae87a4fcb8cc134dc52f73a9cd4256  selfcheck/spec_examples.py
+
+What was read before this freeze (all from ucp 85acc4d; byte hashes in PINS.txt)
+- docs/specification/shopping/cart/index.md and rest.md (whole)
+- docs/specification/shopping/checkout/index.md: Quantity and sale basis, Error Handling (through The path Field), Nested Line Items (incl. Submission), Total
+- docs/specification/overview/index.md: The ucp Protocol Namespace, Platform Advertisement on Request, Negotiation Protocol (incl. Error Handling, Response Capability Selection), Quantities and units, Version Selection, Profile Structure (opening), the Actions/idempotency paragraph
+- docs/specification/signatures.md: Replay Protection
+- main.py: the rendered header requirements (UCP-Agent, Idempotency-Key) only
+- source/schemas: shopping/cart.json, shopping/types/line_item.json, shopping/types/item.json, common/types/{quantity_unit,unit,total,totals,error_response,message,message_error,message_warning,context,amount,signed_amount}.json, ucp.json; source/services/shopping/rest.openapi.json (parameters and cart operations)
+- mkdocs.yml (ucp_version = "draft" on main)
+
+What was NOT read before this freeze
+- Anything in Universal-Commerce-Protocol/conformance except the repository file list, its description and licence (Apache-2.0). No test, framework, fixture or README content.
+- Any UCP implementation (python-sdk, js-sdk, samples).
+
+Pre-freeze check: selfcheck/spec_examples.py uses only examples printed in the specification (Red T-Shirt, Blue Jeans, bananas, fasteners): 14/14.
+
+Reading choices (the text leaves them to the Business; marked CHOICE in the code)
+- Line rounding half-up (the spec's 118.5 -> 119).
+- Quantity-unit mismatch: never convert; reject recoverably (quantity_unit_mismatch), line kept on update / not created on create.
+- Insufficient stock: out_of_stock recoverable; line not created / not changed. Unknown or unavailable item: item_unavailable recoverable.
+- Off-increment quantities accepted as requested.
+- No line creatable on create: error response (no cart), code out_of_stock if any line was out of stock.
+- Schema-invalid request body: 400 protocol error.
+- Idempotency-Key optional; stored per (operation, cart id, key); same body -> cached response; different body -> 409.
+- Response ucp.capabilities lists only dev.ucp.shopping.cart (Response Capability Selection), and ucp.status "success" is included.
+- Bundles: components priced 0 with empty totals (allowed); this reader's catalog decides composition.
+
+Noted in the text, not yet reported anywhere
+- cart/rest.md examples list dev.ucp.shopping.checkout in a cart response's ucp.capabilities, while overview "Response Capability Selection" says a Cart response does NOT include checkout. The reader follows the normative selection rule.
+
+Next (after this freeze): read the conformance cart tests and transcribe the ones that apply, without running their code; write the catalog adapter for their fixture inputs; score once; then one-rule mutants.

@@ -1,0 +1,37 @@
+{
+ "agent_profile_url": "http://localhost:8285/profiles/agent.json",
+ "mutant": null,
+ "results": {
+  "cart_test.test_conversion_uses_cart_contents_over_payload": {
+   "outcome": "FAIL",
+   "why": "Expected status [200, 201], got 400; body {'code': 'invalid_profile_url', 'content': 'profile is not an https URL string', 'continue_url': 'https://business.example.com/'}"
+  },
+  "cart_test.test_conversion_uses_cart_buyer_over_payload": {
+   "outcome": "FAIL",
+   "why": "Expected status [200, 201], got 400; body {'code': 'invalid_profile_url', 'content': 'profile is not an https URL string', 'continue_url': 'https://business.example.com/'}"
+  },
+  "cart_test.test_second_conversion_returns_the_existing_checkout": {
+   "outcome": "FAIL",
+   "why": "Expected status [200, 201], got 400; body {'code': 'invalid_profile_url', 'content': 'profile is not an https URL string', 'continue_url': 'https://business.example.com/'}"
+  },
+  "cart_test.test_outstanding_action_does_not_block_unrelated_cart_update": {
+   "outcome": "SKIP",
+   "why": "no trigger declared: action_item_sku"
+  },
+  "cart_test.test_cancel_returns_the_cart_state_before_deletion": {
+   "outcome": "FAIL",
+   "why": "Expected status [200, 201], got 400; body {'code': 'invalid_profile_url', 'content': 'profile is not an https URL string', 'continue_url': 'https://business.example.com/'}"
+  },
+  "cart_test.test_cart_discount_codes_carry_forward_to_checkout": {
+   "outcome": "SKIP",
+   "why": "capability: dev.ucp.shopping.discount"
+  },
+  "cart_test.test_embedded_cart_response_includes_config_delegate": {
+   "outcome": "SKIP",
+   "why": "capability: dev.ucp.shopping (embedded transport)"
+  },
+  "json_bodies_test.test_cart_refusal_body_is_json": {
+   "outcome": "PASS"
+  }
+ }
+}

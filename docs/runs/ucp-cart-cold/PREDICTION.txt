@@ -1,0 +1,14 @@
+Prediction written 2026-12-18T13:22:31Z, after reading the cart tests and before any scoring run.
+
+Run configuration: Business version 2026-08-25 (latest release; the reader follows the draft text), platform profile = the suite's shopping-agent-test.json rendered at 2026-08-25, catalog = flower_shop products.csv + inventory.csv, version gating on.
+
+Cart-touching tests (8): cart/cart_test.py (7) and rest/json_bodies_test.py::test_cart_refusal_body_is_json (1).
+- test_conversion_uses_cart_contents_over_payload: FAIL (the reader has no checkout; POST /checkout-sessions is 404). Out of the reader's scope, and the test is not gated on checkout.
+- test_conversion_uses_cart_buyer_over_payload: FAIL, same reason (the cart keeps the buyer, so it reaches the conversion).
+- test_second_conversion_returns_the_existing_checkout: FAIL, same reason.
+- test_outstanding_action_does_not_block_unrelated_cart_update: SKIP (no action_item_sku trigger in the flower_shop fixtures).
+- test_cancel_returns_the_cart_state_before_deletion: PASS.
+- test_cart_discount_codes_carry_forward_to_checkout: SKIP (capability: the reader's profile has no discount extension).
+- test_embedded_cart_response_includes_config_delegate: SKIP (capability: no embedded transport).
+- test_cart_refusal_body_is_json: PASS (200 with a JSON error envelope).
+So: 2 PASS, 3 FAIL (all at the checkout endpoint), 3 SKIP.
