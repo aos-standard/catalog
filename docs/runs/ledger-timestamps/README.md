@@ -51,4 +51,4 @@ snapshot was stamped by hand on 2026-12-19, because the scheduled run at the sta
 | month | commit | manifest sha256 | stamped (UTC) | status |
 |---|---|---|---|---|
 | 2026-10 | `109a30d` | `f046ca25f491eae46879b4c5b57a68efe89449b0d19af5fe5c6c6f3348cec57c` | 2026-10-19T23:14Z | Bitcoin block 972227 |
-| 2026-12 | `f4e1d4f` | `0e1b467f75a3ffcdfbed8aca2f33e30869e504c5ba9ee73f508de2eaae264203` | 2026-12-19T01:08:47Z | pending Bitcoin confirmation |
+| 2026-12 | `f4e1d4f` | `0e1b467f75a3ffcdfbed8aca2f33e30869e504c5ba9ee73f508de2eaae264203` | 2026-12-19T01:08:47Z | Bitcoin block 980731 |
