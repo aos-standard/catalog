@@ -1,0 +1,35 @@
+{"checkout": {"PASS": 31, "FAIL": 1, "SKIP": 6}, "validation": {"PASS": 5, "FAIL": 2, "SKIP": 3}, "cart_and_json": {"PASS": 6, "FAIL": 0, "SKIP": 3}} probe {"update_inventory_with_buyer": {"outcome": "PASS"}}
+CAUGHT   adopts_caller_continue_url by checkout: field_ownership_test.test_create_does_not_adopt_caller_supplied_omit_members, field_ownership_test.test_create_does_not_persist_caller_supplied_omit_members
+CAUGHT   adopts_caller_order by checkout: field_ownership_test.test_create_does_not_adopt_caller_supplied_omit_members, field_ownership_test.test_create_does_not_persist_caller_supplied_omit_members
+survives all_unavailable_returns_resource
+CAUGHT   cancel_completed_allowed by checkout: lifecycle_test.test_cannot_cancel_completed_checkout
+CAUGHT   cancel_does_not_cancel by checkout: lifecycle_test.test_cancel_checkout, lifecycle_test.test_cannot_complete_canceled_checkout, lifecycle_test.test_cannot_update_canceled_checkout, lifecycle_test.test_repeated_cancel
+survives caps_include_cart
+survives cart_id_falls_back_inline
+CAUGHT   cart_not_authoritative by cart_and_json: cart_test.test_conversion_uses_cart_contents_over_payload
+CAUGHT   complete_canceled_places_order by checkout: lifecycle_test.test_cannot_complete_canceled_checkout
+CAUGHT   completed_mutable by checkout: lifecycle_test.test_cannot_update_completed_checkout
+CAUGHT   completed_without_order by checkout: eligibility_test.test_unrecognized_eligibility_claim_does_not_block_the_checkout, idempotency_test.test_idempotency_complete, lifecycle_test.test_cannot_cancel_completed_checkout, lifecycle_test.test_cannot_update_completed_checkout, lifecycle_test.test_complete_checkout, lifecycle_test.test_complete_is_idempotent, lifecycle_test.test_get_checkout_after_lost_complete_response
+CAUGHT   continue_url_http by checkout: lifecycle_test.test_continue_url_is_absolute_https_url
+CAUGHT   conversion_not_idempotent by cart_and_json: cart_test.test_second_conversion_returns_the_existing_checkout
+survives escalation_no_buyer_message
+survives escalation_no_continue_url
+CAUGHT   idempotency_no_conflict by checkout: idempotency_test.test_idempotency_complete, idempotency_test.test_idempotency_create, idempotency_test.test_idempotency_update
+CAUGHT   idempotency_reexecutes by checkout: idempotency_test.test_idempotency_cancel, idempotency_test.test_idempotency_complete, idempotency_test.test_idempotency_create
+survives in_progress_with_order
+survives line_total_ignores_quantity
+CAUGHT   negative_fee by checkout: totals_test.test_additive_entries_non_negative
+survives neither_source_accepted
+CAUGHT   second_complete_new_order by checkout: lifecycle_test.test_complete_is_idempotent
+CAUGHT   total_not_sum by checkout: business_logic_test.test_totals_calculation_on_create, business_logic_test.test_totals_recalculation_on_update
+CAUGHT   two_subtotal_entries by checkout: totals_test.test_single_subtotal_entry
+CAUGHT   two_total_entries by checkout: business_logic_test.test_totals_calculation_on_create, business_logic_test.test_totals_recalculation_on_update, totals_test.test_single_total_entry
+CAUGHT   unrecognized_claim_blocks by checkout: eligibility_test.test_unrecognized_eligibility_claim_does_not_block_the_checkout
+survives unverified_claim_completes
+CAUGHT   update_canceled_applies by checkout: lifecycle_test.test_cannot_update_canceled_checkout
+CAUGHT   update_drops_buyer by checkout: business_logic_test.test_buyer_info_persistence, lifecycle_test.test_update_checkout
+CAUGHT   update_ignores_quantity by checkout: business_logic_test.test_totals_recalculation_on_update | validation: validation_test.test_quantity_revision_is_explained
+survives update_in_progress_applies
+CAUGHT   version_not_echoed by checkout: protocol_test.test_version_negotiation
+CAUGHT   version_unsupported_accepted by checkout: protocol_test.test_version_negotiation
+23 of 33 caught

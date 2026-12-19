@@ -1,0 +1,19 @@
+Prediction for the re-measurement on conformance main 5d9e214, written 2026-12-19T00:33:31Z after reading the tests and
+before transcribing the new ones or running anything. The reader is the one frozen on 2026-12-18, unchanged. This is a
+re-measurement, not a new score: I have known the 2026-12-18 results since then.
+
+Configuration: HTTPS agent profile URL, PR #212 transcribed.
+
+1. shopping/checkout, 38 tests (the 35 of 71c6aef, with #190's escalation test, plus 3 new): 31 PASS / 1 FAIL / 6 SKIP.
+   FAIL: test_checkout_responses_do_not_echo_credentials, as before.
+   New: test_continue_url_is_absolute_https_url PASS; test_unknown_total_types_include_display_text and
+   test_sub_lines_sum_equals_parent_amount SKIP (no such entry, and the fixtures declare no trigger).
+2. shopping/validation/validation_test.py, 10 tests, not part of the earlier run: 6 PASS / 1 FAIL / 3 SKIP.
+   FAIL: test_payment_failure. The reader knows nothing of the fixture token 'fail_token' and places the order.
+   SKIP: test_complete_without_fulfillment (capability), the two disclosure tests (no trigger declared).
+3. shopping/cart/cart_test.py (7) and the cart and checkout cases of json_bodies_test.py (2), 9 tests, against the
+   combined reader: 6 PASS / 0 FAIL / 3 SKIP. The three conversion tests pass.
+4. One-rule mutants, the same 33: 23 caught, 10 survive. Newly caught: continue_url_http (the new lifecycle test),
+   cart_not_authoritative and conversion_not_idempotent (the cart suite's conversion tests).
+   cart_id_falls_back_inline survives: it shows only when Cart is not negotiated, and the suite's agent profile
+   always advertises Cart.

@@ -1,0 +1,261 @@
+{
+ "agent_profile_url": "http://localhost:8285/profiles/agent.json",
+ "counts": {
+  "cart_and_json": {
+   "FAIL": 4,
+   "PASS": 2,
+   "SKIP": 3
+  },
+  "checkout": {
+   "FAIL": 34,
+   "PASS": 1,
+   "SKIP": 3
+  },
+  "validation": {
+   "FAIL": 7,
+   "PASS": 0,
+   "SKIP": 3
+  }
+ },
+ "mutant": null,
+ "pr212_variant": false,
+ "probe_not_in_suite": {
+  "update_inventory_with_buyer": {
+   "outcome": "FAIL",
+   "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+  }
+ },
+ "tests": {
+  "cart_and_json": {
+   "cart_test.test_cancel_returns_the_cart_state_before_deletion": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {'code': 'invalid_profile_url', 'content': 'profile is not an https URL string', 'continue_url': 'https://business.example.com/'}"
+   },
+   "cart_test.test_cart_discount_codes_carry_forward_to_checkout": {
+    "outcome": "SKIP",
+    "why": "capability: dev.ucp.shopping.discount"
+   },
+   "cart_test.test_conversion_uses_cart_buyer_over_payload": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {'code': 'invalid_profile_url', 'content': 'profile is not an https URL string', 'continue_url': 'https://business.example.com/'}"
+   },
+   "cart_test.test_conversion_uses_cart_contents_over_payload": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {'code': 'invalid_profile_url', 'content': 'profile is not an https URL string', 'continue_url': 'https://business.example.com/'}"
+   },
+   "cart_test.test_embedded_cart_response_includes_config_delegate": {
+    "outcome": "SKIP",
+    "why": "capability: dev.ucp.shopping (embedded transport)"
+   },
+   "cart_test.test_outstanding_action_does_not_block_unrelated_cart_update": {
+    "outcome": "SKIP",
+    "why": "no trigger declared: action_item_sku"
+   },
+   "cart_test.test_second_conversion_returns_the_existing_checkout": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {'code': 'invalid_profile_url', 'content': 'profile is not an https URL string', 'continue_url': 'https://business.example.com/'}"
+   },
+   "json_bodies_test.test_cart_refusal_body_is_json": {
+    "outcome": "PASS"
+   },
+   "json_bodies_test.test_checkout_refusal_body_is_json": {
+    "outcome": "PASS"
+   }
+  },
+  "checkout": {
+   "business_logic_test.test_buyer_consent": {
+    "outcome": "SKIP",
+    "why": "capability: dev.ucp.shopping.buyer_consent"
+   },
+   "business_logic_test.test_buyer_info_persistence": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "business_logic_test.test_totals_calculation_on_create": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "business_logic_test.test_totals_recalculation_on_update": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "buyer_consent_test.test_unadvertised_consent_entries_are_ignored": {
+    "outcome": "SKIP",
+    "why": "capability: dev.ucp.shopping.buyer_consent"
+   },
+   "credential_response_test.test_checkout_responses_do_not_echo_credentials": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "eligibility_test.test_unrecognized_eligibility_claim_does_not_block_the_checkout": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "escalation_test.test_requires_escalation_carries_continue_url_and_buyer_message": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "field_ownership_test.test_create_does_not_adopt_caller_supplied_omit_members": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "field_ownership_test.test_create_does_not_persist_caller_supplied_omit_members": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "field_ownership_test.test_create_without_omit_members_is_unaffected": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "idempotency_test.test_idempotency_cancel": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "idempotency_test.test_idempotency_complete": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "idempotency_test.test_idempotency_create": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "idempotency_test.test_idempotency_update": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "lifecycle_test.test_cancel_checkout": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "lifecycle_test.test_cannot_cancel_completed_checkout": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "lifecycle_test.test_cannot_complete_canceled_checkout": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "lifecycle_test.test_cannot_update_canceled_checkout": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "lifecycle_test.test_cannot_update_completed_checkout": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "lifecycle_test.test_complete_checkout": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "lifecycle_test.test_complete_is_idempotent": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "lifecycle_test.test_continue_url_is_absolute_https_url": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "lifecycle_test.test_create_checkout": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "lifecycle_test.test_get_checkout": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "lifecycle_test.test_get_checkout_after_lost_complete_response": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "lifecycle_test.test_ready_for_complete_has_no_outstanding_action": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "lifecycle_test.test_repeated_cancel": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "lifecycle_test.test_update_checkout": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "protocol_test.test_shopping_service_advertisement": {
+    "outcome": "PASS"
+   },
+   "protocol_test.test_version_negotiation": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "totals_test.test_additive_entries_non_negative": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "totals_test.test_discount_entry_is_negative": {
+    "outcome": "SKIP",
+    "why": "capability: dev.ucp.shopping.discount"
+   },
+   "totals_test.test_entries_have_type_and_amount": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "totals_test.test_single_subtotal_entry": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "totals_test.test_single_total_entry": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "totals_test.test_sub_lines_sum_equals_parent_amount": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "totals_test.test_unknown_total_types_include_display_text": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   }
+  },
+  "validation": {
+   "validation_test.test_complete_without_fulfillment": {
+    "outcome": "SKIP",
+    "why": "capability: dev.ucp.shopping.fulfillment"
+   },
+   "validation_test.test_disclosure_item_emits_disclosure_warning": {
+    "outcome": "SKIP",
+    "why": "no trigger declared: disclosure_item_sku"
+   },
+   "validation_test.test_message_paths_are_rfc9535_jsonpath": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "validation_test.test_out_of_stock": {
+    "outcome": "FAIL",
+    "why": "4xx protocol error not about the item being out of stock: {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "validation_test.test_payment_failure": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "validation_test.test_policy_disclosure_code_matches_policy_type": {
+    "outcome": "SKIP",
+    "why": "no trigger declared: policy_disclosure_item_sku"
+   },
+   "validation_test.test_product_not_found": {
+    "outcome": "FAIL",
+    "why": "4xx protocol error not about the unknown item: {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "validation_test.test_quantity_revision_is_explained": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "validation_test.test_structured_error_messages": {
+    "outcome": "FAIL",
+    "why": "4xx protocol error not about the item being out of stock: {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   },
+   "validation_test.test_update_inventory_validation": {
+    "outcome": "FAIL",
+    "why": "Expected status [200, 201], got 400; body {\"code\": \"invalid_profile_url\", \"content\": \"profile is not an https URL string\", \"continue_url\": \"https://business.example.com/\"}"
+   }
+  }
+ }
+}
