@@ -47,8 +47,8 @@ One case followed end to end, from an outside reader to a project's `v1.0.0` sec
 - **What comes back.** A reader written from the text and frozen by sha256 before scoring; the result for each
   vector; the rules in the text that no vector tests; and proposed vectors for them. Where the text can be read two
   ways, that is reported as a question.
-- **What is not done.** No certification and no guarantee: a run says only what its own page says. The project's own
-  code is not run, and its security is not audited.
+- **What is not done.** No certification and no guarantee: a run says only what its own page says. The reader does
+  not use the project's own code, and the project's security is not audited.
 
 Not every request can be taken up.
 
