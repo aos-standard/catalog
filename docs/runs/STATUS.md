@@ -54,6 +54,27 @@ says "an independent implementer reproduced 11 of 11" and points to atp#8, witho
 [aikr#51](https://github.com/w3c-cg/aikr/issues/51), zambodotdev graded that claim "verified" after checking the record and
 its pin, not by a re-run. It is a Community Group draft, not a W3C standard, and not an endorsement.
 
+**Year end (added 2026-12-20, measured 2026-12-20T05:48:17Z; the year in one page is [`YEAR_2026.md`](YEAR_2026.md)):**
+
+Changes since the notes above:
+
+- **agent-did:** three more vectors for requests with two Agent-DID signatures were merged in
+  [#332](https://github.com/edisonduran/agent-did/pull/332) (`20efb627`, 2026-12-14), from our issue #331.
+- **a2c-smcp-protocol:** the vectors of PR #85 (`e811757`) are now in the default branch `main`. That row now reads **merged**.
+- **agent-governance-vocabulary#217:** closed as completed on 2026-12-19. Draft 1.2 met 31 of 31 expectations. Adopting
+  the form in the vocabulary would be a separate pull request.
+
+Proposed in official specifications and test suites, not merged:
+
+| Pull request | What it takes from a run | State | Why it is not merged |
+| --- | --- | --- | --- |
+| [x402#4066](https://github.com/x402-foundation/x402/pull/4066) (MajorTal) | five header cases | open, review required, head `f03b91cc` | No maintainer review yet. The author asked for one on 2026-12-15. GitHub Actions checks pass. |
+| [x402#4119](https://github.com/x402-foundation/x402/pull/4119) (wyf027) | four `required` arrays | open, review required, head `92bc7b1e` | No review yet. Assigned to a maintainer, last asked on 2026-12-15. GitHub Actions checks pass. |
+| [ACP#316](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/pull/316) (maximusrufus) | §7.4a requirement 5; 33 conformance cases | open, review required, head `a7bb2881` | The SEP (#303) has no sponsor yet, which its process asks for before formal review. A reader also [reported](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/pull/316#issuecomment-7879018746) on 2026-12-20 that §4.4 compares each receipt's `reference` with `checkout_hash`, while AP2 compares it with the hash of that receipt's own mandate. Our readers followed §4.4 and did not notice this. |
+| [MCP conformance#618](https://github.com/modelcontextprotocol/conformance/pull/618) (cig13zs) | the check proposed in our #612 | open, changes requested, head `fea27ea3` | The author answered the review on 2026-12-14. The second review is pending. |
+| [x402#4298](https://github.com/x402-foundation/x402/pull/4298) (johnInarti) | seven negative vectors | open, review required, head `d9027a5a` | Stacked on #3783, which is open. The CI workflows have not run. |
+| [x402#4266](https://github.com/x402-foundation/x402/pull/4266) (MajorTal) | follow-up to the `lnbtc` run | draft, head `51617802` | The author keeps it as a draft until #3727 lands. |
+
 "Reply after our last post" counts any human comment after our last comment, or after our opening post when the
 thread is ours. It does not say the reply was addressed to us. Each row's record has the details.
 

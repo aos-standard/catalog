@@ -8,6 +8,8 @@ every input. Corrections are added beside a run, never over it. How it is done: 
 
 Where each run stands in the other project's thread (open, merged, replied), measured on a stated date: [`docs/runs/STATUS.md`](docs/runs/STATUS.md).
 
+The year 2026 in one page: [`docs/runs/YEAR_2026.md`](docs/runs/YEAR_2026.md).
+
 One case followed end to end, from an outside reader to a project's `v1.0.0` security sign-off: [`docs/runs/CASE_AGENT_DID.md`](docs/runs/CASE_AGENT_DID.md).
 
 | run | target | result |
@@ -34,6 +36,21 @@ One case followed end to end, from an outside reader to a project's `v1.0.0` sec
 - [`anchor-pointer-draft0`](docs/runs/anchor-pointer-draft0/) and [`draft1`](docs/runs/anchor-pointer-draft1/): one form
   for "this record was anchored here", run by other projects on their own anchors (aeoess/agent-governance-vocabulary#217).
 - [`jcs-number-vectors`](docs/runs/jcs-number-vectors/): 1001 RFC 8785 number vectors.
+
+## What can be checked here
+
+- **What can be a target.** A public specification with public test data: vectors, fixtures or a conformance
+  scenario. A specification without test data can be read for gaps, but not scored.
+- **What to send.** [Open an issue](https://github.com/aos-standard/catalog/issues/new) with the commit to pin, the
+  path to the test data, and the sections it covers. If the expected values are in separate files, say which, so that
+  they stay unopened until the reader is frozen.
+- **What comes back.** A reader written from the text and frozen by sha256 before scoring; the result for each
+  vector; the rules in the text that no vector tests; and proposed vectors for them. Where the text can be read two
+  ways, that is reported as a question.
+- **What is not done.** No certification and no guarantee: a run says only what its own page says. The project's own
+  code is not run, and its security is not audited.
+
+Not every request can be taken up.
 
 ## Where other projects took these in
 
