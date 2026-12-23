@@ -1,0 +1,201 @@
+{
+ "inputs": {
+  "a2a.json": "main",
+  "a2a.proto": "main"
+ },
+ "rows": [
+  {
+   "case": "valid Task",
+   "definition": "Task",
+   "instance": {
+    "id": "t1",
+    "contextId": "c1",
+    "status": {
+     "state": "TASK_STATE_WORKING"
+    }
+   },
+   "expects": "pass",
+   "today": "pass",
+   "A": "pass",
+   "B": "pass",
+   "C": "pass"
+  },
+  {
+   "case": "valid Message",
+   "definition": "Message",
+   "instance": {
+    "messageId": "m1",
+    "role": "ROLE_AGENT",
+    "parts": [
+     {
+      "text": "hi"
+     }
+    ]
+   },
+   "expects": "pass",
+   "today": "pass",
+   "A": "pass",
+   "B": "pass",
+   "C": "pass"
+  },
+  {
+   "case": "valid result with a task",
+   "definition": "Send Message Response",
+   "instance": {
+    "task": {
+     "id": "t1",
+     "contextId": "c1",
+     "status": {
+      "state": "TASK_STATE_WORKING"
+     }
+    }
+   },
+   "expects": "pass",
+   "today": "pass",
+   "A": "pass",
+   "B": "pass",
+   "C": "pass"
+  },
+  {
+   "case": "Part with text and data",
+   "definition": "Part",
+   "instance": {
+    "text": "a",
+    "data": {
+     "k": 1
+    }
+   },
+   "expects": "fail",
+   "today": "pass",
+   "A": "fail",
+   "B": "fail",
+   "C": "fail"
+  },
+  {
+   "case": "result with task and message",
+   "definition": "Send Message Response",
+   "instance": {
+    "task": {
+     "id": "t1",
+     "contextId": "c1",
+     "status": {
+      "state": "TASK_STATE_WORKING"
+     }
+    },
+    "message": {
+     "messageId": "m1",
+     "role": "ROLE_AGENT",
+     "parts": [
+      {
+       "text": "hi"
+      }
+     ]
+    }
+   },
+   "expects": "fail",
+   "today": "pass",
+   "A": "fail",
+   "B": "fail",
+   "C": "fail"
+  },
+  {
+   "case": "Task without id",
+   "definition": "Task",
+   "instance": {
+    "contextId": "c1",
+    "status": {
+     "state": "TASK_STATE_WORKING"
+    }
+   },
+   "expects": "fail",
+   "today": "pass",
+   "A": "pass",
+   "B": "fail",
+   "C": "fail"
+  },
+  {
+   "case": "Task without status",
+   "definition": "Task",
+   "instance": {
+    "id": "t1",
+    "contextId": "c1"
+   },
+   "expects": "fail",
+   "today": "pass",
+   "A": "pass",
+   "B": "fail",
+   "C": "fail"
+  },
+  {
+   "case": "Message with parts []",
+   "definition": "Message",
+   "instance": {
+    "messageId": "m1",
+    "role": "ROLE_AGENT",
+    "parts": []
+   },
+   "expects": "fail",
+   "today": "pass",
+   "A": "pass",
+   "B": "fail",
+   "C": "fail"
+  },
+  {
+   "case": "empty result {}",
+   "definition": "Send Message Response",
+   "instance": {},
+   "expects": "fail",
+   "today": "pass",
+   "A": "pass",
+   "B": "pass",
+   "C": "fail"
+  },
+  {
+   "case": "Part with no content",
+   "definition": "Part",
+   "instance": {
+    "mediaType": "text/plain"
+   },
+   "expects": "fail",
+   "today": "pass",
+   "A": "pass",
+   "B": "pass",
+   "C": "fail"
+  },
+  {
+   "case": "Part {\"data\": null}",
+   "definition": "Part",
+   "instance": {
+    "data": null
+   },
+   "expects": "pass",
+   "today": "pass",
+   "A": "pass",
+   "B": "pass",
+   "C": "pass"
+  },
+  {
+   "case": "Task in a result, parts [] in its status message",
+   "definition": "Send Message Response",
+   "instance": {
+    "task": {
+     "id": "t1",
+     "contextId": "c1",
+     "status": {
+      "state": "TASK_STATE_WORKING",
+      "message": {
+       "messageId": "m1",
+       "role": "ROLE_AGENT",
+       "parts": []
+      }
+     }
+    }
+   },
+   "expects": "fail",
+   "today": "pass",
+   "A": "pass",
+   "B": "fail",
+   "C": "fail"
+  }
+ ]
+}
