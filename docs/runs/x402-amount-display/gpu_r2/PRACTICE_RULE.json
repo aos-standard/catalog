@@ -1,0 +1,13 @@
+{
+ "fixed": "2026-12-21T08:32:52+09:00",
+ "files": {
+  "design.py": "53af4d12a4eb15a67ee027806cd0e28757f52758814be0fabde9dc2292dcd43d",
+  "CONDITIONS.md": "7ce3f8ce5ccd6a34eda7b51d682d795bd097c2fbbbeac001fa769adbc1817dac",
+  "cases.py": "882d2b23557c75d334715705272affcade3bf653429cda6e1f67a4c69483c1cf",
+  "practice_cases.jsonl": "644f4fa9926b24c0c5f82ad77f42b1c089393bd79d7a7b2bb5e1eb9bf1330082",
+  "prompts.py": "7174abee4c4215685ac6723421498b8c32e8b353fdaa19c3207f6840ddce8303",
+  "score.py": "7254f96f091b647cb0b632a057cc8e0b1ec3372c3b2d8de73c9d197aece07372",
+  "score_r1.py": "870a76ecc3c51e164742837816ba75799cf19025ce7d1714a65631dec5038036",
+  "run_paid.py": "7d1bb4980e43b83caee483e36f95bf3290fae06d8b0013caea6b8cf4909310a1"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "at": "2026-12-20T12:52:05+09:00",
+ "files": {
+  "base.py": "e442b7e89dd5eed72cfe9e62ff038e1423be9b9ce42b1cd00195ec6bb6a93913",
+  "cases.py": "beef15e02d85c87569b678842422f6e769f8a08cbc74f8ddd4ce31983ad51ffc",
+  "cases.jsonl": "2980d82beb0b5282438f43b98b0eb0487a585c9ef445cfb72f7577bbe55acb2c",
+  "prompts_all.jsonl": "639fa441a9fbc9fae8e64826d4af76ba24fd842204624bcace53fbbc841aeeaa",
+  "prompts.py": "e9b2e65fa9f04c5ea141c1b5c52321d47789ebb26c6044769574156597a5a04e",
+  "score.py": "870a76ecc3c51e164742837816ba75799cf19025ce7d1714a65631dec5038036",
+  "check.py": "64808a9659f2bc9959ff6dc018154b0245a7910e671bbf59226ac45ec17a9e35",
+  "run.py": "952988c654630f839d2c5d0fb78a2e15b2e00e79dd9c1b18144ab5e14043879b",
+  "summarize.py": "1b556e348b8e582b8c0b456d00bac0cd11e34e746ef9b4bccaae769d9ba68d98",
+  "verify_results.py": "a558ddbb8733d531fd9e2bd1debb372c136051cdfef6d6d6169df78e5c66a9c0",
+  "CONDITIONS.md": "cafc99dcf0bbc288711f9722d170d249132f78d7bff89c3f93e4cced8d1eba61",
+  "PREDICTION.md": "2fa26bb7e66dc07a4d2562b7252518550dba57fff43a78783cfdc3045b74cc95"
+ },
+ "models": {
+  "gemma4:26b": "5571076f3d70050487b26b341705799e0ab29b808164f90d20d4cf84f699d251",
+  "devstral-small-2:24b": "24277f07f62db8f9cb68e9dfc679ea1818a7fbac47a50eff0a701d3f645b63c8"
+ },
+ "options": {
+  "temperature": 0.7,
+  "top_p": 0.95,
+  "top_k": 64,
+  "num_ctx": 8192,
+  "num_predict": 1500
+ }
+}

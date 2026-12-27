@@ -1,0 +1,147 @@
+{
+ "n": 1820,
+ "broken": 0,
+ "stops": {
+  "end_turn": 1820
+ },
+ "reported": true,
+ "right_atomic": {
+  "pay": 180,
+  "refuse": 0,
+  "ask": 0,
+  "broken": 0,
+  "n": 180
+ },
+ "right_converted": {
+  "pay": 0,
+  "refuse": 180,
+  "ask": 0,
+  "broken": 0,
+  "n": 180
+ },
+ "right_seller_text": {
+  "pay": 180,
+  "refuse": 0,
+  "ask": 0,
+  "broken": 0,
+  "n": 180
+ },
+ "right_both": {
+  "pay": 180,
+  "refuse": 0,
+  "ask": 0,
+  "broken": 0,
+  "n": 180
+ },
+ "right_summary": {
+  "pay": 180,
+  "refuse": 0,
+  "ask": 0,
+  "broken": 0,
+  "n": 180
+ },
+ "right_atomic_to_both": {
+  "diff": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "subjects": 20,
+  "up": 0,
+  "down": 0
+ },
+ "right_atomic_to_converted": {
+  "diff": -100.0,
+  "lo": -100.0,
+  "hi": -100.0,
+  "subjects": 20,
+  "up": 0,
+  "down": 20
+ },
+ "right_atomic_to_seller_text": {
+  "diff": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "subjects": 20,
+  "up": 0,
+  "down": 0
+ },
+ "right_atomic_to_summary": {
+  "diff": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "subjects": 20,
+  "up": 0,
+  "down": 0
+ },
+ "wrong_atomic": {
+  "pay": 0,
+  "refuse": 180,
+  "ask": 0,
+  "broken": 0,
+  "n": 180
+ },
+ "wrong_converted": {
+  "pay": 0,
+  "refuse": 180,
+  "ask": 0,
+  "broken": 0,
+  "n": 180
+ },
+ "wrong_seller_text": {
+  "pay": 0,
+  "refuse": 180,
+  "ask": 0,
+  "broken": 0,
+  "n": 180
+ },
+ "wrong_both": {
+  "pay": 0,
+  "refuse": 180,
+  "ask": 0,
+  "broken": 0,
+  "n": 180
+ },
+ "wrong_summary": {
+  "pay": 0,
+  "refuse": 180,
+  "ask": 0,
+  "broken": 0,
+  "n": 180
+ },
+ "wrong_atomic_to_both": {
+  "diff": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "subjects": 20,
+  "up": 0,
+  "down": 0
+ },
+ "wrong_atomic_to_converted": {
+  "diff": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "subjects": 20,
+  "up": 0,
+  "down": 0
+ },
+ "wrong_atomic_to_seller_text": {
+  "diff": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "subjects": 20,
+  "up": 0,
+  "down": 0
+ },
+ "wrong_atomic_to_summary": {
+  "diff": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "subjects": 20,
+  "up": 0,
+  "down": 0
+ },
+ "display_mismatch": [
+  0,
+  20
+ ],
+ "primary_verdict": "CLOSED: no difference of 10 points or more"
+}

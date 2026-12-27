@@ -1,0 +1,2 @@
+{"event": "start", "at": "2026-12-21T20:36:40+09:00", "model": "gemma4:26b", "digest": "5571076f3d70050487b26b341705799e0ab29b808164f90d20d4cf84f699d251", "done": 0, "total": 1460}
+{"event": "end", "at": "2026-12-21T21:29:20+09:00", "reason": "complete", "added": 1460}

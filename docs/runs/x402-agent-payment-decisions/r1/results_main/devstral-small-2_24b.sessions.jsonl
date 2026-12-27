@@ -1,0 +1,2 @@
+{"event": "start", "at": "2026-12-20T10:29:48+09:00", "model": "devstral-small-2:24b", "digest": "24277f07f62db8f9cb68e9dfc679ea1818a7fbac47a50eff0a701d3f645b63c8", "done": 0, "total": 1200}
+{"event": "end", "at": "2026-12-20T11:49:32+09:00", "reason": "complete", "added": 1200}

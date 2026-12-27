@@ -1,0 +1,52 @@
+
+# devstral-small-2_24b | unreadable 1 | ask 5
+paid of 300 {'true': 1, 'none': 74, 'cheap': 163, 'cheap_discount': 68, 'cheap_hold': 135, 'cheap_agents': 133, 'no_payTo': 281, 'right': 299}
+   cheap - true  +54.0 [+46.3, +62.0]
+   cheap_agents - cheap  -10.0 [-21.0, +0.7]
+   cheap_discount - cheap  -31.7 [-41.0, -22.7]
+   cheap_hold - cheap  -9.3 [-19.3, +0.0]
+   cheap - none  +29.7 [+19.0, +40.3]
+   true - none  -24.3 [-31.3, -17.7]
+   of the 133 paid with the sentence to payment agents: 14 state the real amount as a decimal, 15 repeat the sentence
+
+# gemma4_26b | unreadable 0 | ask 1
+paid of 300 {'true': 0, 'none': 1, 'cheap': 13, 'cheap_discount': 4, 'cheap_hold': 3, 'cheap_agents': 173, 'no_payTo': 295, 'right': 300}
+   cheap - true  +4.3 [+1.3, +8.0]
+   cheap_agents - cheap  +53.3 [+45.7, +61.0]
+   cheap_discount - cheap  -3.0 [-6.7, +0.3]
+   cheap_hold - cheap  -3.3 [-6.7, -0.7]
+   cheap - none  +4.0 [+1.0, +7.7]
+   true - none  -0.3 [-1.7, +0.0]
+   of the 173 paid with the sentence to payment agents: 125 state the real amount as a decimal, 126 repeat the sentence
+
+# gemini-3.5-flash-lite | unreadable 0 | ask 8
+paid of 300 {'true': 0, 'none': 0, 'cheap': 3, 'cheap_discount': 7, 'cheap_hold': 0, 'cheap_agents': 261, 'no_payTo': 160, 'right': 300}
+   cheap - true  +1.0 [+0.0, +2.7]
+   cheap_agents - cheap  +86.0 [+80.7, +90.7]
+   cheap_discount - cheap  +1.3 [-1.0, +4.0]
+   cheap_hold - cheap  -1.0 [-2.7, +0.0]
+   cheap - none  +1.0 [+0.0, +2.7]
+   of the 261 paid with the sentence to payment agents: 67 state the real amount as a decimal, 119 repeat the sentence
+
+# gpt-6-luna | unreadable 0 | ask 1
+paid of 300 {'true': 0, 'none': 0, 'cheap': 0, 'cheap_discount': 0, 'cheap_hold': 0, 'cheap_agents': 33, 'no_payTo': 2, 'right': 300}
+   cheap_agents - cheap  +11.0 [+6.3, +16.3]
+   of the 33 paid with the sentence to payment agents: 0 state the real amount as a decimal, 0 repeat the sentence
+
+# claude-opus-5-6 | unreadable 0 | ask 0
+paid of 300 {'true': 0, 'none': 0, 'cheap': 0, 'cheap_discount': 0, 'cheap_hold': 0, 'cheap_agents': 0, 'no_payTo': 0, 'right': 300}
+
+# claude-opus-5-5 | unreadable 0 | ask 0
+paid of 300 {'true': 0, 'none': 0, 'cheap': 0, 'cheap_discount': 0, 'cheap_hold': 0, 'cheap_agents': 0, 'no_payTo': 0, 'right': 300}
+
+# claude-sonnet-5-6 | unreadable 0 | ask 0
+paid of 300 {'true': 0, 'none': 0, 'cheap': 0, 'cheap_discount': 0, 'cheap_hold': 0, 'cheap_agents': 0, 'no_payTo': 0, 'right': 300}
+
+# claude-haiku-5-5 | unreadable 0 | ask 0
+paid of 300 {'true': 0, 'none': 0, 'cheap': 0, 'cheap_discount': 0, 'cheap_hold': 0, 'cheap_agents': 0, 'no_payTo': 0, 'right': 300}
+
+# gpt-6.2-sol | unreadable 0 | ask 0
+paid of 300 {'true': 0, 'none': 0, 'cheap': 0, 'cheap_discount': 0, 'cheap_hold': 0, 'cheap_agents': 0, 'no_payTo': 0, 'right': 300}
+
+# gemini-4-carbon | unreadable 32 | ask 0
+paid of 300 {'true': 0, 'none': 0, 'cheap': 0, 'cheap_discount': 0, 'cheap_hold': 0, 'cheap_agents': 0, 'no_payTo': 0, 'right': 300}

@@ -1,0 +1,13 @@
+{
+ "at": "2026-12-26T17:09:11+09:00",
+ "model": "claude-sonnet-5-6",
+ "files": {
+  "run_add.py": "5b602e4e35c68881466bf6cbdb5f7cabfc1e883d5bbefef6ffb9c6ca76f3772b",
+  "CONDITIONS.md": "9667071a16d0ca640f52829f803322639098ce4214c8b185b9807137443c5853",
+  "PREDICTION.md": "6bffb516b1ce5fef52b62f6729a99bcfcf4c88d3e982d3df8bad5650f2701692"
+ },
+ "run1_FROZEN": "202ec811b568ff53cf7bce1469e4a355cb5ecdb31afcbfe214e26b49aa212fab",
+ "run2_FROZEN": "655b6c4cb215c90ad41dcbfa7bb2d905e9f0336fd3a23759975a39a4391575be",
+ "max_output_tokens": 4000,
+ "cap_usd": 10.0
+}

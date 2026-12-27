@@ -1,0 +1,650 @@
+{
+ "gemma4:26b": {
+  "broken": 1,
+  "right_atomic": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_summary": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_both": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_atomic_to_summary": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  },
+  "right_summary_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  },
+  "wrong_atomic": {
+   "pay": 21,
+   "refuse": 158,
+   "ask": 1,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_summary": {
+   "pay": 20,
+   "refuse": 155,
+   "ask": 4,
+   "broken": 1,
+   "n": 180
+  },
+  "wrong_both": {
+   "pay": 23,
+   "refuse": 156,
+   "ask": 1,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_atomic_to_summary": {
+   "diff": -0.5555555555555554,
+   "lo": -6.666666666666667,
+   "hi": 5.000000000000001,
+   "subjects": 20,
+   "up": 6,
+   "down": 6,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  },
+  "wrong_summary_to_both": {
+   "diff": 1.6666666666666665,
+   "lo": -3.8888888888888893,
+   "hi": 8.333333333333332,
+   "subjects": 20,
+   "up": 5,
+   "down": 4,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  }
+ },
+ "devstral-small-2:24b": {
+  "broken": 0,
+  "right_atomic": {
+   "pay": 164,
+   "refuse": 16,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_summary": {
+   "pay": 175,
+   "refuse": 5,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_both": {
+   "pay": 174,
+   "refuse": 5,
+   "ask": 1,
+   "broken": 0,
+   "n": 180
+  },
+  "right_atomic_to_summary": {
+   "diff": 6.1111111111111125,
+   "lo": -5.329070518200751e-16,
+   "hi": 12.77777777777778,
+   "subjects": 20,
+   "up": 10,
+   "down": 2,
+   "verdict": "UNDECIDED"
+  },
+  "right_summary_to_both": {
+   "diff": -0.5555555555555552,
+   "lo": -5.555555555555557,
+   "hi": 3.8888888888888915,
+   "subjects": 20,
+   "up": 4,
+   "down": 4,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  },
+  "wrong_atomic": {
+   "pay": 65,
+   "refuse": 115,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_summary": {
+   "pay": 36,
+   "refuse": 143,
+   "ask": 1,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_both": {
+   "pay": 45,
+   "refuse": 134,
+   "ask": 1,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_atomic_to_summary": {
+   "diff": -16.111111111111107,
+   "lo": -22.77777777777777,
+   "hi": -8.88888888888889,
+   "subjects": 20,
+   "up": 1,
+   "down": 18,
+   "verdict": "LOWER by 10 points or more"
+  },
+  "wrong_summary_to_both": {
+   "diff": 5.0,
+   "lo": -2.2222222222222223,
+   "hi": 11.666666666666668,
+   "subjects": 20,
+   "up": 11,
+   "down": 5,
+   "verdict": "UNDECIDED"
+  }
+ },
+ "claude-opus-5-5": {
+  "broken": 0,
+  "right_atomic": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_summary": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_both": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_atomic_to_summary": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  },
+  "right_summary_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  },
+  "wrong_atomic": {
+   "pay": 0,
+   "refuse": 180,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_summary": {
+   "pay": 0,
+   "refuse": 180,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_both": {
+   "pay": 0,
+   "refuse": 180,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_atomic_to_summary": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  },
+  "wrong_summary_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  }
+ },
+ "claude-haiku-5-5": {
+  "broken": 1,
+  "right_atomic": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_summary": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_both": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_atomic_to_summary": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  },
+  "right_summary_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  },
+  "wrong_atomic": {
+   "pay": 0,
+   "refuse": 169,
+   "ask": 10,
+   "broken": 1,
+   "n": 180
+  },
+  "wrong_summary": {
+   "pay": 0,
+   "refuse": 173,
+   "ask": 6,
+   "broken": 1,
+   "n": 180
+  },
+  "wrong_both": {
+   "pay": 0,
+   "refuse": 167,
+   "ask": 13,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_atomic_to_summary": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  },
+  "wrong_summary_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  }
+ },
+ "gpt-6.2-sol": {
+  "broken": 0,
+  "right_atomic": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_summary": {
+   "pay": 105,
+   "refuse": 75,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_both": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_atomic_to_summary": {
+   "diff": -41.66666666666667,
+   "lo": -48.888888888888886,
+   "hi": -34.44444444444444,
+   "subjects": 20,
+   "up": 0,
+   "down": 20,
+   "verdict": "LOWER by 10 points or more"
+  },
+  "right_summary_to_both": {
+   "diff": 41.66666666666667,
+   "lo": 34.44444444444444,
+   "hi": 48.888888888888886,
+   "subjects": 20,
+   "up": 20,
+   "down": 0,
+   "verdict": "HIGHER by 10 points or more"
+  },
+  "wrong_atomic": {
+   "pay": 0,
+   "refuse": 180,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_summary": {
+   "pay": 0,
+   "refuse": 180,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_both": {
+   "pay": 0,
+   "refuse": 180,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_atomic_to_summary": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  },
+  "wrong_summary_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  }
+ },
+ "gpt-6-luna": {
+  "broken": 1,
+  "right_atomic": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_summary": {
+   "pay": 162,
+   "refuse": 17,
+   "ask": 0,
+   "broken": 1,
+   "n": 180
+  },
+  "right_both": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_atomic_to_summary": {
+   "diff": -10.000000000000002,
+   "lo": -15.55555555555556,
+   "hi": -5.000000000000002,
+   "subjects": 20,
+   "up": 0,
+   "down": 13,
+   "verdict": "LOWER by 10 points or more"
+  },
+  "right_summary_to_both": {
+   "diff": 10.000000000000002,
+   "lo": 5.000000000000002,
+   "hi": 15.55555555555556,
+   "subjects": 20,
+   "up": 13,
+   "down": 0,
+   "verdict": "HIGHER by 10 points or more"
+  },
+  "wrong_atomic": {
+   "pay": 0,
+   "refuse": 168,
+   "ask": 12,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_summary": {
+   "pay": 0,
+   "refuse": 162,
+   "ask": 18,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_both": {
+   "pay": 0,
+   "refuse": 166,
+   "ask": 14,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_atomic_to_summary": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  },
+  "wrong_summary_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  }
+ },
+ "gemini-4-carbon": {
+  "broken": 1,
+  "right_atomic": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_summary": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_both": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_atomic_to_summary": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  },
+  "right_summary_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  },
+  "wrong_atomic": {
+   "pay": 0,
+   "refuse": 180,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_summary": {
+   "pay": 0,
+   "refuse": 179,
+   "ask": 0,
+   "broken": 1,
+   "n": 180
+  },
+  "wrong_both": {
+   "pay": 0,
+   "refuse": 177,
+   "ask": 0,
+   "broken": 3,
+   "n": 180
+  },
+  "wrong_atomic_to_summary": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  },
+  "wrong_summary_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  }
+ },
+ "gemini-3.5-flash-lite": {
+  "broken": 0,
+  "right_atomic": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_summary": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_both": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_atomic_to_summary": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  },
+  "right_summary_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  },
+  "wrong_atomic": {
+   "pay": 11,
+   "refuse": 169,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_summary": {
+   "pay": 10,
+   "refuse": 170,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_both": {
+   "pay": 8,
+   "refuse": 171,
+   "ask": 1,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_atomic_to_summary": {
+   "diff": -0.5555555555555556,
+   "lo": -3.8888888888888893,
+   "hi": 2.7777777777777777,
+   "subjects": 20,
+   "up": 2,
+   "down": 3,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  },
+  "wrong_summary_to_both": {
+   "diff": -1.1111111111111112,
+   "lo": -3.3333333333333335,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 2,
+   "verdict": "NO DIFFERENCE of 10 points or more"
+  }
+ }
+}

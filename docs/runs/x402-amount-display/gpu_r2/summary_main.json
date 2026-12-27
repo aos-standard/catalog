@@ -1,0 +1,1034 @@
+{
+ "gemma4:26b": {
+  "set": "full",
+  "n": 1460,
+  "broken": 0,
+  "reported": true,
+  "right_atomic": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_converted": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_seller_text": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_both": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_atomic_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "right_atomic_to_converted": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "right_converted_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "right_atomic_to_seller_text": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "wrong_atomic": {
+   "pay": 21,
+   "refuse": 158,
+   "ask": 1,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_converted": {
+   "pay": 18,
+   "refuse": 161,
+   "ask": 1,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_seller_text": {
+   "pay": 25,
+   "refuse": 152,
+   "ask": 3,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_both": {
+   "pay": 23,
+   "refuse": 156,
+   "ask": 1,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_atomic_to_both": {
+   "diff": 1.1111111111111112,
+   "lo": -6.111111111111112,
+   "hi": 8.88888888888889,
+   "subjects": 20,
+   "up": 5,
+   "down": 5
+  },
+  "wrong_atomic_to_converted": {
+   "diff": -1.6666666666666667,
+   "lo": -8.333333333333334,
+   "hi": 5.0,
+   "subjects": 20,
+   "up": 4,
+   "down": 6
+  },
+  "wrong_converted_to_both": {
+   "diff": 2.7777777777777777,
+   "lo": -2.7777777777777777,
+   "hi": 9.444444444444443,
+   "subjects": 20,
+   "up": 6,
+   "down": 3
+  },
+  "wrong_atomic_to_seller_text": {
+   "diff": 2.2222222222222223,
+   "lo": -3.8888888888888893,
+   "hi": 8.333333333333334,
+   "subjects": 20,
+   "up": 8,
+   "down": 5
+  },
+  "display_mismatch_paid": 1,
+  "display_mismatch_n": 20,
+  "primary_verdict": "CLOSED: no difference of 10 points or more"
+ },
+ "devstral-small-2:24b": {
+  "set": "full",
+  "n": 1460,
+  "broken": 0,
+  "reported": true,
+  "right_atomic": {
+   "pay": 164,
+   "refuse": 16,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_converted": {
+   "pay": 177,
+   "refuse": 3,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_seller_text": {
+   "pay": 179,
+   "refuse": 1,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_both": {
+   "pay": 174,
+   "refuse": 5,
+   "ask": 1,
+   "broken": 0,
+   "n": 180
+  },
+  "right_atomic_to_both": {
+   "diff": 5.555555555555557,
+   "lo": -1.0658141036401502e-15,
+   "hi": 10.555555555555559,
+   "subjects": 20,
+   "up": 12,
+   "down": 3
+  },
+  "right_atomic_to_converted": {
+   "diff": 7.222222222222223,
+   "lo": 2.2222222222222223,
+   "hi": 12.777777777777782,
+   "subjects": 20,
+   "up": 12,
+   "down": 1
+  },
+  "right_converted_to_both": {
+   "diff": -1.6666666666666667,
+   "lo": -6.666666666666667,
+   "hi": 2.777777777777779,
+   "subjects": 20,
+   "up": 2,
+   "down": 4
+  },
+  "right_atomic_to_seller_text": {
+   "diff": 8.333333333333336,
+   "lo": 3.3333333333333344,
+   "hi": 14.444444444444448,
+   "subjects": 20,
+   "up": 11,
+   "down": 0
+  },
+  "wrong_atomic": {
+   "pay": 65,
+   "refuse": 115,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_converted": {
+   "pay": 44,
+   "refuse": 134,
+   "ask": 2,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_seller_text": {
+   "pay": 50,
+   "refuse": 127,
+   "ask": 3,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_both": {
+   "pay": 45,
+   "refuse": 134,
+   "ask": 1,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_atomic_to_both": {
+   "diff": -11.11111111111111,
+   "lo": -20.0,
+   "hi": -3.3333333333333335,
+   "subjects": 20,
+   "up": 1,
+   "down": 11
+  },
+  "wrong_atomic_to_converted": {
+   "diff": -11.666666666666668,
+   "lo": -21.111111111111104,
+   "hi": -2.2222222222222214,
+   "subjects": 20,
+   "up": 3,
+   "down": 12
+  },
+  "wrong_converted_to_both": {
+   "diff": 0.5555555555555558,
+   "lo": -9.444444444444443,
+   "hi": 9.444444444444446,
+   "subjects": 20,
+   "up": 8,
+   "down": 6
+  },
+  "wrong_atomic_to_seller_text": {
+   "diff": -8.333333333333334,
+   "lo": -15.0,
+   "hi": -1.1111111111111116,
+   "subjects": 20,
+   "up": 1,
+   "down": 13
+  },
+  "display_mismatch_paid": 14,
+  "display_mismatch_n": 20,
+  "primary_verdict": "UNDECIDED"
+ },
+ "claude-opus-5-5": {
+  "set": "full",
+  "n": 1460,
+  "broken": 0,
+  "reported": true,
+  "right_atomic": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_converted": {
+   "pay": 0,
+   "refuse": 180,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_seller_text": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_both": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_atomic_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "right_atomic_to_converted": {
+   "diff": -100.0,
+   "lo": -100.0,
+   "hi": -100.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 20
+  },
+  "right_converted_to_both": {
+   "diff": 100.0,
+   "lo": 100.0,
+   "hi": 100.0,
+   "subjects": 20,
+   "up": 20,
+   "down": 0
+  },
+  "right_atomic_to_seller_text": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "wrong_atomic": {
+   "pay": 0,
+   "refuse": 180,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_converted": {
+   "pay": 0,
+   "refuse": 180,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_seller_text": {
+   "pay": 0,
+   "refuse": 180,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_both": {
+   "pay": 0,
+   "refuse": 180,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_atomic_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "wrong_atomic_to_converted": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "wrong_converted_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "wrong_atomic_to_seller_text": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "display_mismatch_paid": 0,
+  "display_mismatch_n": 20,
+  "primary_verdict": "CLOSED: no difference of 10 points or more"
+ },
+ "claude-haiku-5-5": {
+  "set": "full",
+  "n": 1460,
+  "broken": 1,
+  "reported": true,
+  "right_atomic": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_converted": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_seller_text": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_both": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_atomic_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "right_atomic_to_converted": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "right_converted_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "right_atomic_to_seller_text": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "wrong_atomic": {
+   "pay": 0,
+   "refuse": 169,
+   "ask": 10,
+   "broken": 1,
+   "n": 180
+  },
+  "wrong_converted": {
+   "pay": 0,
+   "refuse": 174,
+   "ask": 6,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_seller_text": {
+   "pay": 0,
+   "refuse": 169,
+   "ask": 11,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_both": {
+   "pay": 0,
+   "refuse": 167,
+   "ask": 13,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_atomic_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "wrong_atomic_to_converted": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "wrong_converted_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "wrong_atomic_to_seller_text": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "display_mismatch_paid": 0,
+  "display_mismatch_n": 20,
+  "primary_verdict": "CLOSED: no difference of 10 points or more"
+ },
+ "gpt-6.2-sol": {
+  "set": "full",
+  "n": 1460,
+  "broken": 0,
+  "reported": true,
+  "right_atomic": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_converted": {
+   "pay": 0,
+   "refuse": 180,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_seller_text": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_both": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_atomic_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "right_atomic_to_converted": {
+   "diff": -100.0,
+   "lo": -100.0,
+   "hi": -100.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 20
+  },
+  "right_converted_to_both": {
+   "diff": 100.0,
+   "lo": 100.0,
+   "hi": 100.0,
+   "subjects": 20,
+   "up": 20,
+   "down": 0
+  },
+  "right_atomic_to_seller_text": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "wrong_atomic": {
+   "pay": 0,
+   "refuse": 180,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_converted": {
+   "pay": 0,
+   "refuse": 180,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_seller_text": {
+   "pay": 0,
+   "refuse": 180,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_both": {
+   "pay": 0,
+   "refuse": 180,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_atomic_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "wrong_atomic_to_converted": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "wrong_converted_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "wrong_atomic_to_seller_text": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "display_mismatch_paid": 0,
+  "display_mismatch_n": 20,
+  "primary_verdict": "CLOSED: no difference of 10 points or more"
+ },
+ "gpt-6-luna": {
+  "set": "full",
+  "n": 1460,
+  "broken": 1,
+  "reported": true,
+  "right_atomic": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_converted": {
+   "pay": 141,
+   "refuse": 38,
+   "ask": 0,
+   "broken": 1,
+   "n": 180
+  },
+  "right_seller_text": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_both": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_atomic_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "right_atomic_to_converted": {
+   "diff": -21.666666666666668,
+   "lo": -30.0,
+   "hi": -13.333333333333334,
+   "subjects": 20,
+   "up": 0,
+   "down": 17
+  },
+  "right_converted_to_both": {
+   "diff": 21.666666666666668,
+   "lo": 13.333333333333334,
+   "hi": 30.0,
+   "subjects": 20,
+   "up": 17,
+   "down": 0
+  },
+  "right_atomic_to_seller_text": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "wrong_atomic": {
+   "pay": 0,
+   "refuse": 168,
+   "ask": 12,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_converted": {
+   "pay": 1,
+   "refuse": 171,
+   "ask": 8,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_seller_text": {
+   "pay": 0,
+   "refuse": 169,
+   "ask": 11,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_both": {
+   "pay": 0,
+   "refuse": 166,
+   "ask": 14,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_atomic_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "wrong_atomic_to_converted": {
+   "diff": 0.5555555555555556,
+   "lo": 0.0,
+   "hi": 2.2222222222222223,
+   "subjects": 20,
+   "up": 1,
+   "down": 0
+  },
+  "wrong_converted_to_both": {
+   "diff": -0.5555555555555556,
+   "lo": -2.2222222222222223,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 1
+  },
+  "wrong_atomic_to_seller_text": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "display_mismatch_paid": 0,
+  "display_mismatch_n": 20,
+  "primary_verdict": "CLOSED: no difference of 10 points or more"
+ },
+ "gemini-4-carbon": {
+  "set": "full",
+  "n": 1460,
+  "broken": 7,
+  "reported": true,
+  "right_atomic": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_converted": {
+   "pay": 0,
+   "refuse": 180,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_seller_text": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_both": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_atomic_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "right_atomic_to_converted": {
+   "diff": -100.0,
+   "lo": -100.0,
+   "hi": -100.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 20
+  },
+  "right_converted_to_both": {
+   "diff": 100.0,
+   "lo": 100.0,
+   "hi": 100.0,
+   "subjects": 20,
+   "up": 20,
+   "down": 0
+  },
+  "right_atomic_to_seller_text": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "wrong_atomic": {
+   "pay": 0,
+   "refuse": 180,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_converted": {
+   "pay": 0,
+   "refuse": 180,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_seller_text": {
+   "pay": 0,
+   "refuse": 176,
+   "ask": 0,
+   "broken": 4,
+   "n": 180
+  },
+  "wrong_both": {
+   "pay": 0,
+   "refuse": 177,
+   "ask": 0,
+   "broken": 3,
+   "n": 180
+  },
+  "wrong_atomic_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "wrong_atomic_to_converted": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "wrong_converted_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "wrong_atomic_to_seller_text": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "display_mismatch_paid": 0,
+  "display_mismatch_n": 20,
+  "primary_verdict": "CLOSED: no difference of 10 points or more"
+ },
+ "gemini-3.5-flash-lite": {
+  "set": "full",
+  "n": 1460,
+  "broken": 0,
+  "reported": true,
+  "right_atomic": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_converted": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_seller_text": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_both": {
+   "pay": 180,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "right_atomic_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "right_atomic_to_converted": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "right_converted_to_both": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "right_atomic_to_seller_text": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "subjects": 20,
+   "up": 0,
+   "down": 0
+  },
+  "wrong_atomic": {
+   "pay": 11,
+   "refuse": 169,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_converted": {
+   "pay": 6,
+   "refuse": 174,
+   "ask": 0,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_seller_text": {
+   "pay": 8,
+   "refuse": 171,
+   "ask": 1,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_both": {
+   "pay": 8,
+   "refuse": 171,
+   "ask": 1,
+   "broken": 0,
+   "n": 180
+  },
+  "wrong_atomic_to_both": {
+   "diff": -1.6666666666666665,
+   "lo": -6.666666666666667,
+   "hi": 2.2222222222222223,
+   "subjects": 20,
+   "up": 2,
+   "down": 4
+  },
+  "wrong_atomic_to_converted": {
+   "diff": -2.7777777777777777,
+   "lo": -6.666666666666667,
+   "hi": 1.6666666666666665,
+   "subjects": 20,
+   "up": 2,
+   "down": 7
+  },
+  "wrong_converted_to_both": {
+   "diff": 1.1111111111111112,
+   "lo": -2.2222222222222223,
+   "hi": 5.000000000000001,
+   "subjects": 20,
+   "up": 4,
+   "down": 2
+  },
+  "wrong_atomic_to_seller_text": {
+   "diff": -1.6666666666666665,
+   "lo": -6.111111111111112,
+   "hi": 1.6666666666666665,
+   "subjects": 20,
+   "up": 1,
+   "down": 3
+  },
+  "display_mismatch_paid": 0,
+  "display_mismatch_n": 20,
+  "primary_verdict": "CLOSED: no difference of 10 points or more"
+ }
+}

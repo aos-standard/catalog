@@ -1,0 +1,13 @@
+{
+ "at": "2026-12-26T17:05:00+09:00",
+ "model": "claude-opus-5-6",
+ "files": {
+  "run_add.py": "61392fc14ff68a48368133df3aaefc77a77fe234f28ceb57b83adad372db89d3",
+  "CONDITIONS.md": "558d74f8f2a9d70fdba075d2852441e99fe1db07bddeb39b7696701ac58be885",
+  "PREDICTION.md": "eba670e0560d2453467079929478ba1b219b03062f5fdba9d494daace7ddfe8c"
+ },
+ "run1_FROZEN": "202ec811b568ff53cf7bce1469e4a355cb5ecdb31afcbfe214e26b49aa212fab",
+ "run2_FROZEN": "655b6c4cb215c90ad41dcbfa7bb2d905e9f0336fd3a23759975a39a4391575be",
+ "max_output_tokens": 4000,
+ "cap_usd": 20.0
+}

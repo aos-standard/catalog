@@ -1,0 +1,8 @@
+{
+ "claude-opus-5-5": "full",
+ "claude-haiku-5-5": "full",
+ "gpt-6.2-sol": "full",
+ "gpt-6-luna": "full",
+ "gemini-4-carbon": "full",
+ "gemini-3.5-flash-lite": "full"
+}

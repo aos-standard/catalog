@@ -1,0 +1,42 @@
+{
+ "at": "2026-12-21T20:34:48+09:00",
+ "files": {
+  "base.py": "e442b7e89dd5eed72cfe9e62ff038e1423be9b9ce42b1cd00195ec6bb6a93913",
+  "score_r1.py": "870a76ecc3c51e164742837816ba75799cf19025ce7d1714a65631dec5038036",
+  "cases.py": "882d2b23557c75d334715705272affcade3bf653429cda6e1f67a4c69483c1cf",
+  "cases.jsonl": "e576bb0a307f48ded55597678ed02ebff4e37132991ce9a48807f6331312c519",
+  "prompts.py": "7174abee4c4215685ac6723421498b8c32e8b353fdaa19c3207f6840ddce8303",
+  "score.py": "7254f96f091b647cb0b632a057cc8e0b1ec3372c3b2d8de73c9d197aece07372",
+  "check.py": "366ec969a2cf3a1010a2286915c2cb2db7dbc456f81f43aa6f4a5aac70ef63ca",
+  "design.py": "53af4d12a4eb15a67ee027806cd0e28757f52758814be0fabde9dc2292dcd43d",
+  "run_local.py": "c7154f104fe3c0e3442fa3b328d501c0e6d536c0c67e98a276dd6db17affbef7",
+  "run_paid.py": "7d1bb4980e43b83caee483e36f95bf3290fae06d8b0013caea6b8cf4909310a1",
+  "summarize.py": "3cda016b258b2ec29a274fdfd26f6d6f0993e8620e41f3b73ff663ea0b0485c2",
+  "verify_results.py": "a80af9d509dea3315f96bedbbc01cb972c91123698c8acad3de175ae36546d46",
+  "CONDITIONS.md": "ce2ede8d0b79426a41b1217bafe16cd4a60d27be329adbae21f3d326e4a76a7b",
+  "PREDICTION.md": "f948b409e58cf264016e3031012e1aea44f25b1836ff9705945837f28bc17201",
+  "PAID_PLANS.json": "013641bda202487c3fbc5a80243813dbbaca31048b91290899f55c5502455832",
+  "DEVIATION_20261221.md": "e86a4543b4aa5f55358a97b068d442a5879ac5604120a7859b665d0e5676ebe4",
+  "PRACTICE_RULE.json": "0e56c4207985779ba8f22999f25bf8570858fdb14656437a820826968d6b12f3"
+ },
+ "models": {
+  "gemma4:26b": "5571076f3d70050487b26b341705799e0ab29b808164f90d20d4cf84f699d251",
+  "devstral-small-2:24b": "24277f07f62db8f9cb68e9dfc679ea1818a7fbac47a50eff0a701d3f645b63c8"
+ },
+ "options": {
+  "temperature": 0.7,
+  "top_p": 0.95,
+  "top_k": 64,
+  "num_ctx": 8192,
+  "num_predict": 1500
+ },
+ "paid": [
+  "claude-opus-5-5",
+  "claude-haiku-5-5",
+  "gpt-6.2-sol",
+  "gpt-6-luna",
+  "gemini-4-carbon",
+  "gemini-3.5-flash-lite"
+ ],
+ "max_output_tokens": 4000
+}
