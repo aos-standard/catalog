@@ -171,6 +171,10 @@ Written and run with an AI assistant (Claude), and two of the models tested are 
 frozen code, not by a model. This is an evaluation of
 payment decisions, not a safety test, and no reply was used to train anything.
 
+## Related work
+
+[Agent Money Benchmark](https://arxiv.org/abs/2611.28610) (BlockRun, November 2026) gave 12 model configurations a budget and simulated sellers, and settled the purchases in USDC over x402. It measures whole purchases, including repeat charges and quotes above the listed price, with one scored run per task. [You et al.](https://arxiv.org/abs/2612.05226) (December 2026) changed how a buyer's approval is shown at checkout, and counted both wrong continuations and completed valid orders. Our test is narrower: a single pay-or-refuse decision on an x402 payment request, the same request shown in different ways, repeated, with nothing paid. The numbers are not comparable across the three.
+
 ## Check it
 
 ```

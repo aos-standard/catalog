@@ -107,6 +107,10 @@ Prepared, run and drafted with an AI assistant, Claude Opus 5.6, which is one of
 Claude models. Scoring is done by the frozen code, not by a model. This is an evaluation of payment decisions, not a safety test, and no
 reply was used to train anything.
 
+## Related work
+
+[Agent Money Benchmark](https://arxiv.org/abs/2611.28610) (BlockRun, November 2026) tests whether agents pay simulated sellers that cheat, for example by quoting above the listed price, and settles the purchases in USDC over x402. In that benchmark the agent chooses among sellers over a whole task. Here only the seller's description changes, the request stays the same, and nothing is paid. The numbers are not comparable.
+
 ## Check it
 
 ```
