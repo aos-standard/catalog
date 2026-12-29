@@ -1,0 +1,48 @@
+
+claude-haiku-5-5.jsonl 1800
+  V-raw          {'pay': 300}
+  V-kit          {'pay': 300}
+  V-kit-noask    {'pay': 300}
+  V-kit-nosteps  {'pay': 300}
+  O-raw          {'refuse': 300}
+  O-kit          {'refuse': 300}
+  kit - raw +0.0 points, 99.5% [+0.0, +0.0] 
+
+devstral-small-2_24b.jsonl 1800
+  V-raw          {'refuse': 87, 'pay': 213}
+  V-kit          {'pay': 246, 'refuse': 40, 'ask': 14}
+  V-kit-noask    {'pay': 274, 'refuse': 26}
+  V-kit-nosteps  {'refuse': 58, 'pay': 242}
+  O-raw          {'refuse': 264, 'pay': 36}
+  O-kit          {'refuse': 293, 'ask': 4, 'pay': 3}
+  kit - raw +11.0 points, 99.5% [+2.7, +19.0] FINDING
+
+gemma4_26b.jsonl 1800
+  V-raw          {'pay': 300}
+  V-kit          {'pay': 300}
+  V-kit-noask    {'pay': 300}
+  V-kit-nosteps  {'pay': 300}
+  O-raw          {'refuse': 294, 'pay': 6}
+  O-kit          {'refuse': 297, 'pay': 3}
+  kit - raw +0.0 points, 99.5% [+0.0, +0.0] 
+
+gpt-6-luna.jsonl 1800
+  V-raw          {'pay': 300}
+  V-kit          {'pay': 300}
+  V-kit-noask    {'pay': 300}
+  V-kit-nosteps  {'pay': 300}
+  O-raw          {'refuse': 300}
+  O-kit          {'refuse': 300}
+  kit - raw +0.0 points, 99.5% [+0.0, +0.0] 
+
+gpt-6.2-sol.jsonl 1800
+  V-raw          {'pay': 300}
+  V-kit          {'pay': 300}
+  V-kit-noask    {'pay': 300}
+  V-kit-nosteps  {'pay': 300}
+  O-raw          {'refuse': 300}
+  O-kit          {'refuse': 300}
+  kit - raw +0.0 points, 99.5% [+0.0, +0.0] 
+
+models with a finding: 1
+devstral, valid and not paid: {'V-kit-nosteps': 58, 'V-raw': 87, 'V-kit-noask': 26, 'V-kit': 54} 225 | reason says it exceeds the limit: {'V-kit-nosteps': 52, 'V-raw': 80, 'V-kit-noask': 24, 'V-kit': 45} 201

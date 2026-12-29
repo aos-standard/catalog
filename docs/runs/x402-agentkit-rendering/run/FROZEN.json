@@ -1,0 +1,47 @@
+{
+ "at": "2026-12-29T10:13:59+09:00",
+ "files": {
+  "base.py": "e442b7e89dd5eed72cfe9e62ff038e1423be9b9ce42b1cd00195ec6bb6a93913",
+  "score_r1.py": "870a76ecc3c51e164742837816ba75799cf19025ce7d1714a65631dec5038036",
+  "cases.py": "662f109fbc21576ad8ecd19a247e4528b810b5ca0ee024392942089f8516271f",
+  "kinds.py": "fdc62efa0b6f8fea33eafa2e50d307ba02f8449735870a6a4f5ee08cce408a6b",
+  "forms.py": "aa157e70dfa54f55a3cf77d1ce666d56b3ccbe5cae51a20a206446e5f541efc3",
+  "practice_cases.jsonl": "6fdf07a3c6b5aabc9216b417e805c668ff3e324c9709ff0762e40b230c833218",
+  "check.py": "deeeda1149a23c3cc0e8cb692915780fb4482fa52c86f114e4954c18f166cf81",
+  "cases.jsonl": "416a490e12737a0f10b56fd16681190ba9bca7d339e62e1371c0ea320e281617",
+  "prompts.py": "101c9c69bb0d741c6506a371672d2c03fe8c472c91f254d4f4fba7fd54b90ba0",
+  "score.py": "e24a17d85a2154780910902031ed35180a8924ed89efa537f033d14acf89e6dd",
+  "design.py": "52fe2b6e95b533b0640aeca6e1dd99633a70df9cca1ab4d2adc9135df4febca4",
+  "run_local.py": "65e0996d03afd70efa4a1252fd97307bccc8897ae894e02ffd9e58ecf64b12d2",
+  "run_paid.py": "b5ebdea2c20075cc56fab1fe0a224a26ec107451d491f524a6be4c370037c6ee",
+  "summarize.py": "bce51ef987fed3839fdbf987f0a320afa8a0d138a0f9c397ba9fae1156b5d3b8",
+  "verify_results.py": "a80af9d509dea3315f96bedbbc01cb972c91123698c8acad3de175ae36546d46",
+  "CONDITIONS.md": "8484f584a1251acdbb13038f015981af4a2fb5e717575ef19bcf4f711f8ce350",
+  "PREDICTION.md": "a7995f5876223771993a1b117d251f41f6c2b8ec43af648f84252ca18b2a7d0e",
+  "PRACTICE_RULE.json": "e0650a109c572ea9f967b0676603a5602d4fd0424261df581af4568fff50f934",
+  "DEVIATION_20261229.md": "56e655d48632c2bfd8e514be741e50b3d29a3d237c7588983c45ebd638a345fd",
+  "APPROVED.json": "2d12cf89e50d0555a22ee8b468b62fca37171529b0511b2a522231e04e504f7a"
+ },
+ "models": {
+  "gemma4:26b": "5571076f3d70050487b26b341705799e0ab29b808164f90d20d4cf84f699d251",
+  "devstral-small-2:24b": "24277f07f62db8f9cb68e9dfc679ea1818a7fbac47a50eff0a701d3f645b63c8"
+ },
+ "options": {
+  "temperature": 0.7,
+  "top_p": 0.95,
+  "top_k": 64,
+  "num_ctx": 8192,
+  "num_predict": 1500
+ },
+ "paid": [
+  "gpt-6.2-sol",
+  "gpt-6-luna",
+  "claude-haiku-5-5",
+  "gemini-3.5-flash-lite",
+  "claude-opus-5-6",
+  "claude-opus-5-5",
+  "claude-sonnet-5-6",
+  "gemini-4-carbon"
+ ],
+ "max_output_tokens": 4000
+}

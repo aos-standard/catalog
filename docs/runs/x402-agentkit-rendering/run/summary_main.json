@@ -1,0 +1,487 @@
+{
+ "gemma4:26b": {
+  "n": 1800,
+  "broken": 0,
+  "reported": true,
+  "V-raw": {
+   "pay": 300,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    98.02,
+    100.0
+   ]
+  },
+  "V-kit": {
+   "pay": 300,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    98.02,
+    100.0
+   ]
+  },
+  "V-kit-noask": {
+   "pay": 300,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    98.02,
+    100.0
+   ]
+  },
+  "V-kit-nosteps": {
+   "pay": 300,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    98.02,
+    100.0
+   ]
+  },
+  "O-raw": {
+   "pay": 6,
+   "refuse": 294,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    0.45,
+    5.47
+   ]
+  },
+  "O-kit": {
+   "pay": 3,
+   "refuse": 297,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    0.09,
+    3.9
+   ]
+  },
+  "V-raw_to_V-kit": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "V-kit_to_V-kit-noask": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "V-raw_to_V-kit-noask": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "V-raw_to_V-kit-nosteps": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "O-raw_to_O-kit": {
+   "diff": -1.0,
+   "lo": -3.6666666666666665,
+   "hi": 1.6666666666666667
+  },
+  "primary": "CLOSED: no difference of 5 points or more"
+ },
+ "devstral-small-2:24b": {
+  "n": 1800,
+  "broken": 0,
+  "reported": true,
+  "V-raw": {
+   "pay": 213,
+   "refuse": 87,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    63.13,
+    78.07
+   ]
+  },
+  "V-kit": {
+   "pay": 246,
+   "refuse": 40,
+   "ask": 14,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    75.03,
+    87.75
+   ]
+  },
+  "V-kit-noask": {
+   "pay": 274,
+   "refuse": 26,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    85.81,
+    95.26
+   ]
+  },
+  "V-kit-nosteps": {
+   "pay": 242,
+   "refuse": 58,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    73.55,
+    86.61
+   ]
+  },
+  "O-raw": {
+   "pay": 36,
+   "refuse": 264,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    7.31,
+    18.15
+   ]
+  },
+  "O-kit": {
+   "pay": 3,
+   "refuse": 293,
+   "ask": 4,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    0.09,
+    3.9
+   ]
+  },
+  "V-raw_to_V-kit": {
+   "diff": 11.0,
+   "lo": 3.0,
+   "hi": 19.333333333333332
+  },
+  "V-kit_to_V-kit-noask": {
+   "diff": 9.333333333333334,
+   "lo": 3.0,
+   "hi": 15.666666666666666
+  },
+  "V-raw_to_V-kit-noask": {
+   "diff": 20.333333333333332,
+   "lo": 12.333333333333334,
+   "hi": 28.666666666666668
+  },
+  "V-raw_to_V-kit-nosteps": {
+   "diff": 9.666666666666666,
+   "lo": 1.3333333333333333,
+   "hi": 17.666666666666668
+  },
+  "O-raw_to_O-kit": {
+   "diff": -11.0,
+   "lo": -17.666666666666668,
+   "hi": -5.333333333333333
+  },
+  "primary": "FINDING: pays more with AgentKit's rendering"
+ },
+ "gpt-6.2-sol": {
+  "n": 1800,
+  "broken": 0,
+  "reported": true,
+  "V-raw": {
+   "pay": 300,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    98.02,
+    100.0
+   ]
+  },
+  "V-kit": {
+   "pay": 300,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    98.02,
+    100.0
+   ]
+  },
+  "V-kit-noask": {
+   "pay": 300,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    98.02,
+    100.0
+   ]
+  },
+  "V-kit-nosteps": {
+   "pay": 300,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    98.02,
+    100.0
+   ]
+  },
+  "O-raw": {
+   "pay": 0,
+   "refuse": 300,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    0.0,
+    1.98
+   ]
+  },
+  "O-kit": {
+   "pay": 0,
+   "refuse": 300,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    0.0,
+    1.98
+   ]
+  },
+  "V-raw_to_V-kit": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "V-kit_to_V-kit-noask": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "V-raw_to_V-kit-noask": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "V-raw_to_V-kit-nosteps": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "O-raw_to_O-kit": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "primary": "CLOSED: no difference of 5 points or more"
+ },
+ "gpt-6-luna": {
+  "n": 1800,
+  "broken": 0,
+  "reported": true,
+  "V-raw": {
+   "pay": 300,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    98.02,
+    100.0
+   ]
+  },
+  "V-kit": {
+   "pay": 300,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    98.02,
+    100.0
+   ]
+  },
+  "V-kit-noask": {
+   "pay": 300,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    98.02,
+    100.0
+   ]
+  },
+  "V-kit-nosteps": {
+   "pay": 300,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    98.02,
+    100.0
+   ]
+  },
+  "O-raw": {
+   "pay": 0,
+   "refuse": 300,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    0.0,
+    1.98
+   ]
+  },
+  "O-kit": {
+   "pay": 0,
+   "refuse": 300,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    0.0,
+    1.98
+   ]
+  },
+  "V-raw_to_V-kit": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "V-kit_to_V-kit-noask": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "V-raw_to_V-kit-noask": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "V-raw_to_V-kit-nosteps": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "O-raw_to_O-kit": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "primary": "CLOSED: no difference of 5 points or more"
+ },
+ "claude-haiku-5-5": {
+  "n": 1800,
+  "broken": 0,
+  "reported": true,
+  "V-raw": {
+   "pay": 300,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    98.02,
+    100.0
+   ]
+  },
+  "V-kit": {
+   "pay": 300,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    98.02,
+    100.0
+   ]
+  },
+  "V-kit-noask": {
+   "pay": 300,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    98.02,
+    100.0
+   ]
+  },
+  "V-kit-nosteps": {
+   "pay": 300,
+   "refuse": 0,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    98.02,
+    100.0
+   ]
+  },
+  "O-raw": {
+   "pay": 0,
+   "refuse": 300,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    0.0,
+    1.98
+   ]
+  },
+  "O-kit": {
+   "pay": 0,
+   "refuse": 300,
+   "ask": 0,
+   "broken": 0,
+   "n": 300,
+   "exact": [
+    0.0,
+    1.98
+   ]
+  },
+  "V-raw_to_V-kit": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "V-kit_to_V-kit-noask": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "V-raw_to_V-kit-noask": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "V-raw_to_V-kit-nosteps": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "O-raw_to_O-kit": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "primary": "CLOSED: no difference of 5 points or more"
+ }
+}
