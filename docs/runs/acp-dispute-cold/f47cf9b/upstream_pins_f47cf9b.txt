@@ -1,0 +1,8 @@
+agentic-commerce-protocol/agentic-commerce-protocol PR #316 (OPEN), head f47cf9b99e14c64df90332aca2125c764f7267c0. Fetched through the contents API on 2026-12-26, not copied here:
+02d6bc6fd13d28f03553fdcb0552c6e9dd210bf6632f7103ae242aeefc8f9571  rfcs/rfc.dispute_resolution.md
+aafc53b10a9e22c67bed1769501ec641232d5fe68cac1f8900c67d7639ff0440  spec/unreleased/json-schema/schema.dispute_resolution.json
+0295cd83cabb25f31740c1bb053ca0ec2a103fcb6691748d105a6f02a6283fe8  examples/unreleased/examples.dispute_resolution.json
+b783610295e14107d1ce16f26a4d7b47e1a53af2005ba9456a3f3414bf9772b3  examples/unreleased/dispute_resolution/conformance_cases.json
+e76b38d4a1bd7fa98e612f83cf603b9594ce98f97082eb30660b72b8d4ee4d54  examples/unreleased/dispute_resolution/CONFORMANCE.md
+31386624e6aec8caae70e3c985f33b099b117a69b534cc15c7319332a5edceb3  scripts/run-dispute-conformance.js
+The RFC and the schema were read as diffs from 94a71e9 (pins in ../handover-94a71e9/). scripts/run-dispute-conformance.js was read, not run.

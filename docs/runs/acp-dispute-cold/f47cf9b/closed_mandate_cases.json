@@ -1,0 +1,444 @@
+{
+ "description": "Section 4.4 recomputation cases for PR #316 at f47cf9b. CC0-1.0.",
+ "cases": [
+  {
+   "id": "G1",
+   "input": {
+    "record": {
+     "dispute_id": "dsp_0001",
+     "policy_version": "ATDRP-0.1",
+     "claimant": "payer",
+     "checkout_hash": "h_7f3a",
+     "checkout_mandate_hash": "liNAP_cVYo0dnieERqLWAltgtg5UCxeE-ptyS6PYUnE",
+     "payment_mandate_hash": "Qm_yA97o6gy51tOUjzma5hIFtgvhsDZ3ubDWEEpCf9g",
+     "payment_mandate": {
+      "transaction_id": "h_7f3a",
+      "payee": "merchant_123",
+      "payment_amount": 330,
+      "iat": 1793491200,
+      "exp": 1793577599,
+      "execution_date": "2026-11-01"
+     },
+     "checkout_receipt": {
+      "status": "success",
+      "reference": "liNAP_cVYo0dnieERqLWAltgtg5UCxeE-ptyS6PYUnE",
+      "iat": 1793491300,
+      "order_id": "ord_abc123"
+     },
+     "payment_receipt": {
+      "status": "success",
+      "reference": "Qm_yA97o6gy51tOUjzma5hIFtgvhsDZ3ubDWEEpCf9g",
+      "iat": 1793491400,
+      "payment_id": "pay_123",
+      "psp_confirmation_id": "psp_123",
+      "network_confirmation_id": "net_123"
+     },
+     "order": {
+      "id": "ord_abc123",
+      "status": "completed",
+      "line_items": [
+       {
+        "id": "line_item_123",
+        "title": "Tee",
+        "quantity": {
+         "ordered": 1,
+         "current": 1,
+         "fulfilled": 1
+        },
+        "subtotal": 330
+       }
+      ],
+      "adjustments": [],
+      "fulfillments": [
+       {
+        "id": "f1",
+        "type": "shipping",
+        "status": "delivered"
+       }
+      ]
+     },
+     "claim": {
+      "line_ids": [
+       "line_item_123"
+      ],
+      "ground": "performance",
+      "statement": "The order was canceled by the merchant and no refund was issued."
+     },
+     "closed_checkout_mandate": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJ2Y3QiOiAiY2hlY2tvdXQifQ.bm90IGEgcmVhbCBzaWduYXR1cmU~WyJzYWx0IiwgImsiLCAiY2hlY2tvdXQiXQ~",
+     "closed_payment_mandate": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJ2Y3QiOiAicGF5bWVudCJ9.bm90IGEgcmVhbCBzaWduYXR1cmU~WyJzYWx0IiwgImsiLCAicGF5bWVudCJd~"
+    }
+   },
+   "expect": {
+    "eligible": true,
+    "not_eligible": null,
+    "reference_form": "sdk"
+   },
+   "note": "both closed mandates present; references are the hash of the issuer-signed JWT alone"
+  },
+  {
+   "id": "G2",
+   "input": {
+    "record": {
+     "dispute_id": "dsp_0001",
+     "policy_version": "ATDRP-0.1",
+     "claimant": "payer",
+     "checkout_hash": "h_7f3a",
+     "checkout_mandate_hash": "YdXFEK4hr7ozlFGLPzuCIt_8wrsnPqtQ3RXPCST09QE",
+     "payment_mandate_hash": "TAzFUTD2Le2vUugioA3K9_kIqWTWKi8WJJidkhy7_8Y",
+     "payment_mandate": {
+      "transaction_id": "h_7f3a",
+      "payee": "merchant_123",
+      "payment_amount": 330,
+      "iat": 1793491200,
+      "exp": 1793577599,
+      "execution_date": "2026-11-01"
+     },
+     "checkout_receipt": {
+      "status": "success",
+      "reference": "YdXFEK4hr7ozlFGLPzuCIt_8wrsnPqtQ3RXPCST09QE",
+      "iat": 1793491300,
+      "order_id": "ord_abc123"
+     },
+     "payment_receipt": {
+      "status": "success",
+      "reference": "TAzFUTD2Le2vUugioA3K9_kIqWTWKi8WJJidkhy7_8Y",
+      "iat": 1793491400,
+      "payment_id": "pay_123",
+      "psp_confirmation_id": "psp_123",
+      "network_confirmation_id": "net_123"
+     },
+     "order": {
+      "id": "ord_abc123",
+      "status": "completed",
+      "line_items": [
+       {
+        "id": "line_item_123",
+        "title": "Tee",
+        "quantity": {
+         "ordered": 1,
+         "current": 1,
+         "fulfilled": 1
+        },
+        "subtotal": 330
+       }
+      ],
+      "adjustments": [],
+      "fulfillments": [
+       {
+        "id": "f1",
+        "type": "shipping",
+        "status": "delivered"
+       }
+      ]
+     },
+     "claim": {
+      "line_ids": [
+       "line_item_123"
+      ],
+      "ground": "performance",
+      "statement": "The order was canceled by the merchant and no refund was issued."
+     },
+     "closed_checkout_mandate": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJ2Y3QiOiAiY2hlY2tvdXQifQ.bm90IGEgcmVhbCBzaWduYXR1cmU~WyJzYWx0IiwgImsiLCAiY2hlY2tvdXQiXQ~",
+     "closed_payment_mandate": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJ2Y3QiOiAicGF5bWVudCJ9.bm90IGEgcmVhbCBzaWduYXR1cmU~WyJzYWx0IiwgImsiLCAicGF5bWVudCJd~"
+    }
+   },
+   "expect": {
+    "eligible": true,
+    "not_eligible": null,
+    "reference_form": "earlier"
+   },
+   "note": "both closed mandates present; references are in the sd_hash manner"
+  },
+  {
+   "id": "G3",
+   "input": {
+    "record": {
+     "dispute_id": "dsp_0001",
+     "policy_version": "ATDRP-0.1",
+     "claimant": "payer",
+     "checkout_hash": "h_7f3a",
+     "checkout_mandate_hash": "m_c91e",
+     "payment_mandate_hash": "m_p4b2",
+     "payment_mandate": {
+      "transaction_id": "h_7f3a",
+      "payee": "merchant_123",
+      "payment_amount": 330,
+      "iat": 1793491200,
+      "exp": 1793577599,
+      "execution_date": "2026-11-01"
+     },
+     "checkout_receipt": {
+      "status": "success",
+      "reference": "m_c91e",
+      "iat": 1793491300,
+      "order_id": "ord_abc123"
+     },
+     "payment_receipt": {
+      "status": "success",
+      "reference": "m_p4b2",
+      "iat": 1793491400,
+      "payment_id": "pay_123",
+      "psp_confirmation_id": "psp_123",
+      "network_confirmation_id": "net_123"
+     },
+     "order": {
+      "id": "ord_abc123",
+      "status": "completed",
+      "line_items": [
+       {
+        "id": "line_item_123",
+        "title": "Tee",
+        "quantity": {
+         "ordered": 1,
+         "current": 1,
+         "fulfilled": 1
+        },
+        "subtotal": 330
+       }
+      ],
+      "adjustments": [],
+      "fulfillments": [
+       {
+        "id": "f1",
+        "type": "shipping",
+        "status": "delivered"
+       }
+      ]
+     },
+     "claim": {
+      "line_ids": [
+       "line_item_123"
+      ],
+      "ground": "performance",
+      "statement": "The order was canceled by the merchant and no refund was issued."
+     },
+     "closed_checkout_mandate": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJ2Y3QiOiAiY2hlY2tvdXQifQ.bm90IGEgcmVhbCBzaWduYXR1cmU~WyJzYWx0IiwgImsiLCAiY2hlY2tvdXQiXQ~",
+     "closed_payment_mandate": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJ2Y3QiOiAicGF5bWVudCJ9.bm90IGEgcmVhbCBzaWduYXR1cmU~WyJzYWx0IiwgImsiLCAicGF5bWVudCJd~"
+    }
+   },
+   "expect": {
+    "eligible": false,
+    "not_eligible": "authorization_chain_broken"
+   },
+   "note": "references equal the stated hashes, but the closed mandates presented hash to other values"
+  },
+  {
+   "id": "G4",
+   "input": {
+    "record": {
+     "dispute_id": "dsp_0001",
+     "policy_version": "ATDRP-0.1",
+     "claimant": "payer",
+     "checkout_hash": "h_7f3a",
+     "checkout_mandate_hash": "m_c91e",
+     "payment_mandate_hash": "m_p4b2",
+     "payment_mandate": {
+      "transaction_id": "h_7f3a",
+      "payee": "merchant_123",
+      "payment_amount": 330,
+      "iat": 1793491200,
+      "exp": 1793577599,
+      "execution_date": "2026-11-01"
+     },
+     "checkout_receipt": {
+      "status": "success",
+      "reference": "liNAP_cVYo0dnieERqLWAltgtg5UCxeE-ptyS6PYUnE",
+      "iat": 1793491300,
+      "order_id": "ord_abc123"
+     },
+     "payment_receipt": {
+      "status": "success",
+      "reference": "Qm_yA97o6gy51tOUjzma5hIFtgvhsDZ3ubDWEEpCf9g",
+      "iat": 1793491400,
+      "payment_id": "pay_123",
+      "psp_confirmation_id": "psp_123",
+      "network_confirmation_id": "net_123"
+     },
+     "order": {
+      "id": "ord_abc123",
+      "status": "completed",
+      "line_items": [
+       {
+        "id": "line_item_123",
+        "title": "Tee",
+        "quantity": {
+         "ordered": 1,
+         "current": 1,
+         "fulfilled": 1
+        },
+        "subtotal": 330
+       }
+      ],
+      "adjustments": [],
+      "fulfillments": [
+       {
+        "id": "f1",
+        "type": "shipping",
+        "status": "delivered"
+       }
+      ]
+     },
+     "claim": {
+      "line_ids": [
+       "line_item_123"
+      ],
+      "ground": "performance",
+      "statement": "The order was canceled by the merchant and no refund was issued."
+     },
+     "closed_checkout_mandate": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJ2Y3QiOiAiY2hlY2tvdXQifQ.bm90IGEgcmVhbCBzaWduYXR1cmU~WyJzYWx0IiwgImsiLCAiY2hlY2tvdXQiXQ~",
+     "closed_payment_mandate": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJ2Y3QiOiAicGF5bWVudCJ9.bm90IGEgcmVhbCBzaWduYXR1cmU~WyJzYWx0IiwgImsiLCAicGF5bWVudCJd~"
+    }
+   },
+   "expect": {
+    "eligible": true,
+    "not_eligible": null,
+    "reference_form": "sdk"
+   },
+   "note": "stated hashes are wrong; references match the recomputed ones, which replace them"
+  },
+  {
+   "id": "G5",
+   "input": {
+    "record": {
+     "dispute_id": "dsp_0001",
+     "policy_version": "ATDRP-0.1",
+     "claimant": "payer",
+     "checkout_hash": "h_7f3a",
+     "checkout_mandate_hash": "m_c91e",
+     "payment_mandate_hash": "m_p4b2",
+     "payment_mandate": {
+      "transaction_id": "h_7f3a",
+      "payee": "merchant_123",
+      "payment_amount": 330,
+      "iat": 1793491200,
+      "exp": 1793577599,
+      "execution_date": "2026-11-01"
+     },
+     "checkout_receipt": {
+      "status": "success",
+      "reference": "m_c91e",
+      "iat": 1793491300,
+      "order_id": "ord_abc123"
+     },
+     "payment_receipt": {
+      "status": "success",
+      "reference": "m_p4b2",
+      "iat": 1793491400,
+      "payment_id": "pay_123",
+      "psp_confirmation_id": "psp_123",
+      "network_confirmation_id": "net_123"
+     },
+     "order": {
+      "id": "ord_abc123",
+      "status": "completed",
+      "line_items": [
+       {
+        "id": "line_item_123",
+        "title": "Tee",
+        "quantity": {
+         "ordered": 1,
+         "current": 1,
+         "fulfilled": 1
+        },
+        "subtotal": 330
+       }
+      ],
+      "adjustments": [],
+      "fulfillments": [
+       {
+        "id": "f1",
+        "type": "shipping",
+        "status": "delivered"
+       }
+      ]
+     },
+     "claim": {
+      "line_ids": [
+       "line_item_123"
+      ],
+      "ground": "performance",
+      "statement": "The order was canceled by the merchant and no refund was issued."
+     }
+    }
+   },
+   "expect": {
+    "eligible": true,
+    "not_eligible": null,
+    "reference_form": "stated"
+   },
+   "note": "no closed mandate; stated hashes used"
+  },
+  {
+   "id": "G6",
+   "input": {
+    "record": {
+     "dispute_id": "dsp_0001",
+     "policy_version": "ATDRP-0.1",
+     "claimant": "payer",
+     "checkout_hash": "h_7f3a",
+     "checkout_mandate_hash": "liNAP_cVYo0dnieERqLWAltgtg5UCxeE-ptyS6PYUnE",
+     "payment_mandate_hash": "m_p4b2",
+     "payment_mandate": {
+      "transaction_id": "h_7f3a",
+      "payee": "merchant_123",
+      "payment_amount": 330,
+      "iat": 1793491200,
+      "exp": 1793577599,
+      "execution_date": "2026-11-01"
+     },
+     "checkout_receipt": {
+      "status": "success",
+      "reference": "liNAP_cVYo0dnieERqLWAltgtg5UCxeE-ptyS6PYUnE",
+      "iat": 1793491300,
+      "order_id": "ord_abc123"
+     },
+     "payment_receipt": {
+      "status": "success",
+      "reference": "m_p4b2",
+      "iat": 1793491400,
+      "payment_id": "pay_123",
+      "psp_confirmation_id": "psp_123",
+      "network_confirmation_id": "net_123"
+     },
+     "order": {
+      "id": "ord_abc123",
+      "status": "completed",
+      "line_items": [
+       {
+        "id": "line_item_123",
+        "title": "Tee",
+        "quantity": {
+         "ordered": 1,
+         "current": 1,
+         "fulfilled": 1
+        },
+        "subtotal": 330
+       }
+      ],
+      "adjustments": [],
+      "fulfillments": [
+       {
+        "id": "f1",
+        "type": "shipping",
+        "status": "delivered"
+       }
+      ]
+     },
+     "claim": {
+      "line_ids": [
+       "line_item_123"
+      ],
+      "ground": "performance",
+      "statement": "The order was canceled by the merchant and no refund was issued."
+     },
+     "closed_checkout_mandate": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImRjK3NkLWp3dCJ9.eyJ2Y3QiOiAiY2hlY2tvdXQifQ.bm90IGEgcmVhbCBzaWduYXR1cmU~WyJzYWx0IiwgImsiLCAiY2hlY2tvdXQiXQ~"
+    }
+   },
+   "expect": {
+    "eligible": true,
+    "not_eligible": null
+   },
+   "note": "only the closed Checkout Mandate is present, so one hash is recomputed and one is stated; the text does not say which reference_form to return, so none is expected"
+  }
+ ]
+}

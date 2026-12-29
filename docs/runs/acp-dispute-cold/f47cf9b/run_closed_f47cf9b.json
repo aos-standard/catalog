@@ -1,0 +1,43 @@
+{
+ "cases": "closed_mandate_cases.json",
+ "n": 6,
+ "agree": 6,
+ "rows": [
+  {
+   "id": "G1",
+   "agree": true,
+   "error": null,
+   "diffs": {}
+  },
+  {
+   "id": "G2",
+   "agree": true,
+   "error": null,
+   "diffs": {}
+  },
+  {
+   "id": "G3",
+   "agree": true,
+   "error": null,
+   "diffs": {}
+  },
+  {
+   "id": "G4",
+   "agree": true,
+   "error": null,
+   "diffs": {}
+  },
+  {
+   "id": "G5",
+   "agree": true,
+   "error": null,
+   "diffs": {}
+  },
+  {
+   "id": "G6",
+   "agree": true,
+   "error": null,
+   "diffs": {}
+  }
+ ]
+}

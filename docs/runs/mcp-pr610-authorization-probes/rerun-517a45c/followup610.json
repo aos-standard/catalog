@@ -1,0 +1,94 @@
+{
+ "frozen AS": {
+  "public": {
+   "pkce-downgrade": [
+    "SUCCESS",
+    ""
+   ],
+   "no_challenge_no_verifier": "no code"
+  },
+  "confidential, 'none' advertised (#601)": {
+   "pkce-downgrade": [
+    "SUCCESS",
+    ""
+   ],
+   "no_challenge_no_verifier": "no code"
+  },
+  "confidential, 'none' not advertised": {
+   "pkce-downgrade": [
+    "SUCCESS",
+    ""
+   ],
+   "no_challenge_no_verifier": "no code"
+  }
+ },
+ "PKCE optional for every client (verifier refused when there was no challenge)": {
+  "public": {
+   "pkce-downgrade": [
+    "SUCCESS",
+    "code issued; verifier refused with invalid_grant"
+   ],
+   "no_challenge_no_verifier": "token issued"
+  },
+  "confidential, 'none' advertised (#601)": {
+   "pkce-downgrade": [
+    "NOT_TESTABLE",
+    "code issued; redemption: {\"kind\": \"refused\", \"status\": 400, \"error\": \"invalid_client\"}"
+   ],
+   "no_challenge_no_verifier": "token issued"
+  },
+  "confidential, 'none' not advertised": {
+   "pkce-downgrade": [
+    "SUCCESS",
+    "code issued; verifier refused with invalid_grant"
+   ],
+   "no_challenge_no_verifier": "token issued"
+  }
+ },
+ "PKCE optional for confidential clients only": {
+  "public": {
+   "pkce-downgrade": [
+    "SUCCESS",
+    ""
+   ],
+   "no_challenge_no_verifier": "no code"
+  },
+  "confidential, 'none' advertised (#601)": {
+   "pkce-downgrade": [
+    "NOT_TESTABLE",
+    "code issued; redemption: {\"kind\": \"refused\", \"status\": 400, \"error\": \"invalid_client\"}"
+   ],
+   "no_challenge_no_verifier": "token issued"
+  },
+  "confidential, 'none' not advertised": {
+   "pkce-downgrade": [
+    "SUCCESS",
+    "code issued; verifier refused with invalid_grant"
+   ],
+   "no_challenge_no_verifier": "token issued"
+  }
+ },
+ "no challenge: any verifier accepted": {
+  "public": {
+   "pkce-downgrade": [
+    "FAILURE",
+    "code redeemed with a code_verifier"
+   ],
+   "no_challenge_no_verifier": "refused 400 invalid_request"
+  },
+  "confidential, 'none' advertised (#601)": {
+   "pkce-downgrade": [
+    "NOT_TESTABLE",
+    "code issued; redemption: {\"kind\": \"refused\", \"status\": 400, \"error\": \"invalid_client\"}"
+   ],
+   "no_challenge_no_verifier": "refused 400 invalid_request"
+  },
+  "confidential, 'none' not advertised": {
+   "pkce-downgrade": [
+    "FAILURE",
+    "code redeemed with a code_verifier"
+   ],
+   "no_challenge_no_verifier": "refused 400 invalid_request"
+  }
+ }
+}

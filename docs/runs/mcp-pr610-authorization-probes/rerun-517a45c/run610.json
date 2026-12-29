@@ -1,0 +1,1216 @@
+{
+ "baseline": {
+  "current": {
+   "authorization-server-metadata": "SUCCESS",
+   "authorization-server-metadata-cimd": "WARNING",
+   "authorization-code-grant[public]": "SUCCESS",
+   "authorization-code-grant[confidential]": "FAILURE"
+  },
+  "new": {
+   "pkce-downgrade[public]": [
+    "SUCCESS",
+    ""
+   ],
+   "error-redirect-state[public]": [
+    "SUCCESS",
+    "seen: no code_challenge, unsupported response_type"
+   ],
+   "redirect-uri-exact[public]": [
+    "SUCCESS",
+    ""
+   ],
+   "pkce-downgrade[confidential]": [
+    "SUCCESS",
+    ""
+   ],
+   "error-redirect-state[confidential]": [
+    "SUCCESS",
+    "seen: no code_challenge, unsupported response_type"
+   ],
+   "redirect-uri-exact[confidential]": [
+    "SUCCESS",
+    ""
+   ]
+  }
+ },
+ "removals": [
+  {
+   "group": "earlier 22",
+   "removal": "PKCE code_verifier not checked against the challenge",
+   "aimed_at": null,
+   "current_checks_changed": {},
+   "new_checks_changed": {},
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "earlier 22",
+   "removal": "code_verifier not required",
+   "aimed_at": null,
+   "current_checks_changed": {},
+   "new_checks_changed": {},
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "earlier 22",
+   "removal": "code_challenge not required at the authorization endpoint",
+   "aimed_at": null,
+   "current_checks_changed": {},
+   "new_checks_changed": {
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     "NOT_TESTABLE",
+     "code issued; redemption: {\"kind\": \"refused\", \"status\": 400, \"error\": \"invalid_client\"}"
+    ]
+   },
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     "code issued; verifier refused with invalid_grant"
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "NOT_TESTABLE",
+     "code issued; redemption: {\"kind\": \"refused\", \"status\": 400, \"error\": \"invalid_client\"}"
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "earlier 22",
+   "removal": "plain code_challenge_method accepted",
+   "aimed_at": null,
+   "current_checks_changed": {},
+   "new_checks_changed": {},
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "earlier 22",
+   "removal": "authorization code reusable",
+   "aimed_at": null,
+   "current_checks_changed": {},
+   "new_checks_changed": {},
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "earlier 22",
+   "removal": "authorization code not bound to the client",
+   "aimed_at": null,
+   "current_checks_changed": {},
+   "new_checks_changed": {},
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "earlier 22",
+   "removal": "authorization code never expires",
+   "aimed_at": null,
+   "current_checks_changed": {},
+   "new_checks_changed": {},
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "earlier 22",
+   "removal": "redirect_uri not checked at the authorization endpoint",
+   "aimed_at": null,
+   "current_checks_changed": {},
+   "new_checks_changed": {
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     "FAILURE",
+     "redirected to http://127.0.0.1:4545/callback/extra, http://127.0.0.1:4545/callbackx"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     "FAILURE",
+     "redirected to http://127.0.0.1:4545/callback/extra, http://127.0.0.1:4545/callbackx"
+    ]
+   },
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "FAILURE",
+     "redirected to http://127.0.0.1:4545/callback/extra, http://127.0.0.1:4545/callbackx"
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "FAILURE",
+     "redirected to http://127.0.0.1:4545/callback/extra, http://127.0.0.1:4545/callbackx"
+    ]
+   }
+  },
+  {
+   "group": "earlier 22",
+   "removal": "redirect_uri matched by prefix",
+   "aimed_at": null,
+   "current_checks_changed": {},
+   "new_checks_changed": {
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     "FAILURE",
+     "redirected to http://127.0.0.1:4545/callback/extra, http://127.0.0.1:4545/callbackx"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     "FAILURE",
+     "redirected to http://127.0.0.1:4545/callback/extra, http://127.0.0.1:4545/callbackx"
+    ]
+   },
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "FAILURE",
+     "redirected to http://127.0.0.1:4545/callback/extra, http://127.0.0.1:4545/callbackx"
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "FAILURE",
+     "redirected to http://127.0.0.1:4545/callback/extra, http://127.0.0.1:4545/callbackx"
+    ]
+   }
+  },
+  {
+   "group": "earlier 22",
+   "removal": "redirect_uri in the token request not compared",
+   "aimed_at": null,
+   "current_checks_changed": {},
+   "new_checks_changed": {},
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "earlier 22",
+   "removal": "unknown client_id redirects with an error instead of stopping",
+   "aimed_at": null,
+   "current_checks_changed": {},
+   "new_checks_changed": {},
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "earlier 22",
+   "removal": "repeated parameters accepted",
+   "aimed_at": null,
+   "current_checks_changed": {},
+   "new_checks_changed": {},
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "earlier 22",
+   "removal": "confidential client accepted without authentication",
+   "aimed_at": null,
+   "current_checks_changed": {
+    "authorization-code-grant[confidential]": [
+     "FAILURE",
+     "SUCCESS"
+    ]
+   },
+   "new_checks_changed": {},
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "earlier 22",
+   "removal": "wrong client_secret accepted",
+   "aimed_at": null,
+   "current_checks_changed": {},
+   "new_checks_changed": {},
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "earlier 22",
+   "removal": "state not returned",
+   "aimed_at": null,
+   "current_checks_changed": {
+    "authorization-code-grant[public]": [
+     "SUCCESS",
+     "FAILURE"
+    ]
+   },
+   "new_checks_changed": {},
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "earlier 22",
+   "removal": "iss differs from the metadata issuer",
+   "aimed_at": null,
+   "current_checks_changed": {
+    "authorization-code-grant[public]": [
+     "SUCCESS",
+     "FAILURE"
+    ]
+   },
+   "new_checks_changed": {},
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "earlier 22",
+   "removal": "Cache-Control: no-store missing",
+   "aimed_at": null,
+   "current_checks_changed": {
+    "authorization-code-grant[public]": [
+     "SUCCESS",
+     "FAILURE"
+    ]
+   },
+   "new_checks_changed": {},
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "earlier 22",
+   "removal": "S256 missing from code_challenge_methods_supported",
+   "aimed_at": null,
+   "current_checks_changed": {
+    "authorization-server-metadata": [
+     "SUCCESS",
+     "FAILURE"
+    ]
+   },
+   "new_checks_changed": {},
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "earlier 22",
+   "removal": "OpenID discovery document without code_challenge_methods_supported",
+   "aimed_at": null,
+   "current_checks_changed": {},
+   "new_checks_changed": {},
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "earlier 22",
+   "removal": "issuer with a trailing slash",
+   "aimed_at": null,
+   "current_checks_changed": {
+    "authorization-server-metadata": [
+     "SUCCESS",
+     "FAILURE"
+    ],
+    "authorization-code-grant[public]": [
+     "SUCCESS",
+     "FAILURE"
+    ]
+   },
+   "new_checks_changed": {},
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "earlier 22",
+   "removal": "token_type missing",
+   "aimed_at": null,
+   "current_checks_changed": {
+    "authorization-code-grant[public]": [
+     "SUCCESS",
+     "FAILURE"
+    ]
+   },
+   "new_checks_changed": {},
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "earlier 22",
+   "removal": "token endpoint accepts a JSON body",
+   "aimed_at": null,
+   "current_checks_changed": {},
+   "new_checks_changed": {},
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "extra",
+   "removal": "state missing from every error redirect",
+   "aimed_at": "error-redirect-state",
+   "current_checks_changed": {},
+   "new_checks_changed": {
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "FAILURE",
+     "no code_challenge: state missing; unsupported response_type: state missing"
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "FAILURE",
+     "no code_challenge: state missing; unsupported response_type: state missing"
+    ]
+   },
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "FAILURE",
+     "no code_challenge: state missing; unsupported response_type: state missing"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "FAILURE",
+     "no code_challenge: state missing; unsupported response_type: state missing"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "extra",
+   "removal": "state missing only from the missing-code_challenge error",
+   "aimed_at": "error-redirect-state",
+   "current_checks_changed": {},
+   "new_checks_changed": {
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "FAILURE",
+     "no code_challenge: state missing"
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "FAILURE",
+     "no code_challenge: state missing"
+    ]
+   },
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "FAILURE",
+     "no code_challenge: state missing"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "FAILURE",
+     "no code_challenge: state missing"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "extra",
+   "removal": "state missing only from the unsupported_response_type error",
+   "aimed_at": "error-redirect-state",
+   "current_checks_changed": {},
+   "new_checks_changed": {
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "FAILURE",
+     "unsupported response_type: state missing"
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "FAILURE",
+     "unsupported response_type: state missing"
+    ]
+   },
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "FAILURE",
+     "unsupported response_type: state missing"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "FAILURE",
+     "unsupported response_type: state missing"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "extra",
+   "removal": "state changed in error redirects",
+   "aimed_at": "error-redirect-state",
+   "current_checks_changed": {},
+   "new_checks_changed": {
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "FAILURE",
+     "no code_challenge: state x1, different; unsupported response_type: state x1, different"
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "FAILURE",
+     "no code_challenge: state x1, different; unsupported response_type: state x1, different"
+    ]
+   },
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "FAILURE",
+     "no code_challenge: state x1, different; unsupported response_type: state x1, different"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "FAILURE",
+     "no code_challenge: state x1, different; unsupported response_type: state x1, different"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "extra",
+   "removal": "state sent twice in error redirects",
+   "aimed_at": "error-redirect-state",
+   "current_checks_changed": {},
+   "new_checks_changed": {
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "FAILURE",
+     "no code_challenge: state x2, equal; unsupported response_type: state x2, equal"
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "FAILURE",
+     "no code_challenge: state x2, equal; unsupported response_type: state x2, equal"
+    ]
+   },
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "FAILURE",
+     "no code_challenge: state x2, equal; unsupported response_type: state x2, equal"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "FAILURE",
+     "no code_challenge: state x2, equal; unsupported response_type: state x2, equal"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "extra",
+   "removal": "no code_challenge: code issued, and any code_verifier accepted for it",
+   "aimed_at": "pkce-downgrade",
+   "current_checks_changed": {},
+   "new_checks_changed": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     "FAILURE",
+     "code redeemed with a code_verifier"
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     "NOT_TESTABLE",
+     "code issued; redemption: {\"kind\": \"refused\", \"status\": 400, \"error\": \"invalid_client\"}"
+    ]
+   },
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "FAILURE",
+     "code redeemed with a code_verifier"
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "NOT_TESTABLE",
+     "code issued; redemption: {\"kind\": \"refused\", \"status\": 400, \"error\": \"invalid_client\"}"
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  },
+  {
+   "group": "extra",
+   "removal": "redirect_uri path matched by prefix (registered path plus anything)",
+   "aimed_at": "redirect-uri-exact",
+   "current_checks_changed": {},
+   "new_checks_changed": {
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     "FAILURE",
+     "redirected to http://127.0.0.1:4545/callback/extra, http://127.0.0.1:4545/callbackx"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     "FAILURE",
+     "redirected to http://127.0.0.1:4545/callback/extra, http://127.0.0.1:4545/callbackx"
+    ]
+   },
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "FAILURE",
+     "redirected to http://127.0.0.1:4545/callback/extra, http://127.0.0.1:4545/callbackx"
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "FAILURE",
+     "redirected to http://127.0.0.1:4545/callback/extra, http://127.0.0.1:4545/callbackx"
+    ]
+   }
+  },
+  {
+   "group": "extra",
+   "removal": "redirect_uri path matched by prefix at a / boundary only",
+   "aimed_at": "redirect-uri-exact",
+   "current_checks_changed": {},
+   "new_checks_changed": {
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     "FAILURE",
+     "redirected to http://127.0.0.1:4545/callback/extra"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     "FAILURE",
+     "redirected to http://127.0.0.1:4545/callback/extra"
+    ]
+   },
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "FAILURE",
+     "redirected to http://127.0.0.1:4545/callback/extra"
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "FAILURE",
+     "redirected to http://127.0.0.1:4545/callback/extra"
+    ]
+   }
+  },
+  {
+   "group": "extra",
+   "removal": "redirect_uri query not compared",
+   "aimed_at": "redirect-uri-exact (listed as not in the pull request)",
+   "current_checks_changed": {},
+   "new_checks_changed": {},
+   "new_checks": {
+    "pkce-downgrade[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[public]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[public]": [
+     "SUCCESS",
+     ""
+    ],
+    "pkce-downgrade[confidential]": [
+     "SUCCESS",
+     ""
+    ],
+    "error-redirect-state[confidential]": [
+     "SUCCESS",
+     "seen: no code_challenge, unsupported response_type"
+    ],
+    "redirect-uri-exact[confidential]": [
+     "SUCCESS",
+     ""
+    ]
+   }
+  }
+ ]
+}

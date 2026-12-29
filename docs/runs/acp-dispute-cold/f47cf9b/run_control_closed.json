@@ -1,0 +1,75 @@
+{
+ "cases": "closed_mandate_cases.json",
+ "n": 6,
+ "agree": 2,
+ "rows": [
+  {
+   "id": "G1",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "reference_form": {
+     "expected": "sdk",
+     "got": "stated"
+    }
+   }
+  },
+  {
+   "id": "G2",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "reference_form": {
+     "expected": "earlier",
+     "got": "stated"
+    }
+   }
+  },
+  {
+   "id": "G3",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": false,
+     "got": true
+    },
+    "not_eligible": {
+     "expected": "authorization_chain_broken",
+     "got": null
+    }
+   }
+  },
+  {
+   "id": "G4",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": true,
+     "got": false
+    },
+    "not_eligible": {
+     "expected": null,
+     "got": "authorization_chain_broken"
+    },
+    "reference_form": {
+     "expected": "sdk",
+     "got": null
+    }
+   }
+  },
+  {
+   "id": "G5",
+   "agree": true,
+   "error": null,
+   "diffs": {}
+  },
+  {
+   "id": "G6",
+   "agree": true,
+   "error": null,
+   "diffs": {}
+  }
+ ]
+}

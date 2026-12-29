@@ -1,0 +1,361 @@
+{
+ "cases_sha256": "81437f3ce21f3dace2ed5d53f78c66fcaf86d7c04d1ca9ceb5f30632177fdfe0",
+ "agree": 6,
+ "of": 12,
+ "results": [
+  {
+   "id": "S1",
+   "agree": true,
+   "expect": {
+    "eligible": true,
+    "per_line": [
+     {
+      "line_id": "li_1",
+      "outcome": "overturn",
+      "amount": 100,
+      "rule": "3_canceled",
+      "finding": null
+     }
+    ]
+   },
+   "got": {
+    "eligible": true,
+    "not_eligible": null,
+    "per_line": [
+     {
+      "line_id": "li_1",
+      "outcome": "overturn",
+      "amount": 100,
+      "rule": "3_canceled",
+      "finding": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "S2",
+   "agree": false,
+   "expect": {
+    "eligible": true,
+    "per_line": [
+     {
+      "line_id": "li_a",
+      "outcome": "uphold",
+      "amount": 0,
+      "rule": "1_moot",
+      "finding": null
+     },
+     {
+      "line_id": "li_b",
+      "outcome": "uphold",
+      "amount": 0,
+      "rule": "5_default",
+      "finding": null
+     },
+     {
+      "line_id": "li_c",
+      "outcome": "uphold",
+      "amount": 0,
+      "rule": "5_default",
+      "finding": null
+     }
+    ]
+   },
+   "got": {
+    "eligible": true,
+    "not_eligible": null,
+    "per_line": [
+     {
+      "line_id": "li_a",
+      "outcome": "uphold",
+      "amount": 0,
+      "rule": "5_default",
+      "finding": null
+     },
+     {
+      "line_id": "li_b",
+      "outcome": "uphold",
+      "amount": 0,
+      "rule": "5_default",
+      "finding": null
+     },
+     {
+      "line_id": "li_c",
+      "outcome": "uphold",
+      "amount": 0,
+      "rule": "5_default",
+      "finding": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "S3",
+   "agree": true,
+   "expect": {
+    "eligible": true,
+    "per_line": [
+     {
+      "line_id": "li_1",
+      "outcome": "uphold",
+      "amount": 0,
+      "rule": "5_default",
+      "finding": null
+     }
+    ]
+   },
+   "got": {
+    "eligible": true,
+    "not_eligible": null,
+    "per_line": [
+     {
+      "line_id": "li_1",
+      "outcome": "uphold",
+      "amount": 0,
+      "rule": "5_default",
+      "finding": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "S4",
+   "agree": false,
+   "expect": {
+    "eligible": true,
+    "per_line": [
+     {
+      "line_id": "li_1",
+      "outcome": "overturn",
+      "amount": 200,
+      "rule": "3_unfulfilled",
+      "finding": null
+     }
+    ]
+   },
+   "got": {
+    "eligible": true,
+    "not_eligible": null,
+    "per_line": [
+     {
+      "line_id": "li_1",
+      "outcome": "uphold",
+      "amount": 0,
+      "rule": "5_default",
+      "finding": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "S5",
+   "agree": false,
+   "expect": {
+    "eligible": true,
+    "per_line": [
+     {
+      "line_id": "li_1",
+      "outcome": "uphold",
+      "amount": 0,
+      "rule": "4_intent",
+      "finding": "instruction_cart_conflict"
+     }
+    ]
+   },
+   "got": {
+    "eligible": true,
+    "not_eligible": null,
+    "per_line": [
+     {
+      "line_id": "li_1",
+      "outcome": "uphold",
+      "amount": 0,
+      "rule": "5_default",
+      "finding": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "S6",
+   "agree": true,
+   "expect": {
+    "eligible": true,
+    "per_line": [
+     {
+      "line_id": "li_1",
+      "outcome": "uphold",
+      "amount": 0,
+      "rule": "5_default",
+      "finding": null
+     }
+    ]
+   },
+   "got": {
+    "eligible": true,
+    "not_eligible": null,
+    "per_line": [
+     {
+      "line_id": "li_1",
+      "outcome": "uphold",
+      "amount": 0,
+      "rule": "5_default",
+      "finding": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "S7",
+   "agree": false,
+   "expect": {
+    "eligible": true,
+    "per_line": [
+     {
+      "line_id": "li_1",
+      "outcome": "overturn",
+      "amount": 100,
+      "rule": "2_reuse",
+      "finding": null
+     }
+    ]
+   },
+   "got": {
+    "eligible": true,
+    "not_eligible": null,
+    "per_line": [
+     {
+      "line_id": "li_1",
+      "outcome": "uphold",
+      "amount": 0,
+      "rule": "5_default",
+      "finding": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "S8",
+   "agree": false,
+   "expect": {
+    "eligible": null,
+    "undecidable": "binding_break",
+    "finding": "checkout_hash_ne_transaction_id"
+   },
+   "got": {
+    "eligible": false,
+    "not_eligible": "authorization_chain_broken",
+    "per_line": []
+   }
+  },
+  {
+   "id": "S9",
+   "agree": false,
+   "expect": {
+    "eligible": null,
+    "undecidable": "contradictory_settlement",
+    "finding": "two_confirmed_amounts_one_mandate"
+   },
+   "got": {
+    "eligible": true,
+    "not_eligible": null,
+    "per_line": [
+     {
+      "line_id": "li_1",
+      "outcome": "uphold",
+      "amount": 0,
+      "rule": "5_default",
+      "finding": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "S10",
+   "agree": true,
+   "expect": {
+    "eligible": true,
+    "per_line": [
+     {
+      "line_id": "li_1",
+      "outcome": "overturn",
+      "amount": 150,
+      "rule": "3_canceled",
+      "finding": null
+     }
+    ]
+   },
+   "got": {
+    "eligible": true,
+    "not_eligible": null,
+    "per_line": [
+     {
+      "line_id": "li_1",
+      "outcome": "overturn",
+      "amount": 150,
+      "rule": "3_canceled",
+      "finding": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "S11",
+   "agree": true,
+   "expect": {
+    "eligible": true,
+    "per_line": [
+     {
+      "line_id": "li_1",
+      "outcome": "overturn",
+      "amount": 100,
+      "rule": "3_canceled",
+      "finding": null
+     }
+    ]
+   },
+   "got": {
+    "eligible": true,
+    "not_eligible": null,
+    "per_line": [
+     {
+      "line_id": "li_1",
+      "outcome": "overturn",
+      "amount": 100,
+      "rule": "3_canceled",
+      "finding": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "S12",
+   "agree": true,
+   "expect": {
+    "eligible": true,
+    "per_line": [
+     {
+      "line_id": "li_1",
+      "outcome": "uphold",
+      "amount": 0,
+      "rule": "5_default",
+      "finding": null
+     }
+    ]
+   },
+   "got": {
+    "eligible": true,
+    "not_eligible": null,
+    "per_line": [
+     {
+      "line_id": "li_1",
+      "outcome": "uphold",
+      "amount": 0,
+      "rule": "5_default",
+      "finding": null
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,667 @@
+{
+ "cases": "conformance_cases.json",
+ "n": 34,
+ "agree": 4,
+ "rows": [
+  {
+   "id": "D0",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": true,
+     "got": false
+    },
+    "per_line": {
+     "expected": [
+      {
+       "line_id": "line_item_123",
+       "outcome": "uphold",
+       "amount": 0,
+       "rule": "5_default",
+       "finding": null
+      }
+     ],
+     "got": []
+    }
+   }
+  },
+  {
+   "id": "D1a",
+   "agree": true,
+   "error": null,
+   "diffs": {}
+  },
+  {
+   "id": "D1b",
+   "agree": true,
+   "error": null,
+   "diffs": {}
+  },
+  {
+   "id": "D1e",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": false,
+     "got": true
+    },
+    "not_eligible": {
+     "expected": "authorization_chain_broken",
+     "got": null
+    }
+   }
+  },
+  {
+   "id": "D1c",
+   "agree": true,
+   "error": null,
+   "diffs": {}
+  },
+  {
+   "id": "D1d",
+   "agree": true,
+   "error": null,
+   "diffs": {}
+  },
+  {
+   "id": "D2",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "not_eligible": {
+     "expected": "receipt_status",
+     "got": "authorization_chain_broken"
+    }
+   }
+  },
+  {
+   "id": "D3a",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": true,
+     "got": false
+    },
+    "per_line": {
+     "expected": [
+      {
+       "line_id": "line_item_123",
+       "outcome": "uphold",
+       "amount": 0,
+       "rule": "5_default",
+       "finding": null
+      }
+     ],
+     "got": []
+    }
+   }
+  },
+  {
+   "id": "D3b",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "not_eligible": {
+     "expected": "outside_window",
+     "got": "authorization_chain_broken"
+    }
+   }
+  },
+  {
+   "id": "D4",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": true,
+     "got": false
+    },
+    "per_line": {
+     "expected": [
+      {
+       "line_id": "line_item_123",
+       "outcome": "overturn",
+       "amount": 330,
+       "rule": "3_canceled",
+       "finding": null
+      }
+     ],
+     "got": []
+    }
+   }
+  },
+  {
+   "id": "D4b",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": true,
+     "got": false
+    },
+    "per_line": {
+     "expected": [
+      {
+       "line_id": "line_item_123",
+       "outcome": "uphold",
+       "amount": 0,
+       "rule": "1_moot",
+       "finding": null
+      }
+     ],
+     "got": []
+    }
+   }
+  },
+  {
+   "id": "D4c",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": true,
+     "got": false
+    },
+    "per_line": {
+     "expected": [
+      {
+       "line_id": "line_item_123",
+       "outcome": "overturn",
+       "amount": 330,
+       "rule": "3_canceled",
+       "finding": null
+      }
+     ],
+     "got": []
+    }
+   }
+  },
+  {
+   "id": "D4d",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": true,
+     "got": false
+    },
+    "per_line": {
+     "expected": [
+      {
+       "line_id": "a",
+       "outcome": "uphold",
+       "amount": 0,
+       "rule": "5_default",
+       "finding": null
+      }
+     ],
+     "got": []
+    }
+   }
+  },
+  {
+   "id": "D5",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": true,
+     "got": false
+    },
+    "per_line": {
+     "expected": [
+      {
+       "line_id": "line_item_123",
+       "outcome": "overturn",
+       "amount": 330,
+       "rule": "2_after_exp",
+       "finding": null
+      }
+     ],
+     "got": []
+    }
+   }
+  },
+  {
+   "id": "D5b",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": true,
+     "got": false
+    },
+    "per_line": {
+     "expected": [
+      {
+       "line_id": "line_item_123",
+       "outcome": "overturn",
+       "amount": 330,
+       "rule": "3_canceled",
+       "finding": null
+      }
+     ],
+     "got": []
+    }
+   }
+  },
+  {
+   "id": "D6",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": true,
+     "got": false
+    },
+    "per_line": {
+     "expected": [
+      {
+       "line_id": "line_item_123",
+       "outcome": "overturn",
+       "amount": 70,
+       "rule": "2_over_mandate",
+       "finding": null
+      }
+     ],
+     "got": []
+    }
+   }
+  },
+  {
+   "id": "D7",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": true,
+     "got": false
+    },
+    "per_line": {
+     "expected": [
+      {
+       "line_id": "line_item_123",
+       "outcome": "overturn",
+       "amount": 165,
+       "rule": "3_unfulfilled",
+       "finding": null
+      }
+     ],
+     "got": []
+    }
+   }
+  },
+  {
+   "id": "D8",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": true,
+     "got": false
+    },
+    "approval_bound": {
+     "expected": true,
+     "got": false
+    },
+    "per_line": {
+     "expected": [
+      {
+       "line_id": "line_item_123",
+       "outcome": "uphold",
+       "amount": 0,
+       "rule": "4_intent",
+       "finding": "agent_platform"
+      }
+     ],
+     "got": []
+    }
+   }
+  },
+  {
+   "id": "D8b",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": true,
+     "got": false
+    },
+    "per_line": {
+     "expected": [
+      {
+       "line_id": "line_item_123",
+       "outcome": "uphold",
+       "amount": 0,
+       "rule": "5_default",
+       "finding": null
+      }
+     ],
+     "got": []
+    }
+   }
+  },
+  {
+   "id": "D8c",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": true,
+     "got": false
+    },
+    "approval_bound": {
+     "expected": true,
+     "got": false
+    },
+    "per_line": {
+     "expected": [
+      {
+       "line_id": "line_item_123",
+       "outcome": "uphold",
+       "amount": 0,
+       "rule": "5_default",
+       "finding": null
+      }
+     ],
+     "got": []
+    }
+   }
+  },
+  {
+   "id": "D8d",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": true,
+     "got": false
+    },
+    "per_line": {
+     "expected": [
+      {
+       "line_id": "line_item_123",
+       "outcome": "uphold",
+       "amount": 0,
+       "rule": "5_default",
+       "finding": null
+      }
+     ],
+     "got": []
+    }
+   }
+  },
+  {
+   "id": "T0",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": true,
+     "got": false
+    },
+    "per_line": {
+     "expected": [
+      {
+       "line_id": "line_item_123",
+       "outcome": "overturn",
+       "amount": 330,
+       "rule": "3_canceled",
+       "finding": null
+      }
+     ],
+     "got": []
+    },
+    "det_ok": {
+     "expected": true,
+     "got": false
+    },
+    "det_problems": {
+     "expected": [],
+     "got": [
+      "record_not_eligible:authorization_chain_broken"
+     ]
+    }
+   }
+  },
+  {
+   "id": "T1",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "det_problems": {
+     "expected": [
+      "prohibited_not_screened"
+     ],
+     "got": [
+      "prohibited_not_screened",
+      "record_not_eligible:authorization_chain_broken"
+     ]
+    }
+   }
+  },
+  {
+   "id": "T2",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "det_problems": {
+     "expected": [
+      "outcome_differs:line_item_123",
+      "fee_paid_by_differs"
+     ],
+     "got": [
+      "record_not_eligible:authorization_chain_broken"
+     ]
+    }
+   }
+  },
+  {
+   "id": "T3",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "det_problems": {
+     "expected": [
+      "factor_not_permitted:party_reputation"
+     ],
+     "got": [
+      "factor_not_permitted:party_reputation",
+      "record_not_eligible:authorization_chain_broken"
+     ]
+    }
+   }
+  },
+  {
+   "id": "T4",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "det_problems": {
+     "expected": [
+      "signer_incomplete"
+     ],
+     "got": [
+      "signer_incomplete",
+      "record_not_eligible:authorization_chain_broken"
+     ]
+    }
+   }
+  },
+  {
+   "id": "E1",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": true,
+     "got": false
+    },
+    "per_line": {
+     "expected": [
+      {
+       "line_id": "line_item_123",
+       "outcome": "overturn",
+       "amount": 330,
+       "rule": "3_canceled",
+       "finding": null
+      }
+     ],
+     "got": []
+    }
+   }
+  },
+  {
+   "id": "E2",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": true,
+     "got": false
+    },
+    "per_line": {
+     "expected": [
+      {
+       "line_id": "line_item_123",
+       "outcome": "overturn",
+       "amount": 330,
+       "rule": "3_canceled",
+       "finding": null
+      }
+     ],
+     "got": []
+    }
+   }
+  },
+  {
+   "id": "E3",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": true,
+     "got": false
+    },
+    "per_line": {
+     "expected": [
+      {
+       "line_id": "line_item_123",
+       "outcome": "uphold",
+       "amount": 0,
+       "rule": "1_moot",
+       "finding": null
+      }
+     ],
+     "got": []
+    }
+   }
+  },
+  {
+   "id": "E4",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "not_eligible": {
+     "expected": "line_amount_missing",
+     "got": "authorization_chain_broken"
+    }
+   }
+  },
+  {
+   "id": "E5",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "det_problems": {
+     "expected": [
+      "factors_absent:intent_fidelity,agent_platform_conduct"
+     ],
+     "got": [
+      "factors_absent:intent_fidelity,agent_platform_conduct",
+      "record_not_eligible:authorization_chain_broken"
+     ]
+    }
+   }
+  },
+  {
+   "id": "E6",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "det_problems": {
+     "expected": [
+      "missing:opened_at"
+     ],
+     "got": [
+      "missing:opened_at",
+      "record_not_eligible:authorization_chain_broken"
+     ]
+    }
+   }
+  },
+  {
+   "id": "E7",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": true,
+     "got": false
+    },
+    "per_line": {
+     "expected": [
+      {
+       "line_id": "a",
+       "outcome": "overturn",
+       "amount": 200,
+       "rule": "3_canceled",
+       "finding": null
+      }
+     ],
+     "got": []
+    }
+   }
+  },
+  {
+   "id": "U3",
+   "agree": false,
+   "error": null,
+   "diffs": {
+    "eligible": {
+     "expected": true,
+     "got": false
+    },
+    "not_eligible": {
+     "expected": null,
+     "got": "authorization_chain_broken"
+    },
+    "per_line": {
+     "expected": [
+      {
+       "line_id": "line_item_123",
+       "outcome": "overturn",
+       "amount": 330,
+       "rule": "3_canceled",
+       "finding": null
+      }
+     ],
+     "got": []
+    },
+    "det_ok": {
+     "expected": true,
+     "got": false
+    },
+    "det_problems": {
+     "expected": [],
+     "got": [
+      "record_not_eligible:authorization_chain_broken"
+     ]
+    }
+   }
+  }
+ ]
+}
